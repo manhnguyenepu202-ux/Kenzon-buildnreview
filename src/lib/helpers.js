@@ -57,7 +57,7 @@ export function productVisual(p, { eager = false, width = 640 } = {}) {
     return `<div class="visual" style="--tone:${escapeHtml(tone)}"><img src="${escapeHtml(img(p.image_url, width))}" alt="${escapeHtml(p.name)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" width="600" height="600"></div>`;
   }
   if (SOFTWARE_TILES.has(p.slug)) {
-    return `<div class="visual" style="--tone:${escapeHtml(tone)}"><img src="/img/software/${escapeHtml(p.slug)}.jpg?v=2" alt="${escapeHtml(p.name)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" width="600" height="600"></div>`;
+    return `<div class="visual" style="--tone:${escapeHtml(tone)}"><img src="/img/software/${escapeHtml(p.slug)}.jpg?v=3" alt="${escapeHtml(p.name)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" width="600" height="600"></div>`;
   }
   return `<div class="visual is-art" style="--tone:${escapeHtml(tone)}">${artSvg(p.art_type, p.name)}</div>`;
 }
