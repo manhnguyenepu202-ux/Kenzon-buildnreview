@@ -13,6 +13,7 @@ import { checkCredentials, ensureCsrf, verifyCsrf, requireAdmin, loginLocked, re
 import { slugify, lines, parseSpecs, specsToText } from '../lib/helpers.js';
 import { ART_TYPES } from '../lib/art.js';
 import { now } from '../db/index.js';
+import { listSubscribers } from '../models/subscribers.js';
 
 const r = Router();
 const wrap = (fn) => (req, res, next) => fn(req, res, next).catch(next);
@@ -61,6 +62,13 @@ r.post('/logout', verifyCsrf, (req, res) => {
 
 r.use(requireAdmin);
 r.post('*', (req, res, next) => (req.is('multipart/form-data') ? next() : verifyCsrf(req, res, next)));
+
+/* ---------------- email signups ---------------- */
+r.get('/subscribers.csv', wrap(async (req, res) => {
+  const rows = await listSubscribers();
+  res.type('text/csv').attachment('subscribers.csv');
+  res.send(['email,source,signed_up_utc', ...rows.map((s) => `${s.email},${s.source || ''},${s.created_at || ''}`)].join('\n'));
+}));
 
 /* ---------------- dashboard ---------------- */
 r.get('/', wrap(async (req, res) => {

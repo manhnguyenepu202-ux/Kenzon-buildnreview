@@ -106,6 +106,12 @@ function tables(t) {
       skey ${t.str(80)} NOT NULL PRIMARY KEY,
       svalue ${t.text}
     )${t.tail}`,
+    `CREATE TABLE IF NOT EXISTS subscribers (
+      id ${t.id},
+      email ${t.str(190)} NOT NULL UNIQUE,
+      source ${t.str(60)},
+      created_at ${t.date}
+    )${t.tail}`,
     `CREATE TABLE IF NOT EXISTS media (
       id ${t.id},
       filename ${t.str(255)},

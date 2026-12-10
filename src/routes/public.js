@@ -8,6 +8,7 @@ import { getMedia } from '../models/settings.js';
 import { markdown, slugify, absUrl, truncate, isoDate } from '../lib/helpers.js';
 import { blackFriday } from '../deals/black-friday.js';
 import { listPosts, getPost } from '../models/blog.js';
+import { cleanEmail, addSubscriber } from '../models/subscribers.js';
 
 const r = Router();
 const wrap = (fn) => (req, res, next) => fn(req, res, next).catch(next);
@@ -279,6 +280,28 @@ for (const [slug, meta] of Object.entries(staticPages)) {
     res.render(`pages/${slug}`, { page: { ...meta, canonical: `/en/${slug}/` }, scoreKeys: SCORE_KEYS, weights: SCORE_WEIGHTS });
   });
 }
+
+/* ---------- email signup (3D printer guide) ---------- */
+const signups = new Map(); // ip -> { n, reset }
+function tooMany(ip) {
+  const t = Date.now();
+  if (signups.size > 5000) signups.clear();
+  const s = signups.get(ip);
+  if (!s || s.reset < t) { signups.set(ip, { n: 1, reset: t + 10 * 60 * 1000 }); return false; }
+  s.n += 1;
+  return s.n > 5;
+}
+
+r.post('/subscribe', wrap(async (req, res) => {
+  const guide = '/en/3d-printer-guide/';
+  const done = `${guide}checklist/`;
+  if (req.body?.website) return res.redirect(303, done); // honeypot: bots fill every field
+  if (tooMany(req.ip)) return res.redirect(303, `${guide}?signup=slow`);
+  const email = cleanEmail(req.body?.email);
+  if (!email) return res.redirect(303, `${guide}?signup=invalid`);
+  await addSubscriber(email, '3d-printer-guide');
+  res.redirect(303, done);
+}));
 
 /* ---------- affiliate redirect ---------- */
 r.get(['/go', '/go/', '/go/:slug'], wrap(async (req, res) => {
