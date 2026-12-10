@@ -15,7 +15,7 @@
   const fullTitle = docTitle;
   const ogTitle = page.title;
   const canonical = page.canonical ? h.absUrl(page.canonical) : null;
-  const ogImage = page.image ? (page.image.startsWith('http') ? page.image : h.absUrl(page.image)) : h.absUrl('/img/og.png');
+  const ogImage = page.image ? (page.image.startsWith('http') ? page.image : h.absUrl(page.image)) : h.absUrl('/img/og.png?v=2');
   const ld = typeof jsonLd !== 'undefined' ? jsonLd : [];
 %><!doctype html>
 <html lang="en">
