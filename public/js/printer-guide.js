@@ -75,16 +75,14 @@ if (err) {
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 
-/* Google Ads conversion: fill in both values from Google Ads > Goals > Conversions. */
-const ADS_ID = '';      /* 'AW-XXXXXXXXXX' */
-const ADS_LABEL = '';   /* conversion label */
-if (ADS_ID) {
-  const s = document.createElement('script'); s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID; document.head.appendChild(s);
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function(){ window.dataLayer.push(arguments); };
-  window.gtag('js', new Date()); window.gtag('config', ADS_ID);
-  grid.addEventListener('click', e => {
-    if (e.target.closest('a[rel~="sponsored"]') && ADS_LABEL) window.gtag('event', 'conversion', { send_to: ADS_ID + '/' + ADS_LABEL });
-  });
-}
+/* Google Ads conversion: count a click on any sponsored (brand) link. */
+const ADS_ID = 'AW-17948545545';
+const ADS_LABEL = 'rRzqCOmOkMkdEImkxO5C';
+const s = document.createElement('script'); s.async = true;
+s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID; document.head.appendChild(s);
+window.dataLayer = window.dataLayer || [];
+window.gtag = function(){ window.dataLayer.push(arguments); };
+window.gtag('js', new Date()); window.gtag('config', ADS_ID);
+document.addEventListener('click', e => {
+  if (e.target.closest('a[rel~="sponsored"], a[href^="https://bambulab.com"]')) window.gtag('event', 'conversion', { send_to: ADS_ID + '/' + ADS_LABEL, value: 1.0, currency: 'VND' });
+});

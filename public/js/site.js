@@ -192,16 +192,25 @@
     });
   }
 
-  /* ---------- Google Analytics (only when an ID is set in Admin > Settings) ---------- */
+  /* ---------- Google Ads conversion + Google Analytics (GA only when an ID is set in Admin > Settings) ---------- */
+  const ADS_ID = 'AW-17948545545';
+  const ADS_SEND_TO = ADS_ID + '/rRzqCOmOkMkdEImkxO5C';
   const ga = document.body.dataset.ga;
-  if (ga) {
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
-    window.gtag('config', ga);
-    document.addEventListener('click', (e) => {
-      const a = e.target.closest('a[href^="/go/"]');
-      if (a) window.gtag('event', 'affiliate_click', { link_url: a.getAttribute('href') });
-    });
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', ADS_ID);
+  if (ga) window.gtag('config', ga);
+  else {
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID;
+    document.head.appendChild(tag);
   }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[rel~="sponsored"], a[href^="/go/"]');
+    if (!a) return;
+    window.gtag('event', 'conversion', { send_to: ADS_SEND_TO, value: 1.0, currency: 'VND' });
+    if (ga) window.gtag('event', 'affiliate_click', { send_to: ga, link_url: a.getAttribute('href') });
+  });
 })();
