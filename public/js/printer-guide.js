@@ -50,7 +50,7 @@ BRANDS.forEach(b=>{
   grid.appendChild(el);
 });
 
-document.getElementById('go').addEventListener('click',()=>{
+document.getElementById('go')?.addEventListener('click',()=>{
   const v = n => (document.querySelector('input[name="'+n+'"]:checked')||{}).value;
   const use=v('use'), skill=v('skill'), multi=v('multi'), out=document.getElementById('result');
   out.style.display='block';
