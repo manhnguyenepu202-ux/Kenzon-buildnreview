@@ -23,7 +23,7 @@ related: bambu-lab-a1-mini, bambu-lab-a1, creality-ender-3-v3-se, flashforge-adv
 | [Flashforge AD5X](/en/review/flashforge-ad5x/) | Cheapest colour pick here | $349 | 220 × 220 × 220 mm |
 | [Anycubic Kobra X Combo](/en/review/anycubic-kobra-x-combo/) | More colours | $519 | 260 × 260 × 260 mm |
 
-Prices were checked in early December 2026 and change often. Our review pages may show an earlier price, so confirm the figure at checkout.
+Prices were checked in early December 2026 and change often. Confirm the figure at checkout.
 
 ## How we choose
 
@@ -144,4 +144,4 @@ Still deciding? Use our free [3D printer buying checklist](/en/3d-printer-guide/
 
 ## Sources
 
-Prices: the Creality, Flashforge, Anycubic and ELEGOO US store pages, read on 10 December 2026, and BambuHub's log of Bambu Lab's US store (1 December 2026). Tests: Tom's Hardware, How To Mechatronics, TechGearLab, Make:, FauxHammer, TechRadar and How-To Geek, as linked on each review page.
+Prices: the Creality, Flashforge, Anycubic and ELEGOO US store pages, checked in early December 2026, and BambuHub's log of Bambu Lab's US store (1 December 2026). Tests: Tom's Hardware, How To Mechatronics, TechGearLab, Make:, FauxHammer, TechRadar and How-To Geek, as linked on each review page.
