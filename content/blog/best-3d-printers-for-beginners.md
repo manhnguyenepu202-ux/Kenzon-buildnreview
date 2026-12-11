@@ -19,7 +19,7 @@ related: bambu-lab-a1-mini, bambu-lab-a1, creality-ender-3-v3-se, flashforge-adv
 | [Bambu Lab A1 mini](/en/review/bambu-lab-a1-mini/) | Most first-time users | $199 | 180 × 180 × 180 mm |
 | [Bambu Lab A1](/en/review/bambu-lab-a1/) | Bigger prints | $259 | 256 × 256 × 256 mm |
 | [Creality Ender-3 V3 SE](/en/review/creality-ender-3-v3-se/) | Smallest budget | $169 | 220 × 220 × 250 mm |
-| [Flashforge Adventurer 5M](/en/review/flashforge-adventurer-5m/) | Speed on a budget | $239 | 220 × 220 × 220 mm |
+| [Flashforge Adventurer 5M](/en/review/flashforge-adventurer-5m/) | Speed on a budget | $249 | 220 × 220 × 220 mm |
 | [Flashforge AD5X](/en/review/flashforge-ad5x/) | Cheapest colour pick here | $349 | 220 × 220 × 220 mm |
 | [Anycubic Kobra X Combo](/en/review/anycubic-kobra-x-combo/) | More colours | $519 | 260 × 260 × 260 mm |
 
@@ -42,7 +42,7 @@ Build volume matters, and it is easy to compare. This is our own math: width × 
 |---|---|---|
 | Ender-3 V3 SE | 12.1 L | 7.2 |
 | Bambu Lab A1 | 16.8 L | 6.5 |
-| Adventurer 5M | 10.6 L | 4.5 |
+| Adventurer 5M | 10.6 L | 4.3 |
 | Kobra X Combo | 17.6 L | 3.4 |
 | AD5X | 10.6 L | 3.0 |
 | A1 mini | 5.8 L | 2.9 |
