@@ -292,14 +292,21 @@ function tooMany(ip) {
   return s.n > 5;
 }
 
+// Each signup form names its list; unknown or missing values use the printer guide.
+const SIGNUP_LISTS = {
+  '3d-printer-guide': '/en/3d-printer-guide/',
+  '3d-design': '/en/3d-design-software-for-3d-printing/',
+};
+
 r.post('/subscribe', wrap(async (req, res) => {
-  const guide = '/en/3d-printer-guide/';
-  const done = `${guide}checklist/`;
+  const list = Object.hasOwn(SIGNUP_LISTS, req.body?.list) ? req.body.list : '3d-printer-guide';
+  const page = SIGNUP_LISTS[list];
+  const done = `${page}checklist/`;
   if (req.body?.website) return res.redirect(303, done); // honeypot: bots fill every field
-  if (tooMany(req.ip)) return res.redirect(303, `${guide}?signup=slow`);
+  if (tooMany(req.ip)) return res.redirect(303, `${page}?signup=slow#checklist`);
   const email = cleanEmail(req.body?.email);
-  if (!email) return res.redirect(303, `${guide}?signup=invalid`);
-  await addSubscriber(email, '3d-printer-guide');
+  if (!email) return res.redirect(303, `${page}?signup=invalid#checklist`);
+  await addSubscriber(email, list);
   res.redirect(303, done);
 }));
 

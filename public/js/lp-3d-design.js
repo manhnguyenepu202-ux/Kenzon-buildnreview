@@ -16,4 +16,10 @@
   });
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
+  const signup = new URLSearchParams(location.search).get('signup');
+  const err = document.getElementById('signupError');
+  if (signup && err) {
+    err.textContent = signup === 'slow' ? 'Too many tries. Please wait a few minutes.' : 'Please enter a valid email address.';
+    err.hidden = false;
+  }
 })();
