@@ -296,6 +296,7 @@ function tooMany(ip) {
 const SIGNUP_LISTS = {
   '3d-printer-guide': '/en/3d-printer-guide/',
   '3d-design': '/en/3d-design-software-for-3d-printing/',
+  '3d-design-ads': '/en/3d-design-tools/',
 };
 
 r.post('/subscribe', wrap(async (req, res) => {

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Design Tool Checklist | BuildNReview</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f5ee;--cream-2:#f2ede2;--card:#fbf8f2;--line:#e7e0d1;--line-2:#d9d0bd;--white:#fff;--ink:#111318;--ink-2:#2a2d36;--muted:#5f6371;--night:#0b0e17;--night-2:#141a2b;--night-line:#262d42;--on-night:#f4f1ea;--on-night-muted:#a7adbf;--lime:#d4f34a;--lime-2:#c4e534;--lime-ink:#1b2300;--good:#1f7a4d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:16px}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+em.s,h1 em,h2 em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.06;letter-spacing:-.03em;font-weight:800}
+h1 em{color:var(--lime);font-size:1.08em}
+h2{font-size:clamp(27px,3.4vw,40px);line-height:1.15;letter-spacing:-.025em;font-weight:800;margin-bottom:12px}
+h3{font-size:18px;letter-spacing:-.01em;margin-bottom:6px}
+header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--night);color:var(--lime);display:grid;place-items:center;font-style:normal;font-weight:800}
+.brand em{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:var(--lime-ink);font-weight:700;text-decoration:none;border-radius:999px;padding:15px 28px;transition:background .15s,transform .15s}
+.btn:hover{background:var(--lime-2);transform:translateY(-1px)}
+.btn.sm{padding:10px 18px;font-size:14px}
+.btn.dark{background:var(--night);color:var(--on-night)}.btn.dark:hover{background:var(--night-2)}
+.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(212,243,74,.14),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(86,112,255,.2),transparent 60%),var(--night);color:var(--on-night);padding:68px 0 74px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+.kicker{display:inline-block;border:1px solid var(--night-line);background:var(--night-2);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--on-night-muted);margin-bottom:22px}
+.lead{color:var(--on-night-muted);font-size:18px;margin:20px 0 30px;max-width:520px}
+.small{font-size:13px;color:var(--on-night-muted);margin-top:18px;max-width:480px}
+.shot{border:1px solid var(--night-line);border-radius:22px;overflow:hidden;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.shot img{width:100%}
+section.block{padding:76px 0}section.alt{background:var(--cream-2);border-block:1px solid var(--line)}
+.sub{color:var(--muted);max-width:620px;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card p{color:var(--muted);font-size:15px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--lime);color:var(--lime-ink);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.tag{display:inline-block;font-size:11px;font-weight:700;background:var(--night);color:var(--lime);border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:center}
+.tall{max-width:380px;margin:0 auto;width:100%}
+ul.ticks{list-style:none;margin:22px 0 30px}
+ul.ticks li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}
+ul.ticks li::before{content:"\2713";position:absolute;left:4px;color:var(--good);font-weight:800}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column}
+.plan.pro{border:2px solid var(--night)}
+.price{font-size:42px;font-weight:800;letter-spacing:-.03em;margin:6px 0 0}.price span{font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0}
+.plan ul.ticks{flex:1;font-size:15px}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.yes{border-top:4px solid var(--good)}.no{border-top:4px solid var(--line-2)}
+.honest{background:var(--card);border:1px dashed var(--line-2);border-radius:16px;padding:22px 26px;margin-top:22px;color:var(--ink-2)}
+details{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:10px;max-width:100%}
+summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin-top:10px}
+.final{background:var(--night);color:var(--on-night);border-radius:26px;padding:56px 30px;text-align:center}
+.final p{color:var(--on-night-muted);margin-bottom:28px}
+footer{background:var(--night);color:var(--on-night-muted);padding:40px 0 48px;font-size:13px;margin-top:76px}
+.disc{border:1px solid var(--night-line);background:var(--night-2);border-radius:14px;padding:18px 20px;margin-bottom:20px}
+footer a{color:var(--on-night);margin-right:18px}
+.sticky{display:none}
+@media(max-width:860px){
+.hero{padding:44px 0 50px}.hero .wrap,.split,.cards,.plans,.fit{grid-template-columns:1fr}.hero .wrap{gap:32px}
+section.block{padding:54px 0}header .btn{display:none}header .btn.dark{display:inline-flex}
+.sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:rgba(11,14,23,.95);z-index:30}
+.sticky .btn{width:100%;justify-content:center;padding:13px}footer{padding-bottom:110px}}
+
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.tool{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.tool>img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.tool h3{font-size:23px;margin:0}.for{color:var(--good);font-weight:700;font-size:14px;margin:2px 0 10px}
+.tool p{color:var(--muted);font-size:15px}
+dl{margin:16px 0 20px;font-size:14px;flex:1}
+dl div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:700}dd{color:var(--ink-2)}
+.body .btn{align-self:flex-start}
+.scroll{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:18px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line)}
+th{background:var(--card)}tr:last-child td{border:0}td a{font-weight:700}
+@media(max-width:860px){.tools{grid-template-columns:1fr}.sub{margin-bottom:24px}}
+.signup{display:flex;flex-wrap:wrap;gap:12px;max-width:620px}.signup input[type=email]{flex:1;min-width:230px;border:1px solid var(--line-2);border-radius:999px;padding:15px 22px;font:inherit}.signup button{border:0;font:inherit;font-weight:700;cursor:pointer}.signup p{width:100%;color:#a3231f}.signup .hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="https://buildnreview.com/en/"><i>B</i><span>BuildN<em>Review</em></span></a>
+<span class="nav"><a class="btn sm dark" href="/en/">Visit BuildNReview</a> <a class="btn sm" href="../">Compare tools</a></span>
+</div></header>
+<main>
+<section class="block"><div class="wrap">
+<h2>Your checklist: <em>before you pay for a 3D design tool</em></h2>
+<p class="sub">Based on what each maker publishes, checked December 14, 2026. We haven't tested these tools hands-on. Some links are affiliate links: we may earn a commission if you buy, at no extra cost to you.</p>
+<ul class="ticks">
+<li><strong>Export format.</strong> Check that the plan you will use exports a format your slicer opens, such as STL or 3MF. Watch for this on Hyper3D and Womp.</li>
+<li><strong>License.</strong> Several free tiers are personal or non-commercial only. Read the license before you sell a print.</li>
+<li><strong>Public or private.</strong> Tripo lists free models as public. Do not upload anything you want to keep private.</li>
+<li><strong>Credits.</strong> Generators such as 3D AI Studio charge credits, so count the retries, not only the first try.</li>
+<li><strong>Figure or part.</strong> Picture-based tools suit figures and decor. Use CAD such as Fusion or Shapr3D when dimensions matter.</li>
+<li><strong>Start free.</strong> Try the free tier on one real project before paying.</li>
+</ul>
+<p><a class="btn" href="https://tripo.pxf.io/R0rW3v" target="_blank" rel="sponsored noopener">Try Tripo &rarr;</a>
+<a class="btn" href="https://hyper3d.ai/" target="_blank" rel="noopener nofollow">Visit Hyper3D &rarr;</a>
+<a class="btn" href="https://www.3daistudio.com/" target="_blank" rel="noopener nofollow">Visit 3D AI Studio &rarr;</a></p>
+<p style="margin-top:22px"><a class="btn dark" href="../">Back to the 9-tool comparison</a> <a class="btn dark" href="/en/">Visit BuildNReview</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="disc">Affiliate disclosure: BuildNReview is an independent review site. We earn commissions from qualifying purchases made through some links on this page. Brand names, logos and product images belong to their respective owners. We are not affiliated with, endorsed by, or an official site of any brand mentioned. Prices, specs and availability change, so confirm on the seller's website.</div>
+<a href="/en/disclosure/">Disclosure</a><a href="/en/privacy/">Privacy</a><a href="/en/about/">About</a>
+<p style="margin-top:14px">&copy; <span id="year">2026</span> BuildNReview</p>
+</div></footer>
+<script src="/js/lp-3d-design.js" defer></script>
+</body>
+</html>
