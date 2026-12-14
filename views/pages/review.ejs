@@ -71,7 +71,7 @@
       <p class="disclosure-line"><%= settings.disclosure_short %> <a href="/en/disclosure/">Learn more</a></p>
       <% if (h.amazonUrl(p)) { %><p class="disclosure-line">As an Amazon Associate we earn from qualifying purchases.</p><% } %>
       <% if (p.is_sample) { %>
-        <p class="notice"><strong>Preview review.</strong> Compiled from manufacturer specifications and published information. We will update the scores after hands-on testing.</p>
+        <p class="notice"><strong>Preview review.</strong> Compiled from manufacturer specifications and published information. We haven't tested it hands-on, so the scores are provisional.</p>
       <% } %>
 
       <section class="verdict">
@@ -99,7 +99,7 @@
             <strong><%= v.toFixed(1) %></strong>
           </div>
         <% }) %>
-        <p class="small-print">Overall = 35% <%= labels.performance %> + 25% <%= labels.quality %> + 20% <%= labels.ease %> + 20% <%= labels.value %>. <a href="/en/how-we-test/">How we test</a></p>
+        <p class="small-print">Overall = 35% <%= labels.performance %> + 25% <%= labels.quality %> + 20% <%= labels.ease %> + 20% <%= labels.value %>. Scores are editorial estimates from published specs and sources, not hands-on tests. <a href="/en/how-we-test/">How we review</a></p>
       </section>
 
       <% if (!p.affiliate_url || sponsor) { %><%- include('../partials/sponsor', { sponsor, compact: false }) %><% } %>

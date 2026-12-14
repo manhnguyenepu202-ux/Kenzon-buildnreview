@@ -270,7 +270,7 @@ r.get('/api/search', wrap(async (req, res) => {
 
 /* ---------- static pages ---------- */
 const staticPages = {
-  'how-we-test': { title: 'How we test and score', description: 'Our review process, the four scoring criteria and how the overall score is weighted.' },
+  'how-we-test': { title: 'How we review and score', description: 'Our review process, the four scoring criteria and how the overall score is weighted.' },
   disclosure: { title: 'Affiliate disclosure', description: 'How BuildNReview earns money and why it never changes our verdicts.' },
   about: { title: 'About BuildNReview', description: 'Who we are and why we review 3D printers, DIY tools and home appliances.' },
   privacy: { title: 'Privacy policy', description: 'What data BuildNReview collects and how it is used.' },

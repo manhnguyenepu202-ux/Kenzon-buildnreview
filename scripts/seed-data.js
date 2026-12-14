@@ -32,7 +32,7 @@ const categories = [
   {
     slug: 'home', name: 'Home Appliances', group_name: 'Home', sort_order: 4, art_type: 'robot-vacuum', tone: '#26a69a',
     image_url: '',
-    blurb: 'Air fryers, robot vacuums and cordless stick vacuums tested for real kitchens and real floors.',
+    blurb: 'Air fryers, robot vacuums and cordless stick vacuums compared for real kitchens and real floors.',
     score_labels: { performance: 'Performance', quality: 'Build quality', ease: 'Ease of use and cleaning', value: 'Value' },
     sponsor: 'snapmaker-u1',
   },
