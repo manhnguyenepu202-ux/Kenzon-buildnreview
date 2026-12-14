@@ -79,6 +79,9 @@ export async function syncContent({ log = console.log } = {}) {
     added.guides++;
   }
 
+  // Reword a seeded blurb that claimed testing; only touches the exact old wording.
+  await run("UPDATE categories SET blurb = REPLACE(blurb, 'vacuums tested for real', 'vacuums compared for real') WHERE slug = 'home'");
+
   const total = Object.values(added).reduce((a, b) => a + b, 0);
   if (replaced) log(`[content] replaced ${replaced} existing rows.`);
   if (total) log(`[content] published ${added.categories} categories, ${added.products} reviews, ${added.comparisons} comparisons, ${added.guides} guides.`);
