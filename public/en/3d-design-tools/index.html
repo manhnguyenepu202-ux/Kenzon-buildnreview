@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 3D Design Tools for 3D Printing Compared | BuildNReview</title>
+<meta name="description" content="Compare 9 3D design tools for printing: free limits, prices, export formats and who each one suits.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://buildnreview.com/en/3d-design-software-for-3d-printing/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f5ee;--cream-2:#f2ede2;--card:#fbf8f2;--line:#e7e0d1;--line-2:#d9d0bd;--white:#fff;--ink:#111318;--ink-2:#2a2d36;--muted:#5f6371;--night:#0b0e17;--night-2:#141a2b;--night-line:#262d42;--on-night:#f4f1ea;--on-night-muted:#a7adbf;--lime:#d4f34a;--lime-2:#c4e534;--lime-ink:#1b2300;--good:#1f7a4d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:16px}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+em.s,h1 em,h2 em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.06;letter-spacing:-.03em;font-weight:800}
+h1 em{color:var(--lime);font-size:1.08em}
+h2{font-size:clamp(27px,3.4vw,40px);line-height:1.15;letter-spacing:-.025em;font-weight:800;margin-bottom:12px}
+h3{font-size:18px;letter-spacing:-.01em;margin-bottom:6px}
+header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--night);color:var(--lime);display:grid;place-items:center;font-style:normal;font-weight:800}
+.brand em{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:var(--lime-ink);font-weight:700;text-decoration:none;border-radius:999px;padding:15px 28px;transition:background .15s,transform .15s}
+.btn:hover{background:var(--lime-2);transform:translateY(-1px)}
+.btn.sm{padding:10px 18px;font-size:14px}
+.btn.dark{background:var(--night);color:var(--on-night)}.btn.dark:hover{background:var(--night-2)}
+.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(212,243,74,.14),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(86,112,255,.2),transparent 60%),var(--night);color:var(--on-night);padding:68px 0 74px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+.kicker{display:inline-block;border:1px solid var(--night-line);background:var(--night-2);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--on-night-muted);margin-bottom:22px}
+.lead{color:var(--on-night-muted);font-size:18px;margin:20px 0 30px;max-width:520px}
+.small{font-size:13px;color:var(--on-night-muted);margin-top:18px;max-width:480px}
+.shot{border:1px solid var(--night-line);border-radius:22px;overflow:hidden;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.shot img{width:100%}
+section.block{padding:76px 0}section.alt{background:var(--cream-2);border-block:1px solid var(--line)}
+.sub{color:var(--muted);max-width:620px;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card p{color:var(--muted);font-size:15px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--lime);color:var(--lime-ink);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.tag{display:inline-block;font-size:11px;font-weight:700;background:var(--night);color:var(--lime);border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:center}
+.tall{max-width:380px;margin:0 auto;width:100%}
+ul.ticks{list-style:none;margin:22px 0 30px}
+ul.ticks li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line)}
+ul.ticks li::before{content:"\2713";position:absolute;left:4px;color:var(--good);font-weight:800}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column}
+.plan.pro{border:2px solid var(--night)}
+.price{font-size:42px;font-weight:800;letter-spacing:-.03em;margin:6px 0 0}.price span{font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0}
+.plan ul.ticks{flex:1;font-size:15px}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.yes{border-top:4px solid var(--good)}.no{border-top:4px solid var(--line-2)}
+.honest{background:var(--card);border:1px dashed var(--line-2);border-radius:16px;padding:22px 26px;margin-top:22px;color:var(--ink-2)}
+details{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:10px;max-width:100%}
+summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin-top:10px}
+.final{background:var(--night);color:var(--on-night);border-radius:26px;padding:56px 30px;text-align:center}
+.final p{color:var(--on-night-muted);margin-bottom:28px}
+footer{background:var(--night);color:var(--on-night-muted);padding:40px 0 48px;font-size:13px;margin-top:76px}
+.disc{border:1px solid var(--night-line);background:var(--night-2);border-radius:14px;padding:18px 20px;margin-bottom:20px}
+footer a{color:var(--on-night);margin-right:18px}
+.sticky{display:none}
+@media(max-width:860px){
+.hero{padding:44px 0 50px}.hero .wrap,.split,.cards,.plans,.fit{grid-template-columns:1fr}.hero .wrap{gap:32px}
+section.block{padding:54px 0}header .btn{display:none}header .btn.dark{display:inline-flex}
+.sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:rgba(11,14,23,.95);z-index:30}
+.sticky .btn{width:100%;justify-content:center;padding:13px}footer{padding-bottom:110px}}
+
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.tool{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.tool>img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.tool h3{font-size:23px;margin:0}.for{color:var(--good);font-weight:700;font-size:14px;margin:2px 0 10px}
+.tool p{color:var(--muted);font-size:15px}
+dl{margin:16px 0 20px;font-size:14px;flex:1}
+dl div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:700}dd{color:var(--ink-2)}
+.body .btn{align-self:flex-start}
+.scroll{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:18px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line)}
+th{background:var(--card)}tr:last-child td{border:0}td a{font-weight:700}
+@media(max-width:860px){.tools{grid-template-columns:1fr}.sub{margin-bottom:24px}}
+.signup{display:flex;flex-wrap:wrap;gap:12px;max-width:620px}.signup input[type=email]{flex:1;min-width:230px;border:1px solid var(--line-2);border-radius:999px;padding:15px 22px;font:inherit}.signup button{border:0;font:inherit;font-weight:700;cursor:pointer}.signup p{width:100%;color:#a3231f}.signup .hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="https://buildnreview.com/en/"><i>B</i><span>BuildN<em>Review</em></span></a>
+<span class="nav"><a class="btn sm dark" href="/en/">Visit BuildNReview</a> <a class="btn sm" href="#tools">Compare tools</a></span>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div>
+<span class="kicker">For 3D printer owners</span>
+<h1>Find the design tool for <em>your next print</em></h1>
+<p class="lead">9 tools compared, from turning a sketch into a figure to drawing a bracket that fits.</p>
+<a class="btn" href="#tools">Compare the 9 tools <span aria-hidden="true">&darr;</span></a>
+<p class="small">Some links are affiliate links: we may earn a commission if you buy, at no extra cost to you. We haven't tested these tools hands-on.</p>
+</div>
+<div class="shot"><img src="/img/lp-3d-design/model-split-parts.webp" width="1140" height="866" alt="Orc figurine model assembled and split into printable parts" fetchpriority="high"></div>
+</div></div>
+
+<section class="block"><div class="wrap">
+<h2>Pick by <em>what you print</em></h2>
+<p class="sub">Grouped by the job they suit, not ranked.</p>
+<div class="scroll"><table><thead><tr><th>Tool</th><th>Best for</th><th>Paid plan</th><th>Export</th></tr></thead><tbody><tr><td><a href="#tripo">Tripo</a></td><td>Figures from a photo or sketch</td><td>Pro $20/mo, billed $240 a year</td><td>STL, 3MF, OBJ</td></tr><tr><td><a href="#hyper3d">Hyper3D</a></td><td>Detailed models from images or prompts</td><td>Creator $30/mo, or $24/mo billed yearly</td><td>Varies by plan</td></tr><tr><td><a href="#sloyd">Sloyd</a></td><td>Minis from a photo or prompt</td><td>Plus $15/mo, or $150 a year</td><td>STL, OBJ</td></tr><tr><td><a href="#3d-ai-studio">3D AI Studio</a></td><td>A toolbox of generators</td><td>Basic from $19/mo</td><td>STL, OBJ and others</td></tr><tr><td><a href="#tinkercad">Tinkercad</a></td><td>First-time designers</td><td>No paid tier needed</td><td>STL, OBJ</td></tr><tr><td><a href="#womp">Womp</a></td><td>Playful shapes in the browser</td><td>Pro $9.99/mo</td><td>Multiple formats</td></tr><tr><td><a href="#fusion">Autodesk Fusion</a></td><td>Functional parts that must fit</td><td>$680 a year, or $85/mo</td><td>3D printing supported</td></tr><tr><td><a href="#shapr3d">Shapr3D</a></td><td>CAD on iPad, Mac or Windows</td><td>From $17/mo</td><td>STL, 3MF; more on paid plans</td></tr><tr><td><a href="#selfcad">SelfCAD</a></td><td>Modeling and slicing in one place</td><td>Pro $14.99/mo, or $11.99 billed yearly</td><td>STL</td></tr></tbody></table></div>
+</div></section>
+
+<section class="block alt" id="tools"><div class="wrap">
+<h2>The <em>9 tools</em></h2>
+<p class="sub">Figure and decor generators first, then beginner modelers, then CAD.</p>
+<div class="tools"><article class="tool" id="tripo"><img src="/img/lp-3d-design/card-tripo.webp" width="800" height="500" alt="Orc figurine model assembled and split into printable parts" loading="lazy">
+<div class="body"><h3>Tripo</h3><div class="for">Figures from a photo or sketch</div><p>Upload a picture and get a model to refine. Its Pro auto-split divides large prints into parts.</p>
+<dl><div><dt>Free</dt><dd>200 credits a month, public models, non-commercial</dd></div><div><dt>Paid</dt><dd>Pro $20/mo, billed $240 a year</dd></div><div><dt>Export</dt><dd>STL, 3MF, OBJ</dd></div><div><dt>Watch out</dt><dd>Auto-split is listed under Pro</dd></div></dl><a class="btn" href="https://tripo.pxf.io/R0rW3v" target="_blank" rel="sponsored noopener">Try Tripo <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="hyper3d"><img src="/img/lp-3d-design/card-hyper3d.webp" width="800" height="500" alt="Robot model with a glowing red core" loading="lazy">
+<div class="body"><h3>Hyper3D</h3><div class="for">Detailed models from images or prompts</div><p>Builds detailed 3D models from a reference image, sketch or text prompt.</p>
+<dl><div><dt>Free</dt><dd>Free previews, basic generation, 10 private assets</dd></div><div><dt>Paid</dt><dd>Creator $30/mo, or $24/mo billed yearly</dd></div><div><dt>Export</dt><dd>Varies by plan</dd></div><div><dt>Watch out</dt><dd>Export rights are broader on paid plans; check that STL is included</dd></div></dl><a class="btn" href="https://hyper3d.ai/" target="_blank" rel="noopener nofollow">Visit Hyper3D <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="sloyd"><img src="/img/lp-3d-design/card-sloyd.webp" width="800" height="500" alt="Armored knight miniature on a round base" loading="lazy">
+<div class="body"><h3>Sloyd</h3><div class="for">Minis from a photo or prompt</div><p>Generates figurines from an image or a text prompt, and also offers editable templates.</p>
+<dl><div><dt>Free</dt><dd>Guest tier, personal use only</dd></div><div><dt>Paid</dt><dd>Plus $15/mo, or $150 a year</dd></div><div><dt>Export</dt><dd>STL, OBJ</dd></div><div><dt>Watch out</dt><dd>Plus does not allow reselling on marketplaces</dd></div></dl><a class="btn" href="https://www.sloyd.ai/" target="_blank" rel="noopener nofollow">Visit Sloyd <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="3d-ai-studio"><img src="/img/lp-3d-design/card-3d-ai-studio.webp" width="800" height="500" alt="Fantasy war hammer model" loading="lazy">
+<div class="body"><h3>3D AI Studio</h3><div class="for">A toolbox of generators</div><p>Creates models from text or images, with extra tools for remeshing and textures.</p>
+<dl><div><dt>Free</dt><dd>Free starting credits</dd></div><div><dt>Paid</dt><dd>Basic from $19/mo</dd></div><div><dt>Export</dt><dd>STL, OBJ and others</dd></div><div><dt>Watch out</dt><dd>Generation is paid for with credits</dd></div></dl><a class="btn" href="https://www.3daistudio.com/" target="_blank" rel="noopener nofollow">Visit 3D AI Studio <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="tinkercad"><img src="/img/lp-3d-design/card-tinkercad.webp" width="800" height="500" alt="Simple purple 3D shape on a blue work plane" loading="lazy">
+<div class="body"><h3>Tinkercad</h3><div class="for">First-time designers</div><p>Build objects in the browser by combining and cutting simple shapes. Made by Autodesk.</p>
+<dl><div><dt>Free</dt><dd>Free</dd></div><div><dt>Paid</dt><dd>No paid tier needed</dd></div><div><dt>Export</dt><dd>STL, OBJ</dd></div><div><dt>Watch out</dt><dd>Basic shapes limit complex sculpting</dd></div></dl><a class="btn" href="https://www.tinkercad.com/" target="_blank" rel="noopener nofollow">Visit Tinkercad <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="womp"><img src="/img/lp-3d-design/card-womp.webp" width="800" height="500" alt="Clear resin keychain with small toy cars inside" loading="lazy">
+<div class="body"><h3>Womp</h3><div class="for">Playful shapes in the browser</div><p>Browser-based modeling with templates such as keychains and keycaps, plus print ordering.</p>
+<dl><div><dt>Free</dt><dd>Starter plan, 300 daily AI credits</dd></div><div><dt>Paid</dt><dd>Pro $9.99/mo</dd></div><div><dt>Export</dt><dd>Multiple formats</dd></div><div><dt>Watch out</dt><dd>Check that STL is offered before you pay</dd></div></dl><a class="btn" href="https://www.womp.com/" target="_blank" rel="noopener nofollow">Visit Womp <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="fusion"><img src="/img/lp-3d-design/card-fusion.webp" width="800" height="500" alt="Person holding a printed part next to a laptop running CAD" loading="lazy">
+<div class="body"><h3>Autodesk Fusion</h3><div class="for">Functional parts that must fit</div><p>Full CAD for brackets, mounts and enclosures where measurements matter.</p>
+<dl><div><dt>Free</dt><dd>Personal use: non-commercial, under $1,000 a year</dd></div><div><dt>Paid</dt><dd>$680 a year, or $85/mo</dd></div><div><dt>Export</dt><dd>3D printing supported</dd></div><div><dt>Watch out</dt><dd>Steeper learning curve than Tinkercad</dd></div></dl><a class="btn" href="https://www.autodesk.com/products/fusion-360/personal" target="_blank" rel="noopener nofollow">Visit Fusion <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="shapr3d"><img src="/img/lp-3d-design/card-shapr3d.webp" width="800" height="500" alt="Tablet showing a lunch box design being edited with a stylus" loading="lazy">
+<div class="body"><h3>Shapr3D</h3><div class="for">CAD on iPad, Mac or Windows</div><p>Precise modeling with a pen or mouse, designed to be quicker to learn than classic CAD.</p>
+<dl><div><dt>Free</dt><dd>2 projects, basic-quality STL and 3MF</dd></div><div><dt>Paid</dt><dd>From $17/mo</dd></div><div><dt>Export</dt><dd>STL, 3MF; more on paid plans</dd></div><div><dt>Watch out</dt><dd>Free export is basic quality</dd></div></dl><a class="btn" href="https://www.shapr3d.com/" target="_blank" rel="noopener nofollow">Visit Shapr3D <span aria-hidden="true">&rarr;</span></a></div></article><article class="tool" id="selfcad"><img src="/img/lp-3d-design/card-selfcad.webp" width="800" height="500" alt="Three stages of a van being modeled from a block" loading="lazy">
+<div class="body"><h3>SelfCAD</h3><div class="for">Modeling and slicing in one place</div><p>Sketching, sculpting and a built-in slicer, on the web or PC.</p>
+<dl><div><dt>Free</dt><dd>Free plan</dd></div><div><dt>Paid</dt><dd>Pro $14.99/mo, or $11.99 billed yearly</dd></div><div><dt>Export</dt><dd>STL</dd></div><div><dt>Watch out</dt><dd>AI features use separate credits</dd></div></dl><a class="btn" href="https://www.selfcad.com/" target="_blank" rel="noopener nofollow">Visit SelfCAD <span aria-hidden="true">&rarr;</span></a></div></article></div>
+<p class="note">Prices and limits checked December 14, 2026 (USD). They can change, so confirm on each maker's website.</p>
+</div></section>
+
+<section class="block alt" id="checklist"><div class="wrap">
+<h2>Free checklist: <em>pick before you pay</em></h2>
+<p class="sub">Six checks on export formats, licenses and costs, plus a few follow-up emails about 3D design tools.</p>
+<form class="signup" action="/subscribe" method="post">
+<p id="signupError" role="alert" hidden></p>
+<input type="hidden" name="list" value="3d-design">
+<input type="email" name="email" maxlength="190" placeholder="Your best email" required aria-label="Your email">
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+<button class="btn" type="submit">Get the checklist</button>
+</form>
+<p class="note">The checklist opens right away. Unsubscribe anytime. <a href="/en/privacy/">Privacy</a></p>
+</div></section>
+
+<section class="block"><div class="wrap">
+<h2>Common <em>questions</em></h2>
+<div style="margin-top:22px"><details><summary>Which tool should a beginner start with?</summary><p>Tinkercad if you want to build from simple shapes. A picture-based tool such as Tripo or Sloyd if you want a figure from a photo or sketch.</p></details><details><summary>Which is better for parts that need exact dimensions?</summary><p>Use CAD such as Fusion or Shapr3D. Generated meshes are better suited to figures and decor.</p></details><details><summary>Can I sell what I print?</summary><p>It depends on the plan. Several free tiers are for personal or non-commercial use only, so read the license before you sell.</p></details><details><summary>Did you test these tools?</summary><p>No. We haven't tested them hands-on. This comparison is based on what each maker publishes.</p></details></div>
+</div></section>
+
+<div class="wrap"><div class="final">
+<h2>Start with <em>one picture</em></h2>
+<p>Try Tripo's Free plan before paying for anything. Free models are public and non-commercial.</p>
+<a class="btn" href="https://tripo.pxf.io/R0rW3v" target="_blank" rel="sponsored noopener">Start free on Tripo <span aria-hidden="true">&rarr;</span></a>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div class="disc">Affiliate disclosure: BuildNReview is an independent review site. We earn commissions from qualifying purchases made through some links on this page. Brand names, logos and product images belong to their respective owners. We are not affiliated with, endorsed by, or an official site of any brand mentioned. Prices, specs and availability change, so confirm on the seller's website.</div>
+<a href="/en/disclosure/">Disclosure</a><a href="/en/privacy/">Privacy</a><a href="/en/about/">About</a>
+<p style="margin-top:14px">&copy; <span id="year">2026</span> BuildNReview</p>
+</div></footer>
+<div class="sticky"><a class="btn" href="#tools">Compare the 9 tools</a></div>
+<script src="/js/lp-3d-design.js" defer></script>
+</body>
+</html>
