@@ -67,6 +67,12 @@ Drying is wasted if the spool goes straight back onto a shelf. Store spools in *
 
 For materials you print a lot, a dry box that feeds straight into the printer keeps the spool dry for the whole of a long print, which matters most for nylon and TPU.
 
+Replacing a spool that is past saving, or stocking up before a long print?
+
+<p><a class="btn btn-dark btn-sm" href="https://sovrn.co/pzetobs" rel="sponsored nofollow noopener" target="_blank">Check filament prices at Walmart</a></p>
+
+*As an affiliate, BuildNReview may earn a commission from this link, at no extra cost to you.*
+
 ## 6. Make Drying a Habit for the Sensitive Stuff
 
 You don’t need to dry every spool of PLA every time. A sensible routine:
