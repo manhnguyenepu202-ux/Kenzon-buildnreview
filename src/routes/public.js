@@ -414,13 +414,23 @@ function withProductBoxes(html, products, h) {
   });
 }
 
+/** Turns HTML entities back into characters (the TOC text is escaped again by the template). */
+function decodeEntities(str) {
+  const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…' };
+  return str
+    .replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(Number(n)))
+    .replace(/&([a-z]+);/gi, (m, n) => (n.toLowerCase() in named ? named[n.toLowerCase()] : m));
+}
+
 /** Adds id anchors to <h2> headings and returns a table of contents. */
 function withAnchors(html) {
   const toc = [];
   const used = new Set();
   const out = html.replace(/<h2>(.*?)<\/h2>/g, (m, inner) => {
-    const text = inner.replace(/<[^>]+>/g, '');
-    let id = slugify(text) || 'section';
+    const raw = inner.replace(/<[^>]+>/g, '');
+    const text = decodeEntities(raw);
+    let id = slugify(raw) || 'section'; // ids unchanged so existing #anchors keep working
     while (used.has(id)) id += '-2';
     used.add(id);
     toc.push({ id, text });
