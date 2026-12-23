@@ -121,6 +121,8 @@ ELEGOO makes its own Mercury wash and cure stations and sells some printers in b
 
 {{product: elegoo-mars-5-ultra}}
 
+Stock moves quickly: when we checked on 22 and 23 December 2026, ELEGOO's US store listed the Saturn 4 Ultra 16K and Mars 5 Ultra as sold out, while Anycubic offered the Photon Mono M7 Pro and Photon Mono 4 with an optional Wash & Cure 3 Plus bundle. Check the store before you order.
+
 The Photon Mono M7 Pro and Saturn 4 Ultra 16K are larger 10-inch class printers with heated vats, which help resin flow evenly in cold rooms. The Photon Mono 4 and Mars 5 Ultra are smaller 7-inch printers that suit miniatures and a smaller wash setup. Our [Photon Mono 4 vs Mars 5 Ultra comparison](/en/compare/anycubic-photon-mono-4-vs-elegoo-mars-5-ultra/) and [Photon Mono M7 Pro vs Saturn 4 Ultra 16K comparison](/en/compare/anycubic-photon-mono-m7-pro-vs-elegoo-saturn-4-ultra-16k/) go into the details.
 
 ## Common problems and fixes

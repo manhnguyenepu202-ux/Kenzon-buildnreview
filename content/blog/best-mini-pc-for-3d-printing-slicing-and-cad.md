@@ -71,7 +71,7 @@ LightBurn, xTool Studio and Falcon Design Space are light on resources. The main
 
 {{product: gmktec-k8-plus}}
 
-The K8 Plus uses AMD's Ryzen 7 8845HS, an 8-core, 16-thread chip that boosts to 5.1 GHz, with Radeon 780M graphics, according to GMKtec. The configured model comes with 32 GB of DDR5-5600 in two slots and a 1 TB PCIe 4.0 SSD, and GMKtec also sells a barebone version if you want to add your own memory and storage.
+The K8 Plus uses AMD's Ryzen 7 8845HS, an 8-core, 16-thread chip that boosts to 5.1 GHz, with Radeon 780M graphics, according to GMKtec. The configured model comes with 32 GB of DDR5-5600 in two slots and a 1 TB PCIe 4.0 SSD, and GMKtec also sells a barebone version if you want to add your own memory and storage. When we checked on 23 December 2026, GMKtec's store listed the barebone version as available and some memory and SSD configurations as unavailable, so check the options before you order.
 
 ![GMKtec K8 Plus mini PC ports and design](https://cdn.shopify.com/s/files/1/0715/1314/5498/files/9.jpg?v=1784801264)
 
