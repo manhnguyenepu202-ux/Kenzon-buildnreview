@@ -11,7 +11,7 @@ related: bambu-lab-p1s, bambu-lab-p2s, bambu-lab-a1
 
 The Bambu Lab P1S is a closed, fast CoreXY printer that works well out of the box. Most owners still add a few extras within the first month: something to handle fumes, a way to print in several colours, decent filament and a spare build plate. Below are four accessories that come up again and again in Amazon listings and owner reviews. We haven't tested any of them hands-on. Everything here comes from the product listings and the customer reviews published there, so treat it as research, not a lab result.
 
-(As an Amazon Associate we earn from qualifying purchases. We may earn a commission from links on our site.)
+(As an Amazon Associate I earn from qualifying purchases. We may earn a commission from links on our site.)
 
 ## 1. Mintion Filter System (HEPA H13 + Activated Carbon)
 

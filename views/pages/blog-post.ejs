@@ -9,7 +9,7 @@
       <h1><%= post.title %></h1>
       <p class="post-lede"><%= post.strapline || post.description %></p>
       <p class="byline">By the BuildNReview team · Published <time datetime="<%= post.date %>"><%= h.fmtDate(post.date) %></time><% if (post.updated && post.updated !== post.date) { %> · Updated <time datetime="<%= post.updated %>"><%= h.fmtDate(post.updated) %></time><% } %> · <%= post.minutes %> min read</p>
-      <p class="post-disclosure">When you buy through links on our site, we may earn an affiliate commission. It never changes our verdicts.<% if (bodyHtml.includes('link.amazon/')) { %> As an Amazon Associate we earn from qualifying purchases.<% } %> <a href="/en/disclosure/">Here’s how it works.</a></p>
+      <p class="post-disclosure">When you buy through links on our site, we may earn an affiliate commission. It never changes our verdicts.<% if (bodyHtml.includes('link.amazon/')) { %> As an Amazon Associate I earn from qualifying purchases.<% } %> <a href="/en/disclosure/">Here’s how it works.</a></p>
     </div>
   </header>
 

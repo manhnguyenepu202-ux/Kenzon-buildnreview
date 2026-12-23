@@ -28,7 +28,7 @@ Repo: manhnguyenepu202-ux/Kenzon-buildnreview, branch main. Hostinger deploys ma
 ## Amazon
 - Tracking IDs: bnr-web-20 (website), bnr-fb-20 (Facebook), bnr-ig-20 (Instagram), bnr-pin-20 (Pinterest). Use each only on its own platform. Pinterest and Instagram posts carry no Amazon links.
 - The website's Amazon button reads `src/lib/amazon.js` (`AMAZON_LINKS`, key = product slug, tracking ID bnr-web-20). Only add a slug when the owner supplies a bnr-web-20 link.
-- Amazon disclosure on pages and posts: "As an Amazon Associate we earn from qualifying purchases."
+- Amazon disclosure on pages and posts: "As an Amazon Associate I earn from qualifying purchases."
 
 ## Do not
 - Do not edit existing content files to add a new product; add a new batch file.

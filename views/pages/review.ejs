@@ -69,7 +69,7 @@
   <div class="wrap review-layout">
     <div class="review-main">
       <p class="disclosure-line"><%= settings.disclosure_short %> <a href="/en/disclosure/">Learn more</a></p>
-      <% if (h.amazonUrl(p)) { %><p class="disclosure-line">As an Amazon Associate we earn from qualifying purchases.</p><% } %>
+      <% if (h.amazonUrl(p)) { %><p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases.</p><% } %>
       <% if (p.is_sample) { %>
         <p class="notice"><strong>Preview review.</strong> Compiled from manufacturer specifications and published information. We haven't tested it hands-on, so the scores are provisional.</p>
       <% } %>
@@ -128,7 +128,7 @@
           <a class="btn btn-lime btn-lg" href="<%= h.goUrl(p) %>" rel="sponsored nofollow noopener" target="_blank"><%= p.affiliate_label || 'Check price' %><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           <% if (h.amazonUrl(p)) { %><a class="btn btn-outline btn-lg" href="<%= h.amazonUrl(p) %>" rel="sponsored nofollow noopener" target="_blank">View on Amazon<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><% } %>
         </div>
-        <% if (h.amazonUrl(p)) { %><p class="disclosure-line">As an Amazon Associate we earn from qualifying purchases.</p><% } %>
+        <% if (h.amazonUrl(p)) { %><p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases.</p><% } %>
       <% } %>
     </div>
 
