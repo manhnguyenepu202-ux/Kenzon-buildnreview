@@ -53,6 +53,11 @@
             <ol><% toc.forEach((t) => { %><li><a href="#<%= t.id %>"><%= t.text %></a></li><% }) %></ol>
           </nav>
         <% } %>
+        <div class="toc">
+          <p class="eyebrow">Maker community</p>
+          <p>Share your builds and get help with failed prints.</p>
+          <p><a class="btn btn-sm btn-dark" href="https://www.facebook.com/groups/2521667391949544" target="_blank" rel="noopener">Join our Facebook group</a></p>
+        </div>
         <div class="toc post-side-more">
           <p class="eyebrow">More from the blog</p>
           <ol><% more.forEach((m) => { %><li><a href="<%= m.url %>"><%= m.title %></a></li><% }) %></ol>
