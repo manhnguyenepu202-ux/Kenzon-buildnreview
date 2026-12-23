@@ -65,7 +65,7 @@ A toolchanger or dual-nozzle printer lets each nozzle run its own temperature, s
 
 {{product: snapmaker-u1}}
 
-The U1 is our first pick if you print colour often. Four independent toolheads, a 270 mm cube build volume and low waste make it the most practical way to print multicolour at a hobbyist price. New owners should read our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/).
+The U1 is our first pick if you print colour often. Four independent toolheads, a 270 mm cube build volume and low waste make it the most practical way to print multicolour at a hobbyist price. New owners should read our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/). Weighing it against a single-nozzle favourite? Read [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/).
 
 ![Creality K2 Combo with CFS](https://cdn.shopify.com/s/files/1/0893/0603/8637/files/K2_Combo-_1.png?v=1762073455)
 
@@ -75,7 +75,7 @@ The K2 Combo is the value route: an enclosed CoreXY with a four-colour CFS for $
 
 {{product: bambu-lab-h2d}}
 
-The H2D is the workshop option: two nozzles, a heated chamber and optional laser and cutter modules. It costs far more, so buy it for the materials and size, not only for colour.
+The H2D is the workshop option: two nozzles, a heated chamber and optional laser and cutter modules. It costs far more, so buy it for the materials and size, not only for colour. Our [Bambu Lab H2D vs H3C comparison](/en/compare/bambu-lab-h2d-vs-bambu-lab-h3c/) shows when nine toolheads make more sense than two nozzles, and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/) sets the two toolchangers side by side.
 
 ## Which should you buy?
 

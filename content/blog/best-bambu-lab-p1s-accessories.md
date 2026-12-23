@@ -27,7 +27,7 @@ Printing ABS, ASA or nylon in a room you live in is where most people start thin
 
 The AMS holds four spools, loads filament automatically, switches to a backup spool when one runs out and reads RFID tags on Bambu filament. It is the route to multicolour printing on a P1S, and the listing says up to four units can be linked for 16 colours.
 
-**What reviewers say:** the listing's rating is only moderate, and the written reviews are split. Some owners say it works well. Others report feeding errors, filament it won't retract and tag-recognition problems. A few of these may be unlucky units, so check the return terms. The listing's own title mentions the A1 series while its text talks about the P1P, so confirm compatibility with your exact printer on the listing before buying. If you are choosing a new printer anyway, a Combo that includes the AMS may be simpler.
+**What reviewers say:** the listing's rating is only moderate, and the written reviews are split. Some owners say it works well. Others report feeding errors, filament it won't retract and tag-recognition problems. A few of these may be unlucky units, so check the return terms. The listing's own title mentions the A1 series while its text talks about the P1P, so confirm compatibility with your exact printer on the listing before buying. If you are choosing a new printer anyway, a Combo that includes the AMS may be simpler. If waste is your main worry, compare [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) before you buy.
 
 **Best for:** people who want multicolour or automatic spool switching and accept that multicolour printing wastes some filament.
 

@@ -58,7 +58,7 @@ Most slicers for these printers include options that make a real difference:
 
 Two designs avoid most of the problem:
 
-- **Toolchangers** park a separate hotend for each colour. The [Snapmaker U1](/en/review/snapmaker-u1/) swaps between four independent toolheads, so it only needs to prime each nozzle a little rather than flush a long length of filament. That is why it wastes far less plastic and often finishes multicolour jobs sooner.
+- **Toolchangers** park a separate hotend for each colour. The [Snapmaker U1](/en/review/snapmaker-u1/) swaps between four independent toolheads, so it only needs to prime each nozzle a little rather than flush a long length of filament. That is why it wastes far less plastic and often finishes multicolour jobs sooner. See how it compares in [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/), or against a nine-tool machine in [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
 - **IDEX printers** have two independent heads. Two colours only, but with minimal waste, and they can print two identical parts at once.
 
 If most of your printing is multicolour, the extra cost of a toolchanger can pay back in filament and time. If you print in colour only now and then, a cheaper single-nozzle system with good flush settings is fine.

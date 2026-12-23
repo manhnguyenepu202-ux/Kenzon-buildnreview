@@ -74,6 +74,8 @@ Yes, with limits. Prusa suggests a photo-booth style enclosure of about 80 × 80
 
 An enclosed printer is not automatically better. Some PLA fans leave the door open for cooling, and an enclosure can trap heat that PLA does not like. Check each printer's own advice for PLA before you buy.
 
+Choosing between an enclosed single-nozzle printer and a four-head machine? Read [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/).
+
 ## Our recommendation
 
 Choose by filament, not by looks:
