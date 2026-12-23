@@ -1,3 +1,6 @@
+import { ROOT } from '../config.js';
+import path from 'node:path';
+import fs from 'node:fs';
 import { Router } from 'express';
 import { amazonUrl } from '../lib/amazon.js';
 import {
@@ -74,8 +77,9 @@ r.get('/en/blog/:slug/', wrap(async (req, res, next) => {
   const boxSlugs = [...post.body.matchAll(/\{\{product:\s*([a-z0-9-]+)\s*\}\}/g)].map((m) => m[1]);
   const [related, [withCover], boxProducts] = await Promise.all([getProductsBySlugs(post.related), withCovers([post]), getProductsBySlugs(boxSlugs)]);
   const { html: bodyHtml, toc } = withAnchors(withProductBoxes(markdown(post.body), boxProducts, res.locals.h));
-  // A post can set its own share image (front matter "image: /social/<file>.jpg"); otherwise use the cover product photo.
-  const image = post.image ? absUrl(post.image) : withCover.coverProduct?.image_url;
+  // Share image: front matter "image:", else the 1200x630 card from scripts/make-og.py, else the cover product photo.
+  const ownCard = fs.existsSync(path.join(ROOT, 'public', 'og', `${post.slug}.jpg`)) ? `/og/${post.slug}.jpg` : null;
+  const image = post.image || ownCard ? absUrl(post.image || ownCard) : withCover.coverProduct?.image_url;
   res.render('pages/blog-post', {
     page: { title: post.title, description: post.description, canonical: post.url, ogType: 'article', image },
     post, bodyHtml, toc, related,
