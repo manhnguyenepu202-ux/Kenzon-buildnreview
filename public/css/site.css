@@ -742,6 +742,8 @@ svg:not(.art-svg) { fill: none; stroke: currentColor; stroke-width: 2; stroke-li
 .inline-product-meta strong { color: var(--ink); }
 .inline-product-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 .prose .inline-product-actions .btn { color: #fff; text-decoration: none; white-space: nowrap; }
+.prose .inline-product-actions .btn-outline { color: var(--ink); }
+.prose .inline-product-actions .btn-outline:hover { color: #fff; }
 @media (max-width: 640px) {
   .prose .inline-product { grid-template-columns: 72px minmax(0, 1fr); }
   .inline-product-media { width: 72px; height: 72px; }

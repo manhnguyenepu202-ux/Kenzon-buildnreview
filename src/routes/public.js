@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { amazonUrl } from '../lib/amazon.js';
 import {
   listCategories, getCategory, listProducts, countProducts, getProduct, getProductsBySlugs,
   addView, addClick, SORT_OPTIONS, SCORE_KEYS, SCORE_WEIGHTS,
@@ -409,6 +410,7 @@ function withProductBoxes(html, products, h) {
   </div>
   <div class="inline-product-actions">
     ${p.affiliate_url ? `<a class="btn btn-dark btn-sm" href="${h.goUrl(p)}" rel="sponsored nofollow noopener" target="_blank">${p.price_usd ? `${h.fmtPrice(p.price_usd)} at ${store}` : `Check price at ${store}`}</a>` : ''}
+    ${amazonUrl(p) ? `<a class="btn btn-outline btn-sm" href="${esc(amazonUrl(p))}" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>` : ''}
     <a class="read-link" href="${p.url}">Read our review</a>
   </div>
 </aside>`;
