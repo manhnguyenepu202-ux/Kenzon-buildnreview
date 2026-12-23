@@ -7,6 +7,7 @@ import { listComparisons, getComparison, listGuides, getGuide } from '../models/
 import { getMedia } from '../models/settings.js';
 import { markdown, slugify, absUrl, truncate, isoDate } from '../lib/helpers.js';
 import { blackFriday } from '../deals/black-friday.js';
+import { COMPARISON_SEO } from '../lib/seo-overrides.js';
 import { listPosts, getPost } from '../models/blog.js';
 import { cleanEmail, addSubscriber } from '../models/subscribers.js';
 
@@ -215,7 +216,7 @@ r.get('/en/compare/:slug/', wrap(async (req, res, next) => {
   if (!comparison || comparison.products.length < 2) return next();
   const others = (await listComparisons({ withProducts: true })).filter((c) => c.id !== comparison.id).slice(0, 3);
   res.render('pages/compare', {
-    page: { title: comparison.title, description: truncate(comparison.intro), canonical: comparison.url, ogType: 'article' },
+    page: { title: comparison.title, description: truncate(comparison.intro), canonical: comparison.url, ogType: 'article', ...COMPARISON_SEO[comparison.slug] },
     comparison, others, scoreKeys: SCORE_KEYS,
     jsonLd: [breadcrumbs([['Home', '/en/'], ['Compare', '/en/compare/'], [comparison.title, comparison.url]])],
   });
