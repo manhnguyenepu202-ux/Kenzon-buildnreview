@@ -192,6 +192,7 @@ The rotary module opens up personalised drinkware and 4-axis carving on Snapmake
     },
     {
       slug: 'snapmaker-2-dual-extrusion-module',
+      replace: 'u1-price-699',
       name: 'Snapmaker 2.0 Dual Extrusion Module',
       brand: 'Snapmaker',
       model: '2.0 Dual Extrusion Module',
@@ -263,7 +264,7 @@ Snapmaker’s own support article notes dependent dual extruders carry collision
 ## vs rivals
 
 - **vs Artisan dual extrusion module ($399):** a different, Artisan-only head. See [2.0 vs Artisan dual extrusion](/en/compare/snapmaker-2-dual-extrusion-module-vs-snapmaker-artisan-dual-extrusion-module/).
-- **vs Snapmaker U1 ($749):** a dedicated four-toolhead printer.
+- **vs Snapmaker U1 ($699):** a dedicated four-toolhead printer.
 
 ## Final thoughts
 
@@ -276,7 +277,7 @@ At $259 the dual module is now cheap enough to try on a 2.0 you already love. Go
 - [Snapmaker support: dual extruder and IDEX pros and cons](https://support.snapmaker.com/hc/en-us/articles/19572060017047-Dual-Extruder-and-IDEX-The-Pros-and-Cons-Simply-Explained)
 - [Snapmaker US store: 2.0 dual extrusion module](https://us.snapmaker.com/products/snapmaker-dual-extrusion-3d-printing-module) (price and specs)`,
       published_at: DATE,
-      updated_at: DATE,
+      updated_at: '2026-12-23 06:00:00',
     },
     {
       slug: 'snapmaker-artisan-dual-extrusion-module',
