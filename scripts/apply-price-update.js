@@ -9,12 +9,13 @@ import { priceUpdateLaser } from '../src/deals/price-update-2026-12b.js';
 import { s1Retired } from '../src/deals/price-update-2026-12c.js';
 import { longerLink } from '../src/deals/price-update-2026-12d.js';
 import { priceUpdateDec22 } from '../src/deals/price-update-2026-12e.js';
+import { priceUpdateDec23 } from '../src/deals/price-update-2026-12f.js';
 
 const KEY = { products: 'slug', comparisons: 'slug', guides: 'slug' };
 
 /** Applies each update in src/deals once per database (a settings flag records it). */
 export async function applyPriceUpdate({ log = console.log } = {}) {
-  for (const { flag, prices, edits, valueScores = {}, scores: fullScores = {} } of [priceUpdate, priceUpdateFixes, scoreUpdate, rescore, priceUpdateDec, priceUpdateLaser, s1Retired, longerLink, priceUpdateDec22]) {
+  for (const { flag, prices, edits, valueScores = {}, scores: fullScores = {} } of [priceUpdate, priceUpdateFixes, scoreUpdate, rescore, priceUpdateDec, priceUpdateLaser, s1Retired, longerLink, priceUpdateDec22, priceUpdateDec23]) {
     if (await get('SELECT skey FROM settings WHERE skey = ?', [flag])) continue;
 
     let priced = 0;
