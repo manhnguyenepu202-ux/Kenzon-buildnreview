@@ -10,7 +10,7 @@ related: snapmaker-u1, creality-k2-combo, bambu-lab-h2d, bambu-lab-p2s
 
 *Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested these printers hands-on. Prices come from the brands' official US stores as listed in our product pages on 23 December 2026.*
 
-**Toolchanger or AMS?** If you print in several colours often, a **toolchanger** such as the **Snapmaker U1 ($749)** is the better design: each colour has its own nozzle, so the printer swaps toolheads instead of flushing filament, which cuts waste and time on colour-heavy prints. If you print mostly in one colour and add colour now and then, a **single-nozzle filament changer** (Bambu's AMS, Creality's CFS) is cheaper to buy and handles more spools, for example the **Creality K2 Combo ($521)** with its four-colour CFS.
+**Toolchanger or AMS?** If you print in several colours often, a **toolchanger** such as the **Snapmaker U1 ($699)** is the better design: each colour has its own nozzle, so the printer swaps toolheads instead of flushing filament, which cuts waste and time on colour-heavy prints. If you print mostly in one colour and add colour now and then, a **single-nozzle filament changer** (Bambu's AMS, Creality's CFS) is cheaper to buy and handles more spools, for example the **Creality K2 Combo ($521)** with its four-colour CFS.
 
 Both designs print the same models in the same colours. The difference is how they get from one colour to the next, and that decides how much filament ends up in the bin.
 
@@ -35,7 +35,7 @@ Both designs print the same models in the same colours. The difference is how th
 
 | | Toolchanger (Snapmaker U1) | Single-nozzle changer (Creality K2 Combo) | Dual nozzle (Bambu H2D) |
 |---|---|---|---|
-| Price in our product data | $749 | $521 ($419 without CFS) | $1,399 |
+| Price in our product data | $699 | $521 ($419 without CFS) | $1,399 |
 | Colours without add-ons | 4 toolheads | 4 spools in CFS | 2 nozzles |
 | Waste per colour change | Small prime | Full flush | Small prime between nozzles |
 | Mixed materials in one print | Yes, one per toolhead | Limited, same nozzle temperature range | Yes, two nozzles up to 350°C |
