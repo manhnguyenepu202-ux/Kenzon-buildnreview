@@ -832,3 +832,14 @@ svg:not(.art-svg) { fill: none; stroke: currentColor; stroke-width: 2; stroke-li
 
 /* Photos inside blog articles */
 .post-prose img { display: block; width: auto; max-width: 100%; max-height: 460px; height: auto; margin: 20px auto; border-radius: 14px; }
+
+/* ---------- follow + email signup ---------- */
+.stay { padding: 56px 0; }
+.stay-box { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: 40px 24px; text-align: center; }
+.stay-eyebrow { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+.stay-box h2 { margin: 8px 0 10px; }
+.stay-box > p { color: var(--muted); max-width: 38em; margin-left: auto; margin-right: auto; }
+.stay-form { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 22px 0 0; }
+.stay-form input[type=email] { flex: 1 1 240px; max-width: 360px; min-height: 46px; padding: 0 18px; border: 1px solid var(--line-2); border-radius: 999px; font: inherit; }
+.stay-hp { position: absolute; left: -9999px; }
+.stay-follow { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
