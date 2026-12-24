@@ -96,6 +96,18 @@ If the first layer is good in some areas and bad in others:
 - a **partly clogged nozzle** may be under-extruding,
 - on bed-slingers, check the bed wheels are snug and the bed doesn't wobble.
 
+## A first-layer routine before every print
+
+Build these into a habit and most failed starts disappear:
+
+1. Wipe the plate with isopropyl alcohol (wash it with soap every week or two).
+2. Check the plate sits flat with nothing underneath it.
+3. Let the bed reach temperature and wait a minute or two.
+4. Watch the first layer go down. Stop the print straight away if lines are round, gapped or dragging.
+5. Adjust the Z offset live if your printer allows it, then save the new value.
+
+Two minutes of watching the first layer saves hours of failed prints.
+
 ## Common first-layer problems at a glance
 
 | What you see | Likely cause | Fix |

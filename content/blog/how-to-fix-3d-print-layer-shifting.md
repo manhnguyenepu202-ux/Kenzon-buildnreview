@@ -127,6 +127,17 @@ A full-size bed-slinger with automatic calibration, a good choice if you want to
 
 {{product: bambu-lab-a1}}
 
+## How to stop it happening again
+
+Once the printer is fixed, a few habits keep layer shifts away:
+
+- **Check belts monthly.** Belts stretch a little over time, especially in the first weeks on a new printer.
+- **Re-run calibration** after moving the printer, changing the bed or swapping parts.
+- **Use the maker's slicer profile** as a base, and change speed and acceleration in small steps when you tune it.
+- **Keep the area clear.** Route cables and filament so nothing can catch on the moving parts.
+- **Watch the first long print** after any change, so you can stop it early if something slips.
+- **Keep a short log** of what you changed. If shifts come back, you know where to look first.
+
 ## Quick troubleshooting table
 
 | Symptom | Most likely cause | Fix |
