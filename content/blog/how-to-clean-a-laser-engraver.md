@@ -1,5 +1,5 @@
 ---
-title: "How to clean a laser engraver: lens, honeycomb bed, rails and air assist (2026 maintenance guide)"
+title: How to clean a laser engraver: lens, honeycomb bed, rails and air assist (2026 maintenance guide)
 strapline: A dirty lens is the most common reason a diode laser suddenly needs more passes. Here is how to clean it safely, plus the rest of a simple weekly and monthly routine.
 description: How to clean and maintain a diode laser engraver. Clean the protective lens with 99% isopropyl alcohol and lens tissue, wash the honeycomb bed, wipe rails and wheels, check belts, clear the air-assist nozzle and exhaust, with a maintenance schedule table.
 date: 2026-12-25
