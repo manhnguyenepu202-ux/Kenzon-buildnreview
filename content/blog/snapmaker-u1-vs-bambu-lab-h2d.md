@@ -1,5 +1,5 @@
 ---
-title: "Snapmaker U1 vs Bambu Lab H2D: four toolheads or two nozzles and a laser? (2026)"
+title: Snapmaker U1 vs Bambu Lab H2D: four toolheads or two nozzles and a laser? (2026)
 strapline: A $699 toolchanger against a $1,399 dual-nozzle workshop printer. Colours, waste, materials, size, extras and which one fits your projects.
 description: Snapmaker U1 vs Bambu Lab H2D compared: four-toolhead SnapSwap against two 350°C nozzles, purge waste, build volume, speed, materials, laser and cutter options, price and who should buy each.
 date: 2026-12-23

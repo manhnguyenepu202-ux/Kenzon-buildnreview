@@ -1,5 +1,5 @@
 ---
-title: "How to fix a 3D print first layer not sticking: bed, Z offset, temperature and surface (2026)"
+title: How to fix a 3D print first layer not sticking: bed, Z offset, temperature and surface (2026)
 strapline: If the first layer peels, curls or drags around the bed, the print is lost before it starts. Here is how to find the cause and fix it for good.
 description: How to fix a first layer that won't stick: clean the build plate, level the bed and set the Z offset, use the right bed and nozzle temperature, slow the first layer, pick the right plate surface and adhesive, and check filament and drafts.
 date: 2026-12-24

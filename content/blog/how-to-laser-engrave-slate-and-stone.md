@@ -1,5 +1,5 @@
 ---
-title: "How to laser engrave slate and stone: settings, prep and finishing (2026)"
+title: How to laser engrave slate and stone: settings, prep and finishing (2026)
 strapline: Engrave slate coasters, marble, granite and river rocks with a diode laser, from choosing the stone and settings to cleaning and sealing the result.
 description: How to laser engrave slate and stone with a diode laser: which stones work, surface prep, power, speed and line interval starting points, test grids, focus, cleaning, sealing and safety, plus Snapmaker laser options.
 date: 2026-12-23

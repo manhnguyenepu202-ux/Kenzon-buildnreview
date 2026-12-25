@@ -1,5 +1,5 @@
 ---
-title: "How to 3D print miniatures with resin: orientation, supports and settings (2026)"
+title: How to 3D print miniatures with resin: orientation, supports and settings (2026)
 strapline: Get crisp tabletop miniatures from a resin printer, from choosing the printer and resin to angling, supporting, washing and curing.
 description: How to 3D print miniatures with resin step by step: choosing a resin printer and resin, orienting and supporting minis, layer height and exposure, hollowing, washing, curing, painting prep and safety, with ELEGOO printer options.
 date: 2026-12-23

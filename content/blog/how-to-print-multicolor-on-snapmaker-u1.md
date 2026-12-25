@@ -1,5 +1,5 @@
 ---
-title: "How to print multicolor on the Snapmaker U1: setup, slicing and tips (2026)"
+title: How to print multicolor on the Snapmaker U1: setup, slicing and tips (2026)
 strapline: Load four filaments, assign colours in the slicer, cut waste and fix the usual first-print problems on Snapmaker's four-toolhead printer.
 description: How to print multicolor on the Snapmaker U1 step by step: loading four toolheads, preparing a multicolor model, assigning extruders in the slicer, prime towers and waste, calibration, two-material prints and common fixes.
 date: 2026-12-23

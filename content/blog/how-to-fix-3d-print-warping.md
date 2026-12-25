@@ -1,5 +1,5 @@
 ---
-title: "How to fix 3D print warping: bed, temperature, enclosure and design fixes (2026)"
+title: How to fix 3D print warping: bed, temperature, enclosure and design fixes (2026)
 strapline: Why corners lift off the bed, and the fixes that actually work for PLA, PETG, ABS and ASA, from first layer to enclosure.
 description: How to fix 3D print warping step by step: clean and level the bed, tune first layer and temperatures, control drafts and cooling, use brims and better adhesion, change the design, and when an enclosed printer is the real fix.
 date: 2026-12-23

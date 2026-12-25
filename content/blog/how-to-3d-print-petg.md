@@ -1,5 +1,5 @@
 ---
-title: "How to 3D print PETG: temperatures, bed surface, stringing fixes and settings (2026)"
+title: How to 3D print PETG: temperatures, bed surface, stringing fixes and settings (2026)
 strapline: PETG is tougher and more heat resistant than PLA, but it strings, sticks too hard to some plates and hates wet spools. Here are the settings that work.
 description: How to 3D print PETG step by step: dry the filament, nozzle 230–250 °C and bed 70–85 °C, the right plate and release layer, Z offset, fan and speed, retraction to stop stringing, supports, and which printers handle PETG well.
 date: 2026-12-25

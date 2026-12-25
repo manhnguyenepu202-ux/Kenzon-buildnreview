@@ -1,5 +1,5 @@
 ---
-title: "How to sand and paint 3D prints: smooth layer lines, prime and paint step by step (2026)"
+title: How to sand and paint 3D prints: smooth layer lines, prime and paint step by step (2026)
 strapline: Layer lines vanish with the right grit order, a filler primer and a little patience. Here is the full post-processing routine for PLA, PETG and resin prints.
 description: How to sand and paint 3D prints: print settings that cut sanding time, remove supports, sand from 120 to 800 grit, fill gaps, use filler primer, wet sand, paint with acrylics or spray, and seal with a clear coat, plus safety tips.
 date: 2026-12-25
