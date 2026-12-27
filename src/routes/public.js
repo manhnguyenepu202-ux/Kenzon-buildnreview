@@ -331,12 +331,29 @@ r.post('/subscribe', wrap(async (req, res) => {
 r.get(['/go', '/go/', '/go/:slug'], wrap(async (req, res) => {
   res.set('X-Robots-Tag', 'noindex, nofollow');
   const fallback = res.locals.settings.affiliate_default_url;
-  if (!req.params.slug) return res.redirect(302, fallback);
+  if (!req.params.slug) return res.redirect(302, withSourceCode(fallback, req.query.c));
   const product = await getProduct('slug', req.params.slug);
-  if (!product) return res.redirect(302, fallback);
+  if (!product) return res.redirect(302, withSourceCode(fallback, req.query.c));
   addClick(product.id).catch(() => {});
-  res.redirect(302, product.affiliate_url || fallback);
+  res.redirect(302, withSourceCode(product.affiliate_url || fallback, req.query.c));
 }));
+
+/** Adds the source code from site.js as Awin clickref or Impact subId1. Other links are left alone. */
+function withSourceCode(target, raw) {
+  const code = String(raw || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+  if (!code) return target;
+  try {
+    const url = new URL(target);
+    let param = '';
+    if (url.hostname === 'www.awin1.com') param = 'clickref';
+    else if (/\.(sjv\.io|pxf\.io)$/.test(url.hostname)) param = 'subId1';
+    if (!param || url.searchParams.has(param)) return target;
+    url.searchParams.set(param, code);
+    return url.href;
+  } catch {
+    return target;
+  }
+}
 
 /* ---------- uploaded images ---------- */
 r.get('/media/:id', wrap(async (req, res, next) => {

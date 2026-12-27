@@ -214,3 +214,48 @@
     if (ga) window.gtag('event', 'affiliate_click', { send_to: ga, link_url: a.getAttribute('href') });
   });
 })();
+
+/* Affiliate source codes: tag each affiliate click with traffic source + page,
+   shown as Click Reference in Awin and SubId1 in Impact. */
+(function () {
+  'use strict';
+  const KEY = 'bnr_src';
+  const clean = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 20);
+  function detect() {
+    const q = new URLSearchParams(location.search);
+    if (q.get('gclid') || q.get('gbraid') || q.get('wbraid')) return 'gads';
+    if (q.get('utm_source')) return clean(q.get('utm_source') + (q.get('utm_medium') === 'cpc' ? '-ads' : ''));
+    let host = '';
+    try { host = new URL(document.referrer).hostname.replace(/^www\./, ''); } catch (e) { return 'direct'; }
+    if (host === location.hostname.replace(/^www\./, '')) return '';
+    if (/(^|\.)(google|bing|duckduckgo|yahoo)\./.test(host)) return 'seo';
+    if (/(^|\.)facebook\.com$|(^|\.)fb\.com$/.test(host)) return 'facebook';
+    if (/instagram|pinterest|youtube|reddit|tiktok/.test(host)) return clean(host.match(/instagram|pinterest|youtube|reddit|tiktok/)[0]);
+    return 'ref';
+  }
+  // Keep the source for the rest of this visit (this tab only).
+  let source = detect();
+  try {
+    if (source && (source !== 'direct' || !sessionStorage.getItem(KEY))) sessionStorage.setItem(KEY, source);
+    source = sessionStorage.getItem(KEY) || source;
+  } catch (e) { /* storage blocked: use what this page shows */ }
+  const last = location.pathname.split('/').filter(Boolean).pop();
+  const page = clean(!last || last === 'en' ? 'home' : last);
+  const code = ((source || 'direct') + '_' + page).slice(0, 40);
+
+  function tag(e) {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    let url;
+    try { url = new URL(a.getAttribute('href'), location.href); } catch (err) { return; }
+    let param = '';
+    if (url.origin === location.origin && url.pathname.startsWith('/go/')) param = 'c';
+    else if (url.hostname === 'www.awin1.com') param = 'clickref';
+    else if (/\.(sjv\.io|pxf\.io)$/.test(url.hostname)) param = 'subId1';
+    if (!param || url.searchParams.has(param)) return;
+    url.searchParams.set(param, code);
+    a.setAttribute('href', url.origin === location.origin ? url.pathname + url.search : url.href);
+  }
+  // mousedown/auxclick cover new-tab clicks; click covers touch and keyboard.
+  ['mousedown', 'auxclick', 'click'].forEach((t) => document.addEventListener(t, tag, true));
+})();
