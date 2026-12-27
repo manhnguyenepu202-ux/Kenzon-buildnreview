@@ -43,9 +43,18 @@ r.get('/en/', wrap(async (req, res) => {
     countProducts(),
   ]);
   const posts = listPosts().slice(0, 3);
+  // Buy-ready picks under the hero: direct shop buttons, one per budget step.
+  const PICKS = [
+    ['elegoo-centauri-2', 'Around $300'],
+    ['flashforge-ad5x', 'Multicolor on a budget'],
+    ['creality-k2-combo', 'Step up: multicolor combo'],
+    ['snapmaker-u1', 'Four toolheads'],
+  ];
+  const bySlugPick = new Map((await getProductsBySlugs(PICKS.map(([s]) => s))).map((p) => [p.slug, p]));
+  const picks = PICKS.map(([s, label]) => ({ p: bySlugPick.get(s), label })).filter((x) => x.p && x.p.affiliate_url);
   res.render('pages/home', {
     page: { title: 'BuildNReview: 3D printer, DIY tool and home appliance reviews', description: res.locals.settings.site_tagline, canonical: '/en/' },
-    categories, popular, featured, latest, comparisons: comparisons.slice(0, 4), comparisonCount: comparisons.length, guides, total, posts: await withCovers(posts),
+    picks, categories, popular, featured, latest, comparisons: comparisons.slice(0, 4), comparisonCount: comparisons.length, guides, total, posts: await withCovers(posts),
   });
 }));
 
