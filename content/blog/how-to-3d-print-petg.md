@@ -41,6 +41,12 @@ PETG absorbs moisture from the air more readily than PLA, and wet PETG is the mo
 
 Dry PETG at about **65 °C for 4 to 6 hours** in a filament dryer, then keep it in a sealed box or bag with desiccant. If you print PETG often, feed it straight from a dry box. Our guide on [how to dry 3D printer filament](/en/blog/how-to-dry-3d-printer-filament/) covers dryers, ovens and storage.
 
+<p><strong>Stocking up on PETG?</strong> Get 15% off your first Polymaker order with code <strong>MANHNGUYEN</strong>.</p>
+
+<p><a class="btn btn-dark btn-sm" style="color:#fff;text-decoration:none" href="https://shop.polymaker.com/MANHNGUYEN" rel="sponsored nofollow noopener" target="_blank">Shop Polymaker</a></p>
+
+*Affiliate link: BuildNReview may earn a commission, at no extra cost to you.*
+
 ## Step 2: set the temperatures
 
 Always start from the range printed on your spool, because brands differ. A good starting point:

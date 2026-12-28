@@ -83,6 +83,12 @@ Many slicers, including Bambu Studio, OrcaSlicer and Snapmaker's own software, i
 
 **Limiting volumetric speed** is the single most useful setting. Fast printers can move the head quickly on infill and long walls, and a speed limit in mm/s doesn't stop the extruder from pushing too much plastic per second on thick lines. A volumetric limit caps everything, so the extruder always works within what soft filament can handle.
 
+<p><strong>Looking for a spool of TPU?</strong> Get 15% off your first Polymaker order with code <strong>MANHNGUYEN</strong>.</p>
+
+<p><a class="btn btn-dark btn-sm" style="color:#fff;text-decoration:none" href="https://shop.polymaker.com/MANHNGUYEN" rel="sponsored nofollow noopener" target="_blank">Shop Polymaker</a></p>
+
+*Affiliate link: BuildNReview may earn a commission, at no extra cost to you.*
+
 ## Step 4: run two quick tests
 
 Once the spool is dry and settings are loaded, print two small tests before your real part:

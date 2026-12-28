@@ -53,6 +53,12 @@ Slow the first layer to about 20 to 30 mm/s in the slicer. Fast printers still b
 
 Always start from the filament maker's printed range. A bed that is too hot can make PLA sag at the bottom (elephant's foot) instead of fixing warping, so raise it in 5 °C steps.
 
+<p><strong>Need filament for your next print?</strong> Get 15% off your first Polymaker order with code <strong>MANHNGUYEN</strong>.</p>
+
+<p><a class="btn btn-dark btn-sm" style="color:#fff;text-decoration:none" href="https://shop.polymaker.com/MANHNGUYEN" rel="sponsored nofollow noopener" target="_blank">Shop Polymaker</a></p>
+
+*Affiliate link: BuildNReview may earn a commission, at no extra cost to you.*
+
 ## Step 4: control the cooling
 
 The part cooling fan is great for overhangs and detail, but on the first layers it cools the plastic too fast and increases shrinkage. Most slicers let you keep the fan off for the first few layers. For ABS and ASA, keep the fan low for the whole print, and use it only for bridges and overhangs.

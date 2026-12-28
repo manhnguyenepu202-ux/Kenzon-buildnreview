@@ -102,6 +102,12 @@ Carbon fibre blends are stiffer, not always tougher. They resist bending well, b
 
 Wet filament is a silent strength killer. Moisture boils off in the nozzle, leaving tiny voids in every bead. PETG and nylon suffer most. If a spool pops, strings or prints rough, dry it before blaming your settings.
 
+<p><strong>Need a tougher material?</strong> Get 15% off your first Polymaker order with code <strong>MANHNGUYEN</strong>.</p>
+
+<p><a class="btn btn-dark btn-sm" style="color:#fff;text-decoration:none" href="https://shop.polymaker.com/MANHNGUYEN" rel="sponsored nofollow noopener" target="_blank">Shop Polymaker</a></p>
+
+*Affiliate link: BuildNReview may earn a commission, at no extra cost to you.*
+
 ## Step 6: design for strength
 
 Settings cannot fully fix a part that is thin where it is stressed.
