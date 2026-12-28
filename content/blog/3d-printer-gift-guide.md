@@ -10,15 +10,15 @@ related: creality-ender-3-v3-se, flashforge-adventurer-5m, flashforge-ad5x, anyc
 
 *Affiliate note: BuildNReview may earn a commission if you buy through some links on this page. We haven't tested these machines hands-on. Picks are based on published independent tests and manufacturer information.*
 
-**The short answer:** for a first printer on a tight budget, give the Creality Ender-3 V3 SE ($169). If the person is impatient, the Flashforge Adventurer 5M ($249) is much faster. If they want colour, look at the Flashforge AD5X ($349) or the Anycubic Kobra X Combo ($519). If they make things from wood and leather more than plastic, the Creality Falcon A1C laser (from $269) fits better than any printer.
+**The short answer:** for a first printer on a tight budget, give the Creality Ender-3 V3 SE ($169). If the person is impatient, the Flashforge Adventurer 5M ($259) is much faster. If they want colour, look at the Flashforge AD5X ($349) or the Anycubic Kobra X Combo ($519). If they make things from wood and leather more than plastic, the Creality Falcon A1C laser (from $269) fits better than any printer.
 
 ## Quick picks
 
 | Gift | Best for | Price as checked | Work size |
 |---|---|---|---|
 | [Ender-3 V3 SE](/en/review/creality-ender-3-v3-se/) | Smallest budget | $169 | 220 × 220 × 250 mm |
-| [Adventurer 5M](/en/review/flashforge-adventurer-5m/) | Fast single-colour prints | $249 | 220 × 220 × 220 mm |
-| [AD5X](/en/review/flashforge-ad5x/) | Four colours on a budget | $349 | 220 × 220 × 220 mm |
+| [Adventurer 5M](/en/review/flashforge-adventurer-5m/) | Fast single-colour prints | $259 | 220 × 220 × 220 mm |
+| [AD5X](/en/review/flashforge-ad5x/) | Four colours on a budget | $359 | 220 × 220 × 220 mm |
 | [Kobra X Combo](/en/review/anycubic-kobra-x-combo/) | Seven colours | $519 | 260 × 260 × 260 mm |
 | [Falcon A1C](/en/review/creality-falcon-a1c/) | Wood, leather and personalised gifts | from $269 | 150 × 150 mm |
 
@@ -126,7 +126,7 @@ A machine without material is a disappointing morning. Add these:
 
 ### What is a good 3D printer gift under $300?
 
-The Ender-3 V3 SE at $169 and the Adventurer 5M at $249, at the prices we checked. Choose the first to save money and the second for speed.
+The Ender-3 V3 SE at $169 and the Adventurer 5M at $259, at the prices we checked. Choose the first to save money and the second for speed.
 
 ### Is a resin printer a good gift?
 

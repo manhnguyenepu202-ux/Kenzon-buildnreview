@@ -13,4 +13,36 @@ export const COMPARISON_SEO = {
     title: 'Snapmaker U1 vs Bambu P1S: Which Wastes Less Filament?',
     description: 'The U1 swaps four toolheads; the P1S feeds spools into one nozzle. Compare purge waste, price, build size and enclosure to see who should buy each.',
   },
+  'creality-falcon-a1-vs-creality-falcon-a1c': {
+    title: 'Creality Falcon A1 vs A1C: $439 or $339 Enclosed Laser?',
+    description: 'Falcon A1 ($439) has a 381 × 305 mm bed; the A1C ($339 with camera) is smaller and takes an IR module for metal. Compare size, power and who each suits.',
+  },
+  'flashforge-creator-5-pro-vs-snapmaker-u1': {
+    title: 'Flashforge Creator 5 Pro vs Snapmaker U1: $649 vs $699',
+    description: 'Two four-toolhead printers that skip most purge waste. The Creator 5 Pro ($649) adds a heated chamber and filters; the U1 ($699) is more compact. Which fits you?',
+  },
+  'xtool-s1-vs-xtool-m2': {
+    title: 'xTool S1 vs M2: S1 Discontinued, Is the M2 ($499) Enough?',
+    description: 'xTool no longer sells the S1 on its US store. Compare it with the M2 ($499): bed size, laser power, cameras and color printing, and which buyers should pick it.',
+  },
+  'flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo': {
+    title: 'Flashforge AD5X vs ELEGOO CC2 Combo: Best 4-Color Under $450',
+    description: 'AD5X ($359, open frame) vs Centauri Carbon 2 Combo ($449, enclosed): two four-color CoreXY printers compared on enclosure, camera, ABS printing and price.',
+  },
+  'elegoo-centauri-2-vs-elegoo-centauri-carbon-2-combo': {
+    title: 'ELEGOO Centauri 2 vs Carbon 2: Is the Enclosure Worth It?',
+    description: 'Same CoreXY core, 256 mm cube and 350°C hotend. The Centauri 2 costs $299; the Carbon 2 adds an enclosure, camera and lights for ABS and ASA. Which to buy?',
+  },
+};
+
+// Search title and meta description for best-of guide pages, keyed by slug (H1 and intro unchanged).
+export const GUIDE_SEO = {
+  'best-pen-plotters': {
+    title: 'Best Pen Plotters 2026: A3 Art Plotter & Handwriting Robot',
+    description: 'The best pen plotters for 2026: the UUNA TEK iDraw H A3 ($599) for art and calligraphy, and the iAuto (from $2,799) for bulk handwritten letters and envelopes.',
+  },
+  'best-flashforge-3d-printers': {
+    title: 'Best Flashforge 3D Printers 2026: Creator 5 Pro, AD5X, 5M',
+    description: 'Flashforge printers ranked from independent reviews: Creator 5 Pro ($649), Creator 5 ($499), AD5X ($359), Adventurer 5M ($259) and 5M Pro ($339).',
+  },
 };

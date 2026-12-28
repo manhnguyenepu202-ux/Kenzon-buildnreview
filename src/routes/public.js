@@ -11,7 +11,7 @@ import { listComparisons, getComparison, listGuides, getGuide } from '../models/
 import { getMedia } from '../models/settings.js';
 import { markdown, slugify, absUrl, truncate, isoDate } from '../lib/helpers.js';
 import { blackFriday } from '../deals/black-friday.js';
-import { COMPARISON_SEO } from '../lib/seo-overrides.js';
+import { COMPARISON_SEO, GUIDE_SEO } from '../lib/seo-overrides.js';
 import { listPosts, getPost } from '../models/blog.js';
 import { cleanEmail, addSubscriber } from '../models/subscribers.js';
 
@@ -291,7 +291,7 @@ r.get('/en/best/:slug/', wrap(async (req, res, next) => {
   if (!guide) return next();
   const category = guide.category_id ? await getCategory('id', guide.category_id) : null;
   res.render('pages/guide', {
-    page: { title: guide.title, description: truncate(guide.intro), canonical: guide.url, ogType: 'article', image: GUIDE_SHARE_IMAGES[guide.slug] ? absUrl(GUIDE_SHARE_IMAGES[guide.slug]) : guide.entries[0]?.product.image_url },
+    page: { title: guide.title, description: truncate(guide.intro), canonical: guide.url, ogType: 'article', image: GUIDE_SHARE_IMAGES[guide.slug] ? absUrl(GUIDE_SHARE_IMAGES[guide.slug]) : guide.entries[0]?.product.image_url, ...GUIDE_SEO[guide.slug] },
     guide, category,
     jsonLd: [
       breadcrumbs([['Home', '/en/'], ['Best of', '/en/best/'], [guide.title, guide.url]]),

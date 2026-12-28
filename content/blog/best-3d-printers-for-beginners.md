@@ -19,8 +19,8 @@ related: bambu-lab-a1-mini, bambu-lab-a1, creality-ender-3-v3-se, flashforge-adv
 | [Bambu Lab A1 mini](/en/review/bambu-lab-a1-mini/) | Most first-time users | $199 | 180 × 180 × 180 mm |
 | [Bambu Lab A1](/en/review/bambu-lab-a1/) | Bigger prints | $259 | 256 × 256 × 256 mm |
 | [Creality Ender-3 V3 SE](/en/review/creality-ender-3-v3-se/) | Smallest budget | $169 | 220 × 220 × 250 mm |
-| [Flashforge Adventurer 5M](/en/review/flashforge-adventurer-5m/) | Speed on a budget | $249 | 220 × 220 × 220 mm |
-| [Flashforge AD5X](/en/review/flashforge-ad5x/) | Cheapest colour pick here | $349 | 220 × 220 × 220 mm |
+| [Flashforge Adventurer 5M](/en/review/flashforge-adventurer-5m/) | Speed on a budget | $259 | 220 × 220 × 220 mm |
+| [Flashforge AD5X](/en/review/flashforge-ad5x/) | Cheapest colour pick here | $359 | 220 × 220 × 220 mm |
 | [Anycubic Kobra X Combo](/en/review/anycubic-kobra-x-combo/) | More colours | $519 | 260 × 260 × 260 mm |
 
 Prices were checked in early December 2026 and change often. Confirm the figure at checkout.
@@ -91,7 +91,7 @@ The Adventurer 5M uses a CoreXY design, where the print head does the fast movin
 
 ## 5. Flashforge AD5X: cheapest way into colour here
 
-The AD5X includes a four-spool colour system for $349. Tom's Hardware found its print quality excellent, and Make: called it an excellent first multi-material printer.
+The AD5X includes a four-spool colour system for $359. Tom's Hardware found its print quality excellent, and Make: called it an excellent first multi-material printer.
 
 **Why it suits a first-timer:** colour is in the box, and levelling worked well in Tom's test.
 
