@@ -856,3 +856,9 @@ svg:not(.art-svg) { fill: none; stroke: currentColor; stroke-width: 2; stroke-li
 .guide-links li { background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 12px; padding: 14px 16px; }
 .guide-links a { font-weight: 600; display: block; line-height: 1.35; }
 .guide-links span { display: block; margin-top: 6px; font-size: 14px; color: #5b6470; line-height: 1.45; }
+
+/* ---------- lime buttons everywhere (replaces the black fill) ---------- */
+.btn.btn-dark, .prose a.btn.btn-dark, .prose .inline-product-actions .btn:not(.btn-outline) { background: var(--lime); color: var(--lime-ink) !important; border-color: var(--lime); }
+.btn.btn-dark:hover, .prose .inline-product-actions .btn:not(.btn-outline):hover { background: var(--lime-2); border-color: var(--lime-2); }
+.btn-outline:hover, .btn-outline[aria-pressed='true'], .prose .inline-product-actions .btn-outline:hover,
+.nav .nav-cta:hover, .chip[aria-current='true'], .deal-chip[aria-pressed='true'], .compare-toggle[aria-pressed='true'] { background: var(--lime); color: var(--lime-ink); border-color: var(--lime); }
