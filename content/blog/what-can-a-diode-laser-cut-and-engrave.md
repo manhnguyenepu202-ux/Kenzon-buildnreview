@@ -65,6 +65,8 @@ The University of Victoria also lists neoprene and Teflon among halogen-containi
 3. **Metal marking:** that is fiber-laser territory, not diode.
 4. **Any laser:** plan ventilation and fire safety before the first cut.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Can a diode laser cut wood?** Yes, within the limits of its power. Thin plywood, basswood and MDF are the usual choices, and thicker pieces take several passes.

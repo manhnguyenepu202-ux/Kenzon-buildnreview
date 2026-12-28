@@ -132,6 +132,8 @@ The Falcon2 22W is an open-frame diode laser at a lower price. It cuts 3 mm plyw
 
 For selling ideas, see our [laser engraver business ideas](/en/blog/laser-engraver-business-ideas/).
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **What is the best wood for a beginner laser engraver?**

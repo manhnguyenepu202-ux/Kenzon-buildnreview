@@ -151,6 +151,8 @@ A low-cost bed-slinger with a 220 x 220 x 250 mm volume; a good budget printer f
 
 Vase mode is quick, cheap and gives seamless, good-looking prints. Turn on spiral vase, set 3 to 5 bottom layers, widen the line for strength and pick a vase-mode model. Any calibrated FDM printer can do it; the **Bambu Lab A1 mini** is an easy small option and the **A1** handles bigger pieces.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **What is vase mode in 3D printing?** A slicer setting that prints a model as one continuous spiral wall with a solid bottom, no infill and no top.

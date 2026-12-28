@@ -102,6 +102,8 @@ The printer is only part of a print business. Also plan for:
 - **Filament storage:** wet filament causes failed prints. Our [filament drying guide](/en/blog/how-to-dry-3d-printer-filament/) covers it.
 - **Enclosed or open:** read [open-frame vs enclosed 3D printers](/en/blog/open-frame-vs-enclosed-3d-printer/) if you plan to sell ABS or ASA parts.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### What is the best 3D printer for a small business?

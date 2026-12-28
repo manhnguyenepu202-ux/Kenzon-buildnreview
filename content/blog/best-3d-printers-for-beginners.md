@@ -126,6 +126,10 @@ Budget for more than the printer:
 
 Usually not. If you will print PLA and PETG, an open printer is enough and costs less. If you need ABS or ASA parts, buy an enclosed printer from the start. Our [open-frame or enclosed guide](/en/blog/open-frame-vs-enclosed-3d-printer/) explains the difference.
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) or [Flashforge AD5X vs ELEGOO Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/).
+
+Speed settings play a part too: see [3D printer speed explained](/en/blog/3d-printer-speed-explained/).
+
 ## FAQ
 
 **What is the easiest 3D printer for a beginner?** The Bambu Lab A1 mini is our pick for ease of use. It runs levelling, vibration and flow calibration by itself and arrives almost fully assembled. Tom's Hardware found setup quick and the printer easy to use.

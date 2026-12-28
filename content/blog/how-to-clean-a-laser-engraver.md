@@ -147,6 +147,8 @@ A 20W open-frame diode laser with automatic air assist that switches on per laye
 
 A portable galvo laser with a 15W diode and a 5W IR source under an enclosed cover. Galvo machines have no open gantry rails to clean, but the lens and cover window still need the same gentle care. xTool listed it at $1,299 on 25 December 2026, or $1,449 with the Air Purifier Go.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### What do you use to clean a laser engraver lens?

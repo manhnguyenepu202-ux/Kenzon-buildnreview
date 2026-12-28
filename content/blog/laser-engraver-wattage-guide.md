@@ -108,6 +108,8 @@ The enclosed Falcon2 Pro comes in 22W ($849), 40W ($1,279) and 60W ($1,899) vers
 
 Sculpfun's 70W open-frame laser, $1,599 for the US-shipped version. It's for thick wood and big sheets, and needs serious smoke extraction.
 
+**Choosing a laser?** Browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/) or [the best budget laser engravers](/en/best/best-budget-laser-engravers/).
+
 ## FAQ
 
 ### Is a 10W laser engraver enough?

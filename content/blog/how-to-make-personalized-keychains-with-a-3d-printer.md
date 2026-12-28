@@ -125,6 +125,8 @@ An enclosed printer is useful if you want PETG, ABS or ASA keychains that surviv
 
 If you plan to sell them, our [best 3D printers for a print business](/en/blog/best-3d-printers-for-a-print-business/) covers what matters for volume.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### How thick should a 3D printed keychain be?

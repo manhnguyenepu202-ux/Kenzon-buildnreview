@@ -137,6 +137,8 @@ The xTool M2 is an enclosed craft machine that can laser engrave and cut, and th
 
 For more gift projects, see our [Valentine's Day gift ideas](/en/blog/valentines-day-3d-print-and-laser-gift-ideas/) and [laser engraver business ideas](/en/blog/laser-engraver-business-ideas/).
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### Can a diode laser engrave glass?

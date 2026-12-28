@@ -142,6 +142,8 @@ A 20W diode is the default; optional modules include 20W fiber, 60W MOPA and 5W 
 
 {{product: xtool-f2}}
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### Can a diode laser engrave stainless steel?

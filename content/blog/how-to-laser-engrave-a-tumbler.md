@@ -117,6 +117,8 @@ The Falcon A1 Pro has a 20W diode laser, an optional 2W infrared laser, a 268 ×
 
 {{product: creality-falcon-a1-pro}}
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### Can a diode laser engrave a stainless steel tumbler?

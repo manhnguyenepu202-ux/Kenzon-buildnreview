@@ -134,6 +134,8 @@ Use a warm white LED around 2,700 to 3,000 K. Keep the light 2 to 5 cm behind th
 
 More ideas are in our [Valentine's Day 3D print and laser gift ideas](/en/blog/valentines-day-3d-print-and-laser-gift-ideas/) and [3D printer gift guide](/en/blog/3d-printer-gift-guide/).
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### What filament is best for lithophanes?

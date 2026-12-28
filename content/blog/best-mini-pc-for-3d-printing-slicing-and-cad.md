@@ -121,6 +121,8 @@ For the printer side of the workshop, our [best 3D printers for a print business
 
 The GMKtec K8 Plus is the mini PC we'd point most makers to: it has the cores for fast slicing, good integrated graphics for CAD and room to grow through upgradeable memory, USB4 and OCuLink. Choose the GMKtec EVO-X2 only if your work involves large assemblies, rendering, simulation or local AI, where its 16 cores and large unified memory earn their much higher price.
 
+**Shopping for a printer?** See [the best Bambu Lab 3D printers](/en/best/best-bambu-lab-3d-printers/) or [Bambu Lab H2D vs H3C](/en/compare/bambu-lab-h2d-vs-bambu-lab-h3c/).
+
 ## FAQ
 
 **Can a mini PC run Fusion or SolidWorks?** A modern mini PC with a recent 8-core CPU, 32 GB of RAM and strong integrated graphics can run hobby and small-business CAD work. Check your program's official requirements first, especially for professional packages that certify graphics drivers.

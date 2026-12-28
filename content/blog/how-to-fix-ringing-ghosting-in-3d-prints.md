@@ -105,6 +105,8 @@ The K2 Combo is an enclosed CoreXY printer with the CFS multi-color system. Crea
 
 The AD5X is a compact four-color CoreXY printer. Flashforge lists 600 mm/s, 20,000 mm/s² acceleration, one-click auto leveling and a 220 mm cube build volume. It's $359 at Flashforge's store (list $499). If you see ringing at full speed, the outer-wall acceleration fix above is the first thing to try.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### What causes ringing in 3D prints?

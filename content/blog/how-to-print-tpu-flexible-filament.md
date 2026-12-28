@@ -134,6 +134,8 @@ The H3C adds a dedicated 2.85 mm TPU tool for very soft grades. It is a much big
 
 Dry TPU prints well; wet TPU doesn't. A heated dry box keeps the spool ready to use.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Can I print TPU on a Bowden printer?**

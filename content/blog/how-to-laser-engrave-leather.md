@@ -96,6 +96,8 @@ A low-cost CO2 laser that engraves and cuts thicker leather more easily than mos
 
 Leather smoke smells strong and contains tanning chemicals. Vent outside or use a purifier, never leave the laser running alone, and wear goggles rated for your laser unless it is a closed Class 1 machine. See our [laser engraver safety setup guide](/en/blog/laser-engraver-safety-setup/).
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Can you laser engrave faux leather?** Not if it contains PVC, because it releases chlorine gas. Some PU faux leathers are PVC-free and can be engraved, but only if the supplier confirms it.

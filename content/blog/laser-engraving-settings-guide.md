@@ -107,6 +107,8 @@ Our [laser engraver safety setup guide](/en/blog/laser-engraver-safety-setup/) c
 
 {{product: xtool-s1}}
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **What speed and power should I use to engrave wood?** Start with medium power and high speed, then run a test grid on a scrap of the same wood. Every laser, lens and wood sheet is different, so copied numbers rarely match.

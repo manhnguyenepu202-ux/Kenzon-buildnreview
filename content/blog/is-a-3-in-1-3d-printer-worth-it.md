@@ -122,6 +122,8 @@ If you answered "one machine" to most of these, the Artisan is worth it. If not,
 
 For the add-ons that fit Snapmaker machines, see our [best Snapmaker upgrades](/en/best/best-snapmaker-upgrades/) and the [Snapmaker Artisan vs Snapmaker U1 comparison](/en/compare/snapmaker-artisan-3-in-1-vs-snapmaker-u1/).
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### Is a 3-in-1 3D printer good for beginners?

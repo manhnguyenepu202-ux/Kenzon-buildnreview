@@ -108,6 +108,8 @@ Creality's K2 Combo comes with the CFS multi-color unit for $499 at the official
 
 The Snapmaker U1 has four separate toolheads instead of one nozzle that swaps filaments, so each color has its own short path and there is far less purge waste. It's $699 at Snapmaker's store. Each toolhead still needs the same checks above if one color starts printing thin.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### What does under-extrusion look like?

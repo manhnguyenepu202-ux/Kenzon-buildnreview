@@ -109,6 +109,8 @@ A 20W open-frame laser with automatic air assist and a 370 × 360 mm work area t
 
 A fully enclosed 40W laser with a 400 × 415 mm bed, camera, exhaust fan and safety sensors. It's $1,279 for 40W ($849 for 22W) at Creality's store. Choose it if you want large signs, thicker cuts and an enclosure in one machine. Focus is manual.
 
+**Choosing a laser?** Browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/) or [the best budget laser engravers](/en/best/best-budget-laser-engravers/).
+
 ## FAQ
 
 ### What is the best wood for laser engraving?

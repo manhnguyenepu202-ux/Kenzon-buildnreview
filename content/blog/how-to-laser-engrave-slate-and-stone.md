@@ -124,6 +124,8 @@ If you engrave indoors, the Air Purifier filters fumes from Snapmaker enclosures
 
 Slate is the best place to start: it is cheap, forgiving and gives a striking pale mark on dark grey. Clean the stone, run a test grid, engrave at high power and moderate speed, then oil or seal the result. A 20W to 40W diode laser such as the **Snapmaker 40W Laser Module** engraves slate and granite quickly; pair it with an enclosure and the **Air Purifier** if you work indoors.
 
+**Choosing a laser?** Compare the [Creality Falcon A1 vs Falcon A1C](/en/compare/creality-falcon-a1-vs-creality-falcon-a1c/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Can a diode laser engrave stone?** Yes. It changes the colour and texture of the surface on dark stones like slate, granite and marble. It does not cut deeply into stone.

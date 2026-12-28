@@ -107,6 +107,8 @@ At $699, the U1 costs about half the H2D's $1,399, before you add an AMS or lase
 
 {{product: bambu-lab-h3c}}
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Is the Snapmaker U1 or Bambu Lab H2D better for multi-colour printing?**

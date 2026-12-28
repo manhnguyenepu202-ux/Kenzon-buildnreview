@@ -128,6 +128,8 @@ ELEGOO's Mercury Plus V3 wash and cure station was listed at **$159** on its US 
 
 Great resin miniatures come from three habits: a quick exposure test for every new resin, a 30–45° tilt with supports under every island, and careful washing and curing. The **ELEGOO Mars 5 Ultra** at $284 is a strong budget choice for minis, and the **Saturn 4 Ultra 16K** at $649.99 adds room for bigger batches and a heated vat for cold rooms.
 
+**Still choosing a resin machine?** Our guide to [the best resin 3D printers](/en/best/best-resin-3d-printers/) ranks the current models by value.
+
 ## FAQ
 
 **What layer height is best for resin miniatures?** About 0.03 to 0.05 mm. Screen resolution matters more than going thinner.

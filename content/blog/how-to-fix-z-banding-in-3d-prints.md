@@ -105,6 +105,8 @@ Printers that move the bed on several screws and run auto-leveling routines give
 - [How to fix blobs and zits on 3D prints](/en/blog/how-to-fix-blobs-and-zits-in-3d-prints/)
 - [How to fix 3D print stringing](/en/blog/how-to-fix-3d-print-stringing/)
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) or [Flashforge AD5X vs ELEGOO Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/).
+
 ## FAQ
 
 ### What causes Z banding in 3D prints?

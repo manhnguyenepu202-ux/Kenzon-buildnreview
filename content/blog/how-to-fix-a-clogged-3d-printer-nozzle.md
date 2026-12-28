@@ -138,6 +138,8 @@ A tool-changing multi-material printer with four independent toolheads, so each 
 - Clean the nozzle exterior with a brass brush while warm, and add nozzle checks to your [3D printer maintenance checklist](/en/blog/3d-printer-maintenance-checklist/).
 - Re-run a [calibration](/en/blog/how-to-calibrate-a-3d-printer/) after a nozzle change.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### How do I know if my 3D printer nozzle is clogged?

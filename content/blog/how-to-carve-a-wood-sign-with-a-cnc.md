@@ -149,6 +149,8 @@ A laser engraver is faster for flat, burned-in lettering and fine detail, while 
 
 Your first wood sign is the best way to learn your CNC. Start with a simple V-carved name in poplar or maple, test on scrap, then seal, paint and sand back for crisp letters. If you own a Snapmaker, the **200W CNC Module** gets you carving for under $200; if you want a dedicated machine for larger signs, the **Genmitsu 4040-PRO MAX** has the room to grow.
 
+**Picking a desktop CNC?** See how two popular machines compare in [Genmitsu 4040 PRO MAX vs PROVerXL 4030 V2](/en/compare/genmitsu-4040-pro-max-vs-genmitsu-proverxl-4030-v2/).
+
 ## FAQ
 
 **What is the best wood for CNC signs?** Hard maple, cherry and poplar carve clean letters. MDF is excellent for painted signs and practice. Pine is cheap but tears out more.

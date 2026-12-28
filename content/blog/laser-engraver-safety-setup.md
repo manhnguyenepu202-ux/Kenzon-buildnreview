@@ -83,3 +83,5 @@ Fiber lasers are usually open galvo machines with invisible beams, so goggles ra
 ## The Bottom Line
 
 Laser safety comes down to four things: protect your eyes, vent the smoke, keep fire under control, and know your materials. Set those up once, build the habits, and a laser engraver is as safe as any other power tool in the workshop.
+
+**Choosing a laser?** Browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/) or [the best budget laser engravers](/en/best/best-budget-laser-engravers/).

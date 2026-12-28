@@ -129,6 +129,8 @@ Multi-color printers add more starts and stops, so seams and blobs matter more. 
 | Random blobs with popping | Dry the filament |
 | Blobs plus gaps | Check for a partial clog; calibrate flow |
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### What causes blobs on 3D prints?

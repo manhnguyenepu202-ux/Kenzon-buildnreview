@@ -151,6 +151,8 @@ A 300 mm cube CoreXY printer with a heated chamber and the four-spool CFS system
 
 If you mostly print PLA and PETG, an open-frame printer such as the Bambu Lab A1 is enough. Before any big print, our [3D printer maintenance checklist](/en/blog/3d-printer-maintenance-checklist/) helps keep extrusion consistent, which matters for strength as much as any setting.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### Does 100 percent infill make the strongest print?

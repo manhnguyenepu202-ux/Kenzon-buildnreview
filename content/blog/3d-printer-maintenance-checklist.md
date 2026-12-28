@@ -133,6 +133,8 @@ Write down when you replace a nozzle, change a PTFE tube, re-tension belts or sw
 - A spare PTFE tube and cutter
 - Filament storage boxes and desiccant
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 ### How often should I clean my 3D printer?

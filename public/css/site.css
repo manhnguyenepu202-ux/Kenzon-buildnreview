@@ -848,3 +848,9 @@ svg:not(.art-svg) { fill: none; stroke: currentColor; stroke-width: 2; stroke-li
 .pick-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; margin-top: auto; padding-top: 16px; }
 .pick-actions .read-link { justify-content: center; text-align: center; }
 .grid-cards + .disclosure-line { margin-top: 18px; }
+
+/* Guides that mention a product (review and compare pages) */
+.guide-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.guide-links li { background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 12px; padding: 14px 16px; }
+.guide-links a { font-weight: 600; display: block; line-height: 1.35; }
+.guide-links span { display: block; margin-top: 6px; font-size: 14px; color: #5b6470; line-height: 1.45; }

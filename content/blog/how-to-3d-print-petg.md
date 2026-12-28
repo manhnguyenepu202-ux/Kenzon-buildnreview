@@ -134,6 +134,8 @@ An enclosed CoreXY printer with a 260 mm cube build volume and the four-spool CF
 
 PETG is the most useful step up from PLA for functional parts. Dry the spool, use textured PEI or a glue-stick release layer, keep the first layer a touch higher and the fan lower than PLA, and most problems go away. An open-frame printer like the [Bambu Lab A1](/en/review/bambu-lab-a1/) handles it fine; an enclosed printer such as the [Snapmaker U1](/en/review/snapmaker-u1/) or [ELEGOO Centauri Carbon 2 Combo](/en/review/elegoo-centauri-carbon-2-combo/) adds draft protection and room to move on to ABS and ASA. If you are deciding between the two styles, read [open-frame vs enclosed 3D printers](/en/blog/open-frame-vs-enclosed-3d-printer/).
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **What temperature should I print PETG at?** Most PETG prints well at 230 to 250 °C on the nozzle and 70 to 85 °C on the bed. Start at 240 °C and 75 °C, and follow the range on your spool.

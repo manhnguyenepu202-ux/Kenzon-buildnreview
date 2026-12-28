@@ -115,6 +115,8 @@ The **OMTech Polar Lite 55W** is a desktop CO2 laser with a 55 W glass tube, a 2
 | Wide, tapered kerf | Out of focus | Re-focus; try focus slightly into the sheet |
 | Flames | Too slow, air assist off | Air assist on; never leave the laser unattended |
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### What plywood is best for laser cutting?

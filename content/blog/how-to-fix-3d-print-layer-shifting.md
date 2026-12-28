@@ -152,6 +152,8 @@ Once the printer is fixed, a few habits keep layer shifts away:
 
 Layer shifting is a mechanical problem with a short list of causes. Start by reading the shift, tighten belts and pulleys, lower acceleration and stop collisions. Most printers are fixed by these steps. If your printer is old and shifts at any useful speed, a stiffer enclosed CoreXY like the **Creality K2 Combo** or the **ELEGOO Centauri Carbon 2 Combo** is a reliable upgrade.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **What causes layer shifting?** The printer loses position on X or Y, usually from a loose belt or pulley, moving too fast, the nozzle hitting the print or an overheating driver.

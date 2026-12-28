@@ -53,3 +53,5 @@ If a product you have already chosen shows a real price drop, and the store offe
 ## The bottom line
 
 Ignore the percentage, check the history, and price the whole setup rather than the headline unit. Do that and Black Friday becomes a good time to buy maker tools instead of a stressful guessing game. Our [deals page](/en/black-friday/) does the first step for you, with the date every price was checked.
+
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).

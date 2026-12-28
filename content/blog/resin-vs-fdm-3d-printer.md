@@ -91,6 +91,8 @@ Our estimate: material cost per small part is similar, but resin adds consumable
 
 For a first printer, choose FDM: the P1S for value, or the U1 if you want multi-colour. Choose resin if detail at small scale is the main reason you want a printer, and you have space to handle resin safely. Many makers end up with one of each.
 
+**Still choosing a resin machine?** Our guide to [the best resin 3D printers](/en/best/best-resin-3d-printers/) ranks the current models by value.
+
 ## FAQ
 
 **Is resin printing better quality than FDM?** For fine detail on small models, yes. For larger, strong or functional parts, FDM is usually the better tool.

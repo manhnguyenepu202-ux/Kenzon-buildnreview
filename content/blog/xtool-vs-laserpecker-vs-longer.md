@@ -118,6 +118,8 @@ None of the five picks is the right tool for clear acrylic. Blue diode light mos
 
 Whichever you pick, set it up using our [laser engraver safety checklist](/en/blog/laser-engraver-safety-setup/).
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### Is xTool better than LONGER?

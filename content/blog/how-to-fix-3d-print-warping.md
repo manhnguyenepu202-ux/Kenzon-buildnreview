@@ -126,6 +126,8 @@ A popular enclosed CoreXY for ABS and ASA on a budget. Our [best Bambu Lab P1S a
 
 Most PLA and PETG warping comes down to a dirty bed, a first layer that is too high, too much fan early on and drafts. Fix those first. For ABS, ASA and nylon, an enclosure is the most reliable fix; the **ELEGOO Centauri Carbon 2 Combo** at $399 is a low-cost enclosed option, and the **Snapmaker U1** adds four-toolhead colour if you print colour as well as engineering parts.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Why do my PLA prints warp?** Usually a dirty bed, a first layer that is too high, the fan cooling the first layers too fast or a draft across the printer.

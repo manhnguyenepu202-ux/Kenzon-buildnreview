@@ -88,6 +88,8 @@ You can still make acrylic projects:
 
 Our [laser engraver safety setup guide](/en/blog/laser-engraver-safety-setup/) covers ventilation and fire safety in detail.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Can a 10W diode laser cut acrylic?** Only dark or opaque acrylic, and usually in thin sheets with several passes. Clear acrylic lets the blue beam pass through.

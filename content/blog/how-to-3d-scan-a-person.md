@@ -146,6 +146,8 @@ The budget way into head and bust scanning: a dual-camera infrared scanner that 
 
 A standalone scanner with a 6-inch touchscreen and onboard processing, with Near and Far modes for objects from small parts up to about 4 m, so a full body is within range. Revopoint listed it at $1,424 on 26 December 2026.
 
+**Shopping for a scanner?** Start with [the best 3D scanners](/en/best/best-3d-scanners/) or, if money is tight, [the best budget 3D scanners](/en/best/best-budget-3d-scanners/).
+
 ## FAQ
 
 **What is the best way to 3D scan a person at home?**

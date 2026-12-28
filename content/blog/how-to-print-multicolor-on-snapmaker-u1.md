@@ -109,6 +109,8 @@ The U1 competes with single-nozzle printers that add a filament changer, such as
 
 Printing in colour on the U1 is mostly about preparation: dry filament, calibrated toolheads and a slicer setup where every colour is on the right toolhead. Get those right and the toolchanger does the rest with far less waste than single-nozzle colour changers. At $699 on Snapmaker's US store when we checked, the **Snapmaker U1** is one of the most affordable ways into four-colour printing without the purge pile.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **How many colours can the Snapmaker U1 print?** Up to four in one print, one per toolhead.

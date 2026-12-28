@@ -156,6 +156,8 @@ An affordable open-frame printer with automatic calibration that prints clean PL
 
 Sanding and painting turns a plastic-looking print into something that looks moulded. Print with fine layers and good orientation, sand from 120 to 800 grit, and lean on filler primer rather than endless sanding. For display parts and cosplay, a reliable enclosed printer like the [Snapmaker U1](/en/review/snapmaker-u1/) or [Bambu Lab P1S](/en/review/bambu-lab-p1s/) gives you ABS and ASA as options too. If prints keep coming out rough, fix the cause first: see [how to fix 3D print stringing](/en/blog/how-to-fix-3d-print-stringing/) and [how to fix warping](/en/blog/how-to-fix-3d-print-warping/).
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **What grit sandpaper should I use on 3D prints?** Start at 120 to 220 grit to remove layer lines, move to 320 to 400, and finish with 600 to 800 grit wet. Go higher only for a gloss finish.

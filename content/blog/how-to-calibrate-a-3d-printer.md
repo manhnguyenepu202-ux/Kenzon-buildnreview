@@ -159,6 +159,8 @@ Save each result as a named filament profile, such as "Brand X PLA matte, 210 °
 - **Changing steps per mm to fix small holes.** Use hole compensation instead.
 - **Skipping the first layer check after an automatic routine.** Sensors make a good estimate, not a guarantee.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **How often should I calibrate my 3D printer?**

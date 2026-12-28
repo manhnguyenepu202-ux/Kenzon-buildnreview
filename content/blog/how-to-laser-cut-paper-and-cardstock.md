@@ -108,6 +108,8 @@ For cards and invitations, a compact diode laser handles paper and cardstock wel
 - [Laser engraving settings guide](/en/blog/laser-engraving-settings-guide/)
 - [What can a diode laser cut and engrave?](/en/blog/what-can-a-diode-laser-cut-and-engrave/)
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### Can a diode laser cut cardstock?

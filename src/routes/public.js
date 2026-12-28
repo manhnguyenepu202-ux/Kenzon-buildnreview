@@ -58,6 +58,42 @@ r.get('/en/', wrap(async (req, res) => {
   });
 }));
 
+
+/* ---------- internal links between related posts and product pages ---------- */
+const STOP = new Set(['how','to','a','an','the','and','or','for','with','in','on','of','your','you','vs','is','it','its','what','best','guide','3d','fix','make','2026','do','can','which','from','at','by','that','this','are','be','printer','printers','print','prints','printing','engraver','engravers','why','when','tips','explained']);
+const words = (t) => new Set(String(t).toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/[\s-]+/).filter((w) => w.length > 2 && !STOP.has(w)));
+const boxSlugsOf = (post) => [...post.body.matchAll(/\{\{product:\s*([a-z0-9-]+)\s*\}\}/g)].map((m) => m[1]);
+const productSlugsOf = (post) => new Set([...post.related, ...boxSlugsOf(post)]);
+
+// Posts that share products or title words with this post; same topic breaks ties, newer first.
+function similarPosts(post, all, n) {
+  const mine = productSlugsOf(post);
+  const myWords = words(`${post.slug} ${post.title}`);
+  return all
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => {
+      let score = 0;
+      for (const s of productSlugsOf(p)) if (mine.has(s)) score += 2;
+      for (const w of words(`${p.slug} ${p.title}`)) if (myWords.has(w)) score += 3;
+      if (p.topic && p.topic === post.topic) score += 1;
+      return { p, score };
+    })
+    .sort((a, b) => b.score - a.score || String(b.p.date).localeCompare(String(a.p.date)))
+    .slice(0, n)
+    .map((x) => x.p);
+}
+
+// Blog posts that feature any of these products, most matches first.
+function guidesForProducts(slugs, n) {
+  const want = new Set(slugs);
+  return listPosts()
+    .map((p) => ({ p, hits: [...productSlugsOf(p)].filter((s) => want.has(s)).length }))
+    .filter((x) => x.hits > 0)
+    .sort((a, b) => b.hits - a.hits || String(b.p.date).localeCompare(String(a.p.date)))
+    .slice(0, n)
+    .map((x) => x.p);
+}
+
 /* ---------- blog ---------- */
 async function withCovers(posts) {
   const covers = await getProductsBySlugs([...new Set(posts.map((p) => p.cover).filter(Boolean))]);
@@ -95,7 +131,7 @@ r.get('/en/blog/:slug/', wrap(async (req, res, next) => {
     newer: all[i - 1] || null,
     older: all[i + 1] || null,
     more: all.filter((p) => p.slug !== post.slug).slice(0, 4),
-    tutorials: all.filter((p) => p.slug !== post.slug && p.topic === post.topic).concat(all.filter((p) => p.slug !== post.slug && p.topic !== post.topic)).slice(0, 4),
+    tutorials: similarPosts(post, all, 4),
     jsonLd: [
       breadcrumbs([['Home', '/en/'], ['Blog', '/en/blog/'], [post.title, post.url]]),
       {
@@ -194,6 +230,7 @@ r.get('/en/review/:slug/', wrap(async (req, res, next) => {
       image: product.image_url,
     },
     product, related, sponsor, bodyHtml, toc,
+    guides: guidesForProducts([product.slug], 4),
     comparisons: comparisons.filter((c) => c.product_slugs.includes(product.slug)),
     scoreKeys: SCORE_KEYS,
     jsonLd: [
@@ -232,6 +269,7 @@ r.get('/en/compare/:slug/', wrap(async (req, res, next) => {
   res.render('pages/compare', {
     page: { title: comparison.title, description: truncate(comparison.intro), canonical: comparison.url, ogType: 'article', ...COMPARISON_SEO[comparison.slug] },
     comparison, others, scoreKeys: SCORE_KEYS,
+    guides: guidesForProducts(comparison.products.map((p) => p.slug), 4),
     jsonLd: [breadcrumbs([['Home', '/en/'], ['Compare', '/en/compare/'], [comparison.title, comparison.url]])],
   });
 }));

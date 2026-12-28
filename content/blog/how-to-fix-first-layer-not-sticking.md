@@ -157,6 +157,8 @@ An enclosed CoreXY, **$399** on ELEGOO's US store in our 23 December 2026 check.
 
 A first layer that won't stick is almost always fixed by washing the plate, lowering the Z offset until the lines are slightly squished, using the filament's bed temperature and slowing the first layer. Use textured PEI for the easiest start. If you are fighting manual levelling on an older printer, a printer with automatic calibration like the **Bambu Lab A1** removes most of the trouble.
 
+**Shopping for a printer?** See [the best Bambu Lab 3D printers](/en/best/best-bambu-lab-3d-printers/) or [Bambu Lab H2D vs H3C](/en/compare/bambu-lab-h2d-vs-bambu-lab-h3c/).
+
 ## FAQ
 
 **Why won't my first layer stick to the bed?** The most common causes are a dirty plate, a nozzle that is too high, and a bed temperature that is too low for the filament.

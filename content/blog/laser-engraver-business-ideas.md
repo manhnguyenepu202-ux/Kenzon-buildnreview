@@ -101,6 +101,8 @@ Before you set a price, look up what similar sets sell for on marketplaces in yo
 
 {{product: xtool-s1}}
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Is a laser engraving business profitable?** It can be, because blanks are cheap and personal items sell at a premium. Profit depends on finding customers and pricing your time. We can't promise any income.

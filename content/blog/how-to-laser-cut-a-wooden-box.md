@@ -135,6 +135,10 @@ The xTool M2 is an enclosed craft machine for small boxes and crafts, from $499 
 - A Valentine's gift box with a heart cut-out lid
 - A box with an acrylic window (see [how to laser cut acrylic](/en/blog/how-to-laser-cut-acrylic/))
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
+New to lasers? Read [how to set up a laser engraver safely](/en/blog/laser-engraver-safety-setup/) before your first job.
+
 ## FAQ
 
 ### What wood is best for a laser cut box?

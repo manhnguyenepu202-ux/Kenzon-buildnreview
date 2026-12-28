@@ -67,3 +67,5 @@ A second plate lets you swap one while the other cools, and a textured PEI plate
 If you print enclosed materials indoors, start with the filter. If colour is the goal, look at the AMS, or at a printer that includes one. Filament and a spare plate are cheap and useful for everyone. Prices and stock change often, so check the current price on Amazon before you order.
 
 If you are still choosing a printer, see our reviews of the Bambu Lab P1S, P2S and A1 below.
+
+**Shopping for a printer?** See [the best Bambu Lab 3D printers](/en/best/best-bambu-lab-3d-printers/) or [Bambu Lab H2D vs H3C](/en/compare/bambu-lab-h2d-vs-bambu-lab-h3c/).

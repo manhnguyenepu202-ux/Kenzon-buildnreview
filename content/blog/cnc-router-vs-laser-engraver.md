@@ -99,6 +99,8 @@ Already own a Snapmaker 2.0 or Artisan? The 200W CNC module adds carving with an
 - **Limited space, both crafts:** Snapmaker Artisan.
 - **Tight budget, want both:** a budget laser plus a small CNC, bought one at a time.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Can a laser engraver do what a CNC router does?** Not fully. A laser engraves and cuts thin material but can't carve deep 3D shapes or cut thick stock or metals like aluminum.

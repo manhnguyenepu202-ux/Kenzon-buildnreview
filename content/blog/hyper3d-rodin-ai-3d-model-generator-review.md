@@ -80,6 +80,8 @@ If you'd rather capture a real object instead of generating one from a prompt, o
 
 We have not run Hyper3D ourselves. Everything above — features, pricing, export formats, generation-time estimates — comes from Deemos' own hyper3d.ai site and pricing page, checked on 25 December 2026, and is clearly the vendor's own description rather than an independent benchmark. Prices and plan details can change; check Hyper3D's pricing page before buying.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Does Hyper3D export files a 3D printer can use?**

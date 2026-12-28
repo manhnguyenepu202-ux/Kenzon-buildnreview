@@ -112,6 +112,8 @@ Our [laser engraving settings guide](/en/blog/laser-engraving-settings-guide/) g
 
 Always wear the right laser safety glasses and never leave a laser running unattended. Our [laser engraver safety setup](/en/blog/laser-engraver-safety-setup/) covers ventilation and fire safety.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### How do I know if my laser is in focus?

@@ -148,6 +148,8 @@ An enclosed 260 mm cube CoreXY with Creality's four-colour CFS, useful for large
 
 Clean supports come from the slicer: orient the part well, set a 0.2 mm top Z distance, use 2 to 3 interface layers and choose tree supports for curved models. Remove supports after the part cools, with flush cutters and pliers, then sand. If you print many supported parts, a printer that can use a support material at the interface, like the **Snapmaker U1**, gives the cleanest undersides.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **What is the best top Z distance for supports?** About 0.2 mm for PLA and 0.25 mm for PETG, then adjust by 0.05 mm steps.

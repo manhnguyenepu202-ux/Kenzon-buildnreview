@@ -157,6 +157,8 @@ Both printers level themselves, calibrate flow and print quietly, which suits a 
 
 For most people, a small enclosed laser such as the Creality Falcon A1C is the fastest way to a personal, polished Valentine's gift this year. Choose the xTool M2 if you want printed colour cards and stickers, and a Bambu Lab A1 mini if you would rather print flowers and lithophanes. If you plan to sell personalised gifts afterwards, our [laser engraver business ideas](/en/blog/laser-engraver-business-ideas/) are a good next read.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **What is the easiest Valentine's gift to make with a laser engraver?** An engraved coaster or keychain. Both use cheap blanks, take minutes and need only a name or a simple design.

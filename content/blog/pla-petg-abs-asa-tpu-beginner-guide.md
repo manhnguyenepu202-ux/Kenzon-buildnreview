@@ -67,6 +67,8 @@ Printer limits matter as much as the filament. Our [Bambu Lab A1 review](/en/rev
 3. Buy a direct-drive printer before you try soft TPU.
 4. Match the filament to the job, not to a price tag.
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) or [Flashforge AD5X vs ELEGOO Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/).
+
 ## FAQ
 
 **What is the easiest filament for beginners?** PLA. It prints at low temperatures, needs no enclosure and warps little.

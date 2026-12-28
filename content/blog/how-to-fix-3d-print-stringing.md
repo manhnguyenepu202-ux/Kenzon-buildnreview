@@ -90,6 +90,8 @@ An enclosed multicolour printer with Creality's CFS. Keep filament in the CFS dr
 
 A chamber heater with HEPA and carbon filtration for enclosed printers. It is mainly for warping-prone materials like ABS and ASA, not a substitute for a filament dryer.
 
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **What is the most common cause of stringing?** Wet filament, followed by printing too hot. Dry the filament and lower the temperature before changing retraction.

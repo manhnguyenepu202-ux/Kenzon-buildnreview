@@ -120,6 +120,8 @@ A machine without material is a disappointing morning. Add these:
 3. Try one small useful object, such as a cable clip or a coaster.
 4. Write down the settings that worked.
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) or [Flashforge AD5X vs ELEGOO Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/).
+
 ## FAQ
 
 ### What is a good 3D printer gift under $300?

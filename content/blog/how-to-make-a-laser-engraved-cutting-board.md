@@ -140,6 +140,8 @@ An open-frame diode laser with a large work area for long serving boards. An ope
 
 A laser-engraved cutting board is a great first project and a dependable gift or product. Choose an unfinished maple, cherry or walnut board, engrave a display side or the back, test your settings and finish with food-grade mineral oil. A 10 W diode like the **Creality Falcon A1C** is enough for hobby work; the **xTool M2** adds a camera for easy placement, and the **xTool F2** suits faster batch work.
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Is a laser-engraved cutting board food safe?** The wood itself is, once cleaned and finished with a food-safe oil. Keep engraving off the main chopping area so food does not sit in the grooves.

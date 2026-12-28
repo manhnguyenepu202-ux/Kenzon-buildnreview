@@ -88,3 +88,5 @@ Whatever you choose, budget beyond the machine: an air assist pump if it isn’t
 ## The bottom line
 
 Pick the wavelength first, then the power. A diode laser is the best first machine for most hobbyists, a CO2 laser is the most versatile tool for a small business, and a fiber laser is the only sensible way to mark metal at speed. If you match the laser to your material, almost any of the machines in our reviews will serve you well.
+
+**Choosing a laser?** Browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/) or [the best budget laser engravers](/en/best/best-budget-laser-engravers/).

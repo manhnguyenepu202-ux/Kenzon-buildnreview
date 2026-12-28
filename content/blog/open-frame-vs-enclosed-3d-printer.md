@@ -86,6 +86,10 @@ Choose by filament, not by looks:
 
 If you decide on an enclosed printer, read our [guide to drying filament](/en/blog/how-to-dry-3d-printer-filament/) too, since nylon and PETG absorb moisture.
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) or [Flashforge AD5X vs ELEGOO Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/).
+
+Speed settings play a part too: see [3D printer speed explained](/en/blog/3d-printer-speed-explained/).
+
 ## FAQ
 
 **Do I need an enclosed printer for PLA?** No. Prusa and Snapmaker both say PLA is fine on an open frame, and PLA needs good cooling.

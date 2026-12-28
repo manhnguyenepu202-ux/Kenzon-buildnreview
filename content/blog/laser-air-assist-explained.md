@@ -56,6 +56,8 @@ It varies. Some machines include it and some sell it as an optional accessory. C
 
 Browse our [best budget laser engravers](/en/best/best-budget-laser-engravers/) and read our guide to [what a diode laser can cut and engrave](/en/blog/what-can-a-diode-laser-cut-and-engrave/).
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **What is air assist on a laser engraver?** A stream of air aimed at the point where the beam meets the material. It clears smoke and debris and reduces flare-ups.

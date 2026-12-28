@@ -123,6 +123,8 @@ If you plan to sell, read our [laser engraver business ideas](/en/blog/laser-eng
 | Coaster warps after use | Unsealed wood | Seal all sides and edges |
 | Slate engraving looks faint | No finish | Apply a clear coat or a little mineral oil |
 
+**Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 ### What is the best material for laser-engraved coasters?

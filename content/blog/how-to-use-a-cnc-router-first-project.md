@@ -137,6 +137,8 @@ Not sure whether you need a CNC or a laser? Our [CNC router vs laser engraver gu
 - **No tabs on the cut-out,** so the piece breaks free and gets chewed.
 - **Ignoring dust.** Fine wood dust is a health hazard; collect it at the source.
 
+**Picking a desktop CNC?** See how two popular machines compare in [Genmitsu 4040 PRO MAX vs PROVerXL 4030 V2](/en/compare/genmitsu-4040-pro-max-vs-genmitsu-proverxl-4030-v2/).
+
 ## FAQ
 
 **Is a CNC router hard to learn?**

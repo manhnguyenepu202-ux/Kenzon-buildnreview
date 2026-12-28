@@ -109,6 +109,8 @@ Creality's budget bed-slinger is $169 at the official store. It has automatic le
 
 The K2 Pro Combo is an enclosed CoreXY printer with the CFS multi-color unit, $749 at Creality's store. Its enclosure helps with ABS and ASA, but for PLA keep the bed temperature modest and consider opening the lid on long prints to keep the base from softening.
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) or [Flashforge AD5X vs ELEGOO Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/).
+
 ## FAQ
 
 ### What causes elephant's foot in 3D printing?
