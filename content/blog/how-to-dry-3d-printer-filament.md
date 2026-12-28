@@ -53,6 +53,12 @@ Very wet spools, especially nylon, can need longer. Leave the spool in the dryer
 
 {{product: snapdryer-bundle}}
 
+<p><strong>Need filament or a drying setup?</strong> Get 15% off your first Polymaker order with code <strong>MANHNGUYEN</strong>.</p>
+
+<p><a class="btn btn-dark btn-sm" style="color:#fff;text-decoration:none" href="https://shop.polymaker.com/MANHNGUYEN" rel="sponsored nofollow noopener" target="_blank">Shop Polymaker</a></p>
+
+*Affiliate link: BuildNReview may earn a commission, at no extra cost to you.*
+
 **A multicolour unit with built-in drying** can do two jobs at once. Anycubic’s ACE 2 Pro, included with the Kobra 4 Combo, dries filament while it feeds the printer, which Tom’s Hardware and 3DWork both pointed out in their reviews.
 
 {{product: anycubic-kobra-4-combo}}

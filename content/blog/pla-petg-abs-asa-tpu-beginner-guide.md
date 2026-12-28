@@ -56,6 +56,12 @@ TPU feels like rubber with the strength of plastic, says Shapr3D. A maker's guid
 | Garden or outdoor parts | ASA |
 | Grips, feet, gaskets, phone cases | TPU |
 
+<p><strong>Need filament for your next project?</strong> Get 15% off your first Polymaker order with code <strong>MANHNGUYEN</strong>.</p>
+
+<p><a class="btn btn-dark btn-sm" style="color:#fff;text-decoration:none" href="https://shop.polymaker.com/MANHNGUYEN" rel="sponsored nofollow noopener" target="_blank">Shop Polymaker</a></p>
+
+*Affiliate link: BuildNReview may earn a commission, at no extra cost to you.*
+
 ## Which printers suit which filaments
 
 Printer limits matter as much as the filament. Our [Bambu Lab A1 review](/en/review/bambu-lab-a1/) notes that its open frame rules out ABS. The [Bambu Lab P1S](/en/review/bambu-lab-p1s/) and the [Flashforge Adventurer 5M Pro](/en/review/flashforge-adventurer-5m-pro/) are enclosed, so they suit the warp-prone filaments better. The [Creality SPARKX i7 Combo](/en/review/creality-sparkx-i7-combo/) is an open frame, so it suits PLA and PETG better. Before buying, compare a printer's maximum nozzle and bed temperature with the filament you want.
