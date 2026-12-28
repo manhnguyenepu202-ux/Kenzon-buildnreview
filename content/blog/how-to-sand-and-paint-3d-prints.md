@@ -4,7 +4,7 @@ strapline: Layer lines vanish with the right grit order, a filler primer and a l
 description: How to sand and paint 3D prints: print settings that cut sanding time, remove supports, sand from 120 to 800 grit, fill gaps, use filler primer, wet sand, paint with acrylics or spray, and seal with a clear coat, plus safety tips.
 date: 2026-12-25
 topic: How-to
-cover: bambu-lab-p1s
+cover: creality-k2-combo
 related: snapmaker-u1, bambu-lab-p1s, elegoo-centauri-carbon-2-combo, bambu-lab-a1
 ---
 
