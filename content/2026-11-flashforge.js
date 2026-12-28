@@ -531,7 +531,7 @@ For anyone who prints colour regularly, the Creator 5 Pro’s time and filament 
       intro: 'Flashforge’s current printers ranked using independent reviews (Tom’s Hardware, Make:, How-To Geek, FauxHammer, TechGearLab, 3DWithUs) and official prices on 10 November 2026.',
       items: [
         { slug: 'flashforge-creator-5-pro', award: 'Best overall', note: 'Four toolheads, heated chamber, half the purge of a P1S + AMS. $849.' },
-        { slug: 'flashforge-ad5x', award: 'Best value', note: 'Four-colour CoreXY for $349; the slicer needs patience.' },
+        { slug: 'flashforge-ad5x', award: 'Best value', note: 'Four-colour CoreXY for $359; the slicer needs patience.' },
         { slug: 'flashforge-creator-5', award: 'Best for multicolour PLA', note: 'Toolchanger speed and low waste for $699.' },
         { slug: 'flashforge-adventurer-5m', award: 'Best first printer', note: '26.8-minute Benchy for $249.' },
         { slug: 'flashforge-adventurer-5m-pro', award: 'Best enclosed single-colour', note: 'Quiet, filtered, camera included. $379.' },
