@@ -37,6 +37,18 @@ export const COMPARISON_SEO = {
 
 // Search title and meta description for best-of guide pages, keyed by slug (H1 and intro unchanged).
 export const GUIDE_SEO = {
+  'best-3d-scanners': {
+    title: 'Best 3D Scanners 2026: 10 Picks From $419 (POP 4, EINSTAR 2)',
+    description: 'The best 3D scanners of 2026, from the $419 3DMakerpro Moose to the EINSTAR VEGA. Revopoint POP 4 ($755) is our top pick; EINSTAR 2 drops to $899. Prices checked Dec 29.',
+  },
+  'best-resin-3d-printers': {
+    title: 'Best Resin 3D Printers for Miniatures 2026: Small & 16K Picks',
+    description: 'The best resin 3D printers for miniatures: Anycubic Photon Mono M7 Pro ($369), the small Photon Mono 4 ($209), ELEGOO 16K picks and a jewellery printer. Prices checked Dec 29.',
+  },
+  'best-portable-laser-engravers': {
+    title: 'Best Portable Laser Engravers 2026: LaserPecker & xTool F2',
+    description: 'The best portable and handheld laser engravers: LaserPecker LP2 Plus ($859), xTool F2 ($1,299), LP4, LP5 for metal and the $199 LP1 Plus. Prices checked Dec 29.',
+  },
   'best-pen-plotters': {
     title: 'Best Pen Plotters 2026: A3 Art Plotter & Handwriting Robot',
     description: 'The best pen plotters for 2026: the UUNA TEK iDraw H A3 ($599) for art and calligraphy, and the iAuto (from $2,799) for bulk handwritten letters and envelopes.',

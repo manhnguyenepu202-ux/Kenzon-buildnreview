@@ -13,7 +13,7 @@
 </section>
 
 <section class="section section-tight">
-  <div class="wrap guide-layout">
+  <div class="wrap <%= extras ? 'review-layout' : 'guide-layout' %>">
     <div>
       <p class="disclosure-line"><%= settings.disclosure_short %> <a href="/en/disclosure/">Learn more</a></p>
       <nav class="quick-picks" aria-label="Quick picks">
@@ -54,7 +54,29 @@
       <% if (guide.slug === 'best-resin-3d-printers') { %>
         <p><strong>Brand to check:</strong> <a href="https://www.awin1.com/cread.php?awinmid=120083&amp;awinaffid=2782134" rel="sponsored nofollow noopener" target="_blank">Chitu Systems</a>, for replacement LCD screens and resin printer accessories.</p>
       <% } %>
+      <% if (extras) { %>
+        <div class="prose post-prose guide-extras"><%- extrasHtml %></div>
+      <% } %>
     </div>
+    <% if (extras) { %>
+    <aside class="review-side">
+      <div class="side-sticky">
+        <nav class="toc" aria-label="On this page">
+          <p class="eyebrow">On this page</p>
+          <ol>
+            <li><a href="#pick-1">Our picks</a></li>
+            <% toc.forEach((t) => { %><li><a href="#<%= t.id %>"><%= t.text %></a></li><% }) %>
+          </ol>
+        </nav>
+        <% if (more.length) { %>
+        <div class="toc post-side-more">
+          <p class="eyebrow">More from the blog</p>
+          <ol><% more.forEach((m) => { %><li><a href="<%= m.url %>"><%= m.title %></a></li><% }) %></ol>
+        </div>
+        <% } %>
+      </div>
+    </aside>
+    <% } %>
   </div>
 </section>
 <%- include('../partials/foot') %>

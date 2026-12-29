@@ -20,12 +20,13 @@ import { linkFixDec27b } from '../src/deals/price-update-2026-12m.js';
 import { priceUpdateDec27c } from '../src/deals/price-update-2026-12n.js';
 import { priceUpdateDec28 } from '../src/deals/price-update-2026-12o.js';
 import { priceUpdateDec28b } from '../src/deals/price-update-2026-12p.js';
+import { priceUpdateDec29 } from '../src/deals/price-update-2026-12q.js';
 
 const KEY = { products: 'slug', comparisons: 'slug', guides: 'slug' };
 
 /** Applies each update in src/deals once per database (a settings flag records it). */
 export async function applyPriceUpdate({ log = console.log } = {}) {
-  for (const { flag, prices, edits, valueScores = {}, scores: fullScores = {} } of [priceUpdate, priceUpdateFixes, scoreUpdate, rescore, priceUpdateDec, priceUpdateLaser, s1Retired, longerLink, priceUpdateDec22, priceUpdateDec23, priceUpdateDec24, priceUpdateDec25, priceUpdateDec26, priceUpdateDec26b, priceUpdateDec27, linkFixDec27, linkFixDec27b, priceUpdateDec27c, priceUpdateDec28, priceUpdateDec28b]) {
+  for (const { flag, prices, edits = [], sets = [], valueScores = {}, scores: fullScores = {} } of [priceUpdate, priceUpdateFixes, scoreUpdate, rescore, priceUpdateDec, priceUpdateLaser, s1Retired, longerLink, priceUpdateDec22, priceUpdateDec23, priceUpdateDec24, priceUpdateDec25, priceUpdateDec26, priceUpdateDec26b, priceUpdateDec27, linkFixDec27, linkFixDec27b, priceUpdateDec27c, priceUpdateDec28, priceUpdateDec28b, priceUpdateDec29]) {
     if (await get('SELECT skey FROM settings WHERE skey = ?', [flag])) continue;
 
     let priced = 0;
@@ -51,6 +52,13 @@ export async function applyPriceUpdate({ log = console.log } = {}) {
       const row = await get(`SELECT ${field} AS text FROM ${table} WHERE slug = ?`, [slug]);
       if (!row || !String(row.text ?? '').includes(from)) continue;
       await run(`UPDATE ${table} SET ${field} = ? WHERE slug = ?`, [String(row.text).split(from).join(to), slug]);
+      changed++;
+    }
+
+    // Whole-field replacements, e.g. a guide's full items list.
+    for (const { table, slug, field, value } of sets) {
+      if (!KEY[table] || !/^[a-z_]+$/.test(field)) continue;
+      await run(`UPDATE ${table} SET ${field} = ? WHERE slug = ?`, [typeof value === 'string' ? value : JSON.stringify(value), slug]);
       changed++;
     }
 

@@ -13,6 +13,7 @@ import { markdown, slugify, absUrl, truncate, isoDate } from '../lib/helpers.js'
 import { blackFriday } from '../deals/black-friday.js';
 import { COMPARISON_SEO, GUIDE_SEO } from '../lib/seo-overrides.js';
 import { listPosts, getPost } from '../models/blog.js';
+import { getGuideExtras } from '../models/guide-extras.js';
 import { cleanEmail, addSubscriber } from '../models/subscribers.js';
 
 const r = Router();
@@ -290,12 +291,30 @@ r.get('/en/best/:slug/', wrap(async (req, res, next) => {
   const guide = await getGuide('slug', req.params.slug);
   if (!guide) return next();
   const category = guide.category_id ? await getCategory('id', guide.category_id) : null;
+  // Optional buying-guide text, FAQ and sidebar from content/guides/<slug>.md.
+  const extras = getGuideExtras(guide.slug);
+  let extrasHtml = '';
+  let toc = [];
+  let more = [];
+  if (extras) {
+    ({ html: extrasHtml, toc } = withAnchors(markdown(extras.body)));
+    const all = listPosts();
+    more = extras.posts.map((s) => all.find((p) => p.slug === s)).filter(Boolean);
+    if (!more.length) more = all.slice(0, 4);
+    if (extras.updated) guide.updated_at = extras.updated;
+  }
   res.render('pages/guide', {
+    extras, extrasHtml, toc, more,
     page: { title: guide.title, description: truncate(guide.intro), canonical: guide.url, ogType: 'article', image: GUIDE_SHARE_IMAGES[guide.slug] ? absUrl(GUIDE_SHARE_IMAGES[guide.slug]) : guide.entries[0]?.product.image_url, ...GUIDE_SEO[guide.slug] },
     guide, category,
     jsonLd: [
       breadcrumbs([['Home', '/en/'], ['Best of', '/en/best/'], [guide.title, guide.url]]),
       itemList(guide.entries.map((e) => e.product)),
+      ...(extras && extras.faq.length ? [{
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: extras.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }] : []),
     ],
   });
 }));

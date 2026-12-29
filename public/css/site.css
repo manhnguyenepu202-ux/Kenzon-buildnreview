@@ -862,3 +862,4 @@ svg:not(.art-svg) { fill: none; stroke: currentColor; stroke-width: 2; stroke-li
 .btn.btn-dark:hover, .prose .inline-product-actions .btn:not(.btn-outline):hover { background: var(--lime-2); border-color: var(--lime-2); }
 .btn-outline:hover, .btn-outline[aria-pressed='true'], .prose .inline-product-actions .btn-outline:hover,
 .nav .nav-cta:hover, .chip[aria-current='true'], .deal-chip[aria-pressed='true'], .compare-toggle[aria-pressed='true'] { background: var(--lime); color: var(--lime-ink); border-color: var(--lime); }
+.guide-extras { margin-top: 48px; }
