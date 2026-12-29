@@ -87,12 +87,15 @@ function similarPosts(post, all, n) {
 // Blog posts that feature any of these products, most matches first.
 function guidesForProducts(slugs, n) {
   const want = new Set(slugs);
-  return listPosts()
+  const ranked = listPosts()
     .map((p) => ({ p, hits: [...productSlugsOf(p)].filter((s) => want.has(s)).length }))
     .filter((x) => x.hits > 0)
     .sort((a, b) => b.hits - a.hits || String(b.p.date).localeCompare(String(a.p.date)))
-    .slice(0, n)
     .map((x) => x.p);
+  // Best matches first, then the two newest other matches so new guides get linked from busy pages.
+  const top = ranked.slice(0, n);
+  const newest = ranked.slice(n).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 2);
+  return [...top, ...newest];
 }
 
 /* ---------- blog ---------- */
