@@ -109,6 +109,8 @@ The table shows the trade-off clearly. The Artisan costs more, but it is the onl
 
 **Comparing the U1 with other multicolour printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/), [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/) and our [Snapmaker U1 vs Bambu Lab H2D](/en/blog/snapmaker-u1-vs-bambu-lab-h2d/) breakdown. Is a combined machine worth it at all? Read [is a 3-in-1 3D printer worth it](/en/blog/is-a-3-in-1-3d-printer-worth-it/).
 
+**Related reading:** [What can you make with the Snapmaker Artisan?](/en/blog/what-can-you-make-with-snapmaker-artisan/) and [Does the Snapmaker U1 have an AMS?](/en/blog/does-the-snapmaker-u1-have-an-ams/).
+
 ## FAQ
 
 **Is the Snapmaker U1 better than the Artisan for 3D printing?**

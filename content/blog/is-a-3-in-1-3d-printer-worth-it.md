@@ -124,6 +124,8 @@ For the add-ons that fit Snapmaker machines, see our [best Snapmaker upgrades](/
 
 **Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
 
+**Related reading:** [What can you make with the Snapmaker Artisan?](/en/blog/what-can-you-make-with-snapmaker-artisan/) lists 12 projects across its printer, laser and CNC heads.
+
 ## FAQ
 
 ### Is a 3-in-1 3D printer good for beginners?

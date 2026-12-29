@@ -79,3 +79,6 @@ If you want shorter prints, these changes usually beat a faster printer:
 Speed claims are not lies, but they describe the printer’s fastest straight line, not your print. Look at flow rate, acceleration and how the printer is built, and judge it by real print times from independent tests. For most people, a well-tuned printer running at a sensible speed, with fewer failed prints, is the fastest printer of all.
 
 **Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
+
+**Related reading:** [Flashforge AD5X vs Bambu Lab A1 Combo](/en/blog/flashforge-ad5x-vs-bambu-lab-a1/) and [Flashforge AD5X vs Creality K2 Combo](/en/blog/flashforge-ad5x-vs-creality-k2-combo/) show how these speed claims compare on real multicolour printers.

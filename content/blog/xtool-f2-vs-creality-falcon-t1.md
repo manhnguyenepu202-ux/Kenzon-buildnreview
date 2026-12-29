@@ -79,6 +79,8 @@ The T1's modules are its selling point and its cost. Each extra module adds $809
 
 More options: [xTool F2 vs LaserPecker LP5](/en/blog/xtool-f2-vs-laserpecker-lp5/), [Creality Falcon T1 vs LaserPecker LP5](/en/compare/creality-falcon-t1-vs-laserpecker-lp5/), [xTool F2 vs xTool F1 Ultra](/en/compare/xtool-f2-vs-xtool-f1-ultra/), [best portable laser engravers](/en/best/best-portable-laser-engravers/) and [best Creality Falcon laser engravers](/en/best/best-creality-falcon-laser-engravers/). Before you start, read our [laser engraver safety setup](/en/blog/laser-engraver-safety-setup/).
 
+**Shopping for a laser?** See [Creality Falcon A1 vs A1C](/en/compare/creality-falcon-a1-vs-creality-falcon-a1c/) and [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
+
 ## FAQ
 
 **Is the Creality Falcon T1 better than the xTool F2 for metal?**

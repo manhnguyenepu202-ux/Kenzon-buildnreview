@@ -94,6 +94,8 @@ Both need ventilation. The F2's Air Purifier Go bundle costs $1,449. With the LP
 
 **Want fibre with a bigger field?** Compare [xTool F1 Ultra vs LaserPecker LP5](/en/compare/xtool-f1-ultra-vs-laserpecker-lp5/) and [xTool F2 vs xTool F1 Ultra](/en/compare/xtool-f2-vs-xtool-f1-ultra/). **Cheaper LaserPecker:** [LaserPecker LP5 vs LP4](/en/compare/laserpecker-lp5-vs-laserpecker-lp4/). More picks: [best portable laser engravers](/en/best/best-portable-laser-engravers/) and [xTool vs LaserPecker vs Longer](/en/blog/xtool-vs-laserpecker-vs-longer/).
 
+**Related reading:** [xTool F2 vs Creality Falcon T1](/en/blog/xtool-f2-vs-creality-falcon-t1/).
+
 ## FAQ
 
 **Can the xTool F2 engrave metal?**

@@ -111,6 +111,8 @@ Printing in colour on the U1 is mostly about preparation: dry filament, calibrat
 
 **Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
 
+**Related reading:** [Does the Snapmaker U1 have an AMS?](/en/blog/does-the-snapmaker-u1-have-an-ams/) and [SnapDryer bundle review](/en/blog/snapdryer-bundle-review/).
+
 ## FAQ
 
 **How many colours can the Snapmaker U1 print?** Up to four in one print, one per toolhead.

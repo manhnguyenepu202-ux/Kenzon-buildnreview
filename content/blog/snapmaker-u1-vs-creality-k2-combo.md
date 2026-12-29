@@ -92,6 +92,8 @@ The **U1** calibrates itself automatically, checks the offsets between its four 
 
 **Want a bigger enclosed Creality?** The [K2 Plus Combo vs K2 Pro Combo](/en/compare/creality-k2-plus-combo-vs-creality-k2-pro-combo/) comparison covers the larger models. **Other rivals:** see [Bambu Lab P2S vs Creality K2 Combo](/en/compare/bambu-lab-p2s-vs-creality-k2-combo/), [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and our [best multicolour 3D printers](/en/best/best-multicolor-3d-printers/).
 
+**Related reading:** [Snapmaker U1 vs Creality K2 Pro Combo](/en/blog/snapmaker-u1-vs-creality-k2-pro-combo/) and [Flashforge AD5X vs Creality K2 Combo](/en/blog/flashforge-ad5x-vs-creality-k2-combo/).
+
 ## FAQ
 
 **Is the Snapmaker U1 better than the Creality K2 Combo?**

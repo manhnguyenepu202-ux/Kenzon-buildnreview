@@ -93,6 +93,8 @@ Both are open printers built for **PLA, PETG and TPU**. Neither should print ABS
 
 Still deciding? Our [best 3D printers for beginners](/en/blog/best-3d-printers-for-beginners/), [best multicolour 3D printers](/en/best/best-multicolor-3d-printers/) and [Flashforge Adventurer 5M vs AD5X](/en/compare/flashforge-adventurer-5m-vs-flashforge-ad5x/) cover more options. For the background, read [how much filament multicolour printing wastes](/en/blog/multicolor-3d-printing-purge-waste/) and [3D printer speed explained](/en/blog/3d-printer-speed-explained/). Popular comparisons this week: [Flashforge AD5X vs Elegoo Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/) and [Creality Ender-3 V3 SE vs Bambu Lab A1 mini](/en/compare/creality-ender-3-v3-se-vs-bambu-lab-a1-mini/).
 
+**Shopping for a printer?** See [the best Bambu Lab 3D printers](/en/best/best-bambu-lab-3d-printers/) and [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/).
+
 ## FAQ
 
 **Is the Flashforge AD5X better than the Bambu Lab A1 Combo?**

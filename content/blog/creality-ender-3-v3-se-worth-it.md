@@ -68,6 +68,8 @@ If you already know you want multicolour or faster CoreXY printing, saving for a
 3. **Start with PLA** at the slicer's default profile, then tune speed once prints look clean.
 4. **Fix common problems early.** Our guides to [stringing](/en/blog/how-to-fix-3d-print-stringing/) and [under-extrusion](/en/blog/how-to-fix-3d-printer-under-extrusion/) cover the usual first-month issues.
 
+**Shopping for a printer?** See [the best Bambu Lab 3D printers](/en/best/best-bambu-lab-3d-printers/) and [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/).
+
 ## FAQ
 
 **Is the Ender-3 V3 SE good for beginners?** Yes. Auto-levelling and a direct-drive extruder make it much easier than older Ender-3 models, though it still needs more tinkering than a Bambu Lab A1 mini.

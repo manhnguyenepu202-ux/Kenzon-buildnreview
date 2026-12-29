@@ -97,3 +97,6 @@ Resin printers don’t use filament, but humidity still matters. Damp, cold air 
 If your prints suddenly string, pop or snap, dry the filament before you touch a single slicer setting. A filament dryer and a few airtight boxes cost less than a couple of failed long prints, and they make every other printing problem easier to diagnose.
 
 **Shopping for a printer?** See [the best Bambu Lab 3D printers](/en/best/best-bambu-lab-3d-printers/) or [Bambu Lab H2D vs H3C](/en/compare/bambu-lab-h2d-vs-bambu-lab-h3c/).
+
+
+**Related reading:** [SnapDryer bundle review](/en/blog/snapdryer-bundle-review/) looks at Snapmaker's dryer and storage kit, and [Does the Snapmaker U1 have an AMS?](/en/blog/does-the-snapmaker-u1-have-an-ams/) explains how it feeds four spools.

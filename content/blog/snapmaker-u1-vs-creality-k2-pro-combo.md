@@ -90,6 +90,8 @@ The U1 runs Snapmaker Orca, an OrcaSlicer-based slicer that handles its four too
 
 More comparisons: [Snapmaker U1 vs Creality K2 Combo](/en/blog/snapmaker-u1-vs-creality-k2-combo/), [Creality K2 Plus Combo vs K2 Pro Combo](/en/compare/creality-k2-plus-combo-vs-creality-k2-pro-combo/), [does the Snapmaker U1 have an AMS?](/en/blog/does-the-snapmaker-u1-have-an-ams/) and [best multicolour 3D printers](/en/best/best-multicolor-3d-printers/).
 
+**Comparing more printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Is the Snapmaker U1 better than the Creality K2 Pro Combo?**

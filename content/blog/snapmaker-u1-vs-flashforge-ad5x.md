@@ -100,6 +100,8 @@ Both use OrcaSlicer-based slicers. The AD5X's weak point in reviews is Flashforg
 
 **Other Flashforge options:** see [Flashforge Adventurer 5M vs AD5X](/en/compare/flashforge-adventurer-5m-vs-flashforge-ad5x/), [Flashforge Creator 5 Pro vs Snapmaker U1](/en/compare/flashforge-creator-5-pro-vs-snapmaker-u1/) and our [best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/). For a wider view, read [best multicolour 3D printers](/en/best/best-multicolor-3d-printers/) and [best 3D printers for beginners](/en/blog/best-3d-printers-for-beginners/).
 
+**Related reading:** [Flashforge AD5X vs Bambu Lab A1 Combo](/en/blog/flashforge-ad5x-vs-bambu-lab-a1/) and [Flashforge AD5X vs Creality K2 Combo](/en/blog/flashforge-ad5x-vs-creality-k2-combo/).
+
 ## FAQ
 
 **Is the Flashforge AD5X good for beginners?**

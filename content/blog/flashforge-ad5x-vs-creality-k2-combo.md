@@ -97,6 +97,8 @@ The AD5X uses Flashforge's OrcaSlicer build, which crashed in Tom's Hardware's t
 
 More options: [best multicolour 3D printers](/en/best/best-multicolor-3d-printers/), [Flashforge AD5X vs Elegoo Centauri Carbon 2 Combo](/en/compare/flashforge-ad5x-vs-elegoo-centauri-carbon-2-combo/), [Creality K2 Plus Combo vs K2 Pro Combo](/en/compare/creality-k2-plus-combo-vs-creality-k2-pro-combo/) and [3D printer speed explained](/en/blog/3d-printer-speed-explained/).
 
+**Shopping for a printer?** See [the best Flashforge 3D printers](/en/best/best-flashforge-3d-printers/) and [Flashforge Creator 5 Pro vs Snapmaker U1](/en/compare/flashforge-creator-5-pro-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Is the Creality K2 Combo better than the Flashforge AD5X?**

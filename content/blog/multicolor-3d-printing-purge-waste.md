@@ -66,3 +66,6 @@ If most of your printing is multicolour, the extra cost of a toolchanger can pay
 ## The bottom line
 
 Purge waste is the real running cost of single-nozzle multicolour printing. It is driven by colour changes, not colours, and you control most of it with flush settings and design choices. Plan for it before you buy, and you will keep the magic without the bin full of plastic.
+
+
+**Related reading:** [Does the Snapmaker U1 have an AMS?](/en/blog/does-the-snapmaker-u1-have-an-ams/) and [Snapmaker U1 vs Creality K2 Pro Combo](/en/blog/snapmaker-u1-vs-creality-k2-pro-combo/) compare a toolchanger with a filament-swap system.

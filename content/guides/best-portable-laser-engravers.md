@@ -1,6 +1,6 @@
 ---
 updated: 2026-12-29
-posts: xtool-f2-vs-laserpecker-lp5, xtool-vs-laserpecker-vs-longer, laser-engraver-business-ideas, what-can-a-diode-laser-cut-and-engrave
+posts: xtool-f2-vs-creality-falcon-t1, xtool-f2-vs-laserpecker-lp5, xtool-vs-laserpecker-vs-longer, laser-engraver-business-ideas
 ---
 ## The best portable laser engraver
 

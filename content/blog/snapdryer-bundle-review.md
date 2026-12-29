@@ -68,6 +68,8 @@ The bundle makes the most sense with the **Snapmaker U1** ($699 on Snapmaker's U
 
 {{product: snapmaker-u1}}
 
+**Choosing a printer to go with it?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/).
+
 ## FAQ
 
 **What comes in the SnapDryer bundle?** One SnapDryer dock and four SnapDryer Boxes.

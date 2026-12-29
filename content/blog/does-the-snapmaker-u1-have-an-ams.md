@@ -62,6 +62,8 @@ Choose the **U1** if you print two to four colours often and hate the purge pile
 
 {{product: creality-k2-pro-combo}}
 
+**Comparing printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+
 ## FAQ
 
 **Does the Snapmaker U1 have an AMS?** No. It uses four independent toolheads instead of an AMS or CFS filament changer.
