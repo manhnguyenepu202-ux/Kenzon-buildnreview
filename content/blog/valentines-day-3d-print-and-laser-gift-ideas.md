@@ -159,6 +159,8 @@ For most people, a small enclosed laser such as the Creality Falcon A1C is the f
 
 **Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
 
+Shopping for someone who already owns a printer or laser? See our [Valentine's Day gifts for 3D printer and laser owners](/en/blog/valentines-day-gifts-for-3d-printer-owners/), from an air monitor to a rotary attachment.
+
 ## FAQ
 
 **What is the easiest Valentine's gift to make with a laser engraver?** An engraved coaster or keychain. Both use cheap blanks, take minutes and need only a name or a simple design.
