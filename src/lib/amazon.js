@@ -2,7 +2,7 @@
 // Shown as a second button next to the manufacturer's affiliate link.
 // Rule (25 Nov 2026): one bnr-fb-20 link per product, used on the website and in Facebook posts.
 export const AMAZON_LINKS = {
-  'snapmaker-u1': 'https://link.amazon/B09Rit4gR', // bnr-web-20
+  'snapmaker-u1': 'https://www.amazon.com/dp/B0GYP89RTN?tag=bnr-fb-20',
   'bambu-lab-p1s': 'https://link.amazon/B03a9r5KX',
   // Batch 1
   'bambu-lab-a1': 'https://link.amazon/B0hnbdHc9', // A1 Combo + LED Lamp Kit (replaced 25 Nov)

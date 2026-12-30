@@ -26,8 +26,9 @@ Repo: manhnguyenepu202-ux/Kenzon-buildnreview, branch main. Hostinger deploys ma
 - Descriptions end with `#affiliate`. About 3 pins a day, 30 minutes apart.
 
 ## Amazon
-- Tracking IDs: bnr-web-20 (website), bnr-fb-20 (Facebook), bnr-ig-20 (Instagram), bnr-pin-20 (Pinterest). Use each only on its own platform. Pinterest and Instagram posts carry no Amazon links.
-- The website's Amazon button reads `src/lib/amazon.js` (`AMAZON_LINKS`, key = product slug, tracking ID bnr-web-20). Only add a slug when the owner supplies a bnr-web-20 link.
+- Tracking ID (owner rule, 25 Nov 2026): one bnr-fb-20 link per product, used on both the website Amazon button and Facebook posts. Pinterest and Instagram posts carry no Amazon links.
+- Prefer the full form https://www.amazon.com/dp/ASIN?tag=bnr-fb-20 so the tag can be checked by reading the code.
+- The website's Amazon button reads `src/lib/amazon.js` (`AMAZON_LINKS`, key = product slug, tracking ID bnr-fb-20). Only add a slug when the owner supplies the link or ASIN.
 - Amazon disclosure on pages and posts: "As an Amazon Associate I earn from qualifying purchases."
 
 ## Do not
