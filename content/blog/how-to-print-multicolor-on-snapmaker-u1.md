@@ -1,14 +1,15 @@
 ---
-title: How to print multicolor on the Snapmaker U1: setup, slicing and tips (2026)
+title: Snapmaker U1 multicolor printing: 4-colour setup, slicing and fixes (2026)
 strapline: Load four filaments, assign colours in the slicer, cut waste and fix the usual first-print problems on Snapmaker's four-toolhead printer.
 description: How to print multicolor on the Snapmaker U1 step by step: loading four toolheads, preparing a multicolor model, assigning extruders in the slicer, prime towers and waste, calibration, two-material prints and common fixes.
 date: 2026-12-23
+updated: 2026-12-31
 topic: How-to
 cover: snapmaker-u1
 related: snapmaker-u1, bambu-lab-h2d, creality-k2-combo, elegoo-centauri-carbon-2-combo
 ---
 
-*Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested the Snapmaker U1 hands-on. Specs and prices come from Snapmaker's official US store and our product data, checked on 23 December 2026.*
+*Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested the Snapmaker U1 hands-on. Specs and prices come from Snapmaker's official US store and our product data, checked on 31 December 2026.*
 
 **How do you print in multiple colours on the Snapmaker U1?** Load up to four filaments, one per toolhead, and let the printer run its calibration. In the slicer, import a multicolor model (a 3MF with colours, or several STL parts), assign each colour or part to toolhead 1 to 4, keep a small prime tower, then slice and print. Because the U1 swaps whole toolheads instead of flushing one nozzle, colour changes take about five seconds and waste far less filament than single-nozzle colour changers.
 
@@ -17,7 +18,7 @@ related: snapmaker-u1, bambu-lab-h2d, creality-k2-combo, elegoo-centauri-carbon-
 > - **Model types:** a painted 3MF, or separate STL parts for each colour
 > - **Waste:** much lower than single-nozzle changers, but keep a small prime tower for clean colour starts
 > - **Calibrate:** run toolhead offset calibration after setup and after changing a nozzle
-> - **Printer:** [Snapmaker U1](/en/review/snapmaker-u1/), $699 on Snapmaker's US store when we checked (was $999)
+> - **Printer:** [Snapmaker U1](/en/review/snapmaker-u1/), $699 on Snapmaker's US store on 31 December 2026 (was $999). [Check the current price at Snapmaker](/go/snapmaker-u1)
 
 The U1 is built around multicolor printing. Its SnapSwap system holds four independent toolheads and docks them while the active one prints, a design known as a toolchanger. That changes how you should set up a multicolor print compared with an AMS or CFS-style printer, where one nozzle is purged every time the colour changes. This guide walks through the whole process, from loading filament to fixing common first-print problems. If your printer is new, start with our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/).
 
@@ -107,7 +108,7 @@ The U1 competes with single-nozzle printers that add a filament changer, such as
 
 ## Our verdict
 
-Printing in colour on the U1 is mostly about preparation: dry filament, calibrated toolheads and a slicer setup where every colour is on the right toolhead. Get those right and the toolchanger does the rest with far less waste than single-nozzle colour changers. At $699 on Snapmaker's US store when we checked, the **Snapmaker U1** is one of the most affordable ways into four-colour printing without the purge pile.
+Printing in colour on the U1 is mostly about preparation: dry filament, calibrated toolheads and a slicer setup where every colour is on the right toolhead. Get those right and the toolchanger does the rest with far less waste than single-nozzle colour changers. At $699 on Snapmaker's US store on 31 December 2026, the **Snapmaker U1** is one of the most affordable ways into four-colour printing without the purge pile.
 
 **Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
 
@@ -127,6 +128,8 @@ Printing in colour on the U1 is mostly about preparation: dry filament, calibrat
 
 **Why are my colours misaligned?** The toolhead offsets need calibrating. Run calibration after setup and after changing a nozzle.
 
+[See the Snapmaker U1 on Snapmaker's US store](/go/snapmaker-u1)
+
 ## Sources
 
-U1 features, swap time and waste claims from Snapmaker's official US store and our product data; price from Snapmaker's US store on 23 December 2026. Slicing steps are general multicolor printing practice; follow Snapmaker's own guide for your firmware version.
+U1 features, swap time and waste claims from Snapmaker's official US store and our product data; price from Snapmaker's US store on 31 December 2026. Slicing steps are general multicolor printing practice; follow Snapmaker's own guide for your firmware version.

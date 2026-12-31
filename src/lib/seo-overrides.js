@@ -37,6 +37,10 @@ export const COMPARISON_SEO = {
 
 // Search title and meta description for best-of guide pages, keyed by slug (H1 and intro unchanged).
 export const GUIDE_SEO = {
+  'best-bambu-lab-3d-printers': {
+    title: 'Best Bambu Lab 3D Printers 2026: P2S, X2D, A1 and H2D Ranked',
+    description: 'All 9 Bambu Lab printers ranked, from the $199 A1 mini to the $2,499 H3C. P2S is $449 and X2D $599 in Bambu\u2019s holiday sale to Jan 5. Prices checked Dec 29.',
+  },
   'best-3d-scanners': {
     title: 'Best 3D Scanners 2026: 10 Picks From $419 (POP 4, EINSTAR 2)',
     description: 'The best 3D scanners of 2026, from the $419 3DMakerpro Moose to the EINSTAR VEGA. Revopoint POP 4 ($755) is our top pick; EINSTAR 2 drops to $899. Prices checked Dec 29.',
