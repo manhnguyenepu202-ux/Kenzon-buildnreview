@@ -86,6 +86,8 @@ The H2D is the workshop option: two nozzles, a heated chamber and optional laser
 
 **Related reading:** [Does the Snapmaker U1 have an AMS?](/en/blog/does-the-snapmaker-u1-have-an-ams/) and [Snapmaker U1 vs Creality K2 Pro Combo](/en/blog/snapmaker-u1-vs-creality-k2-pro-combo/).
 
+For a head-to-head of the two most asked-about machines, see [Snapmaker U1 vs Bambu Lab P2S](/en/blog/snapmaker-u1-vs-bambu-lab-p2s/).
+
 ## FAQ
 
 **Is a toolchanger better than an AMS?** For frequent multicolour printing, yes: it wastes less filament and changes colour faster. For occasional colour, a single-nozzle changer is cheaper and works well.

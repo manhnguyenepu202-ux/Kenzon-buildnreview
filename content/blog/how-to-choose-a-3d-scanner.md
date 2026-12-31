@@ -152,6 +152,8 @@ Scans and processes on the device, with a 100–1,000 mm working distance for ob
 
 On a tighter budget, our [best budget 3D scanners](/en/best/best-budget-3d-scanners/) lists more lower-priced options.
 
+Scanning chrome, black plastic or glass? Read [how to 3D scan shiny, black and transparent objects](/en/blog/how-to-3d-scan-shiny-and-dark-objects/) for spray, lighting and scanner settings that work.
+
 ## FAQ
 
 **Is structured light or laser better for 3D scanning?** Neither is better for everything. Structured light is faster and easier on matte, textured objects and people. Blue laser lines give sharper detail and usually handle dark or shiny parts without spray, but most laser modes need tracking markers. Hybrid scanners such as the POP 4 offer both.
