@@ -104,7 +104,7 @@ Almost any modern FDM printer with a heated bed that reaches 80 °C and a hotend
 
 {{product: snapmaker-u1}}
 
-The U1 is an enclosed CoreXY toolchanger with four toolheads and a 270 × 270 × 270 mm build volume. For PETG, the useful part is that each toolhead holds its own material, so you can load PETG for the part and PLA in another toolhead for easy-release support interfaces without purging one nozzle between them. Snapmaker lists the U1 at $699 on its US store.
+The U1 is an enclosed CoreXY toolchanger with four toolheads and a 270 × 270 × 270 mm build volume. For PETG, the useful part is that each toolhead holds its own material, so you can load PETG for the part and PLA in another toolhead for easy-release support interfaces without purging one nozzle between them. Snapmaker lists the U1 at $749 on its US store.
 
 ### ELEGOO Centauri Carbon 2 Combo
 

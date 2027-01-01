@@ -118,7 +118,7 @@ If you already own a Snapmaker 2.0 or Artisan, the 200W CNC Module is the obviou
 
 ### Snapmaker Artisan 3-in-1
 
-The Artisan combines a 3D printer, a laser and a CNC in one enclosed machine, from **$1,799** on Snapmaker's US store. For sign makers it means you can V-carve a sign, then laser-engrave fine details or a logo on the same board without moving it to another machine.
+The Artisan combines a 3D printer, a laser and a CNC in one enclosed machine, from **$2,199** (Artisan Premium) on Snapmaker's US store. For sign makers it means you can V-carve a sign, then laser-engrave fine details or a logo on the same board without moving it to another machine.
 
 {{product: snapmaker-artisan-3-in-1}}
 

@@ -114,7 +114,7 @@ An enclosed CoreXY printer bundled with Creality's multi-colour filament system.
 
 {{product: snapmaker-u1}}
 
-A tool-changing multi-material printer with four independent toolheads, so each colour or material has its own nozzle instead of flushing through one. That cuts purge waste and means a clog affects one toolhead at a time. Snapmaker listed it at $699. Our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers loading and maintenance basics.
+A tool-changing multi-material printer with four independent toolheads, so each colour or material has its own nozzle instead of flushing through one. That cuts purge waste and means a clog affects one toolhead at a time. Snapmaker listed it at $749. Our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers loading and maintenance basics.
 
 ## Troubleshooting table
 

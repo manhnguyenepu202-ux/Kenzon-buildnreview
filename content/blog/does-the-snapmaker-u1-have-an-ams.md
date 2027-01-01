@@ -10,7 +10,7 @@ related: snapmaker-u1, snapdryer-bundle, creality-k2-pro-combo, bambu-lab-a1-min
 
 *Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested the Snapmaker U1 hands-on. Specs and prices come from Snapmaker's official US store, checked on 29 December 2026.*
 
-**No, the Snapmaker U1 doesn't use an AMS, and we found no AMS-style unit for it on Snapmaker's US store.** Instead of one nozzle fed by a filament changer, the U1 has **four independent toolheads**, each with its own hotend and its own spool. When a print changes colour, the printer parks one toolhead and picks up the next in about five seconds. That gives you up to four colours or materials in one print without flushing filament through a single nozzle. The U1 costs **$699** on Snapmaker's US store (checked 29 December 2026).
+**No, the Snapmaker U1 doesn't use an AMS, and we found no AMS-style unit for it on Snapmaker's US store.** Instead of one nozzle fed by a filament changer, the U1 has **four independent toolheads**, each with its own hotend and its own spool. When a print changes colour, the printer parks one toolhead and picks up the next in about five seconds. That gives you up to four colours or materials in one print without flushing filament through a single nozzle. The U1 costs **$749** on Snapmaker's US store (checked 1 January 2027).
 
 > **Key takeaways**
 > - **No AMS, no CFS:** the U1 is a toolchanger with four toolheads, one spool each.

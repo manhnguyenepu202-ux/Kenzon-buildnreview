@@ -15,7 +15,7 @@ related: snapmaker-u1, bambu-lab-a1-mini, bambu-lab-a1, elegoo-centauri-carbon-2
 Keychains are one of the best small things to make on a 3D printer. They are quick, cheap, personal and easy to sell. A name tag for each guest at a wedding, a logo keychain for a small business, a pet tag or a Valentine's heart with two initials all use the same steps.
 
 > **Quick picks**
-> - **True multicolor with four toolheads:** Snapmaker U1, $699 on Snapmaker's US store (was $999)
+> - **True multicolor with four toolheads:** Snapmaker U1, $749 on Snapmaker's US store
 > - **Low-cost single color with manual color swaps:** Bambu Lab A1 mini, $199
 > - **Bigger batches:** Bambu Lab A1, $259
 > - **Enclosed, for PETG and ABS tags:** ELEGOO Centauri Carbon 2 Combo
@@ -88,7 +88,7 @@ Craft fairs, school events and online marketplaces all sell personalized keychai
 
 ### Snapmaker U1
 
-The U1 has four toolheads, so it can print a base color and three text or logo colors without purge towers full of wasted filament. That suits keychains, where the color changes happen often on small parts. It was $699 on Snapmaker's US store on 24 December, down from $999. Our [U1 first week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers getting started.
+The U1 has four toolheads, so it can print a base color and three text or logo colors without purge towers full of wasted filament. That suits keychains, where the color changes happen often on small parts. It was $749 on Snapmaker's US store on 1 January 2027. Our [U1 first week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers getting started.
 
 ![Snapmaker U1 3D printer](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/SnapmakerU13DPrinter_2.webp?v=1784886329)
 

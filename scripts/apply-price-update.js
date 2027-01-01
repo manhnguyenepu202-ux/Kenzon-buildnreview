@@ -26,12 +26,13 @@ import { priceUpdateDec29c } from '../src/deals/price-update-2026-12s.js';
 import { priceUpdateDec30 } from '../src/deals/price-update-2026-12t.js';
 import { priceUpdateDec31 } from '../src/deals/price-update-2026-12u.js';
 import { priceUpdateJan01 } from '../src/deals/price-update-2027-01.js';
+import { priceUpdateJan01b } from '../src/deals/price-update-2027-01b.js';
 
 const KEY = { products: 'slug', comparisons: 'slug', guides: 'slug' };
 
 /** Applies each update in src/deals once per database (a settings flag records it). */
 export async function applyPriceUpdate({ log = console.log } = {}) {
-  for (const { flag, prices, edits = [], sets = [], valueScores = {}, scores: fullScores = {} } of [priceUpdate, priceUpdateFixes, scoreUpdate, rescore, priceUpdateDec, priceUpdateLaser, s1Retired, longerLink, priceUpdateDec22, priceUpdateDec23, priceUpdateDec24, priceUpdateDec25, priceUpdateDec26, priceUpdateDec26b, priceUpdateDec27, linkFixDec27, linkFixDec27b, priceUpdateDec27c, priceUpdateDec28, priceUpdateDec28b, priceUpdateDec29, priceUpdateDec29b, priceUpdateDec29c, priceUpdateDec30, priceUpdateDec31, priceUpdateJan01]) {
+  for (const { flag, prices, edits = [], sets = [], valueScores = {}, scores: fullScores = {} } of [priceUpdate, priceUpdateFixes, scoreUpdate, rescore, priceUpdateDec, priceUpdateLaser, s1Retired, longerLink, priceUpdateDec22, priceUpdateDec23, priceUpdateDec24, priceUpdateDec25, priceUpdateDec26, priceUpdateDec26b, priceUpdateDec27, linkFixDec27, linkFixDec27b, priceUpdateDec27c, priceUpdateDec28, priceUpdateDec28b, priceUpdateDec29, priceUpdateDec29b, priceUpdateDec29c, priceUpdateDec30, priceUpdateDec31, priceUpdateJan01, priceUpdateJan01b]) {
     if (await get('SELECT skey FROM settings WHERE skey = ?', [flag])) continue;
 
     let priced = 0;

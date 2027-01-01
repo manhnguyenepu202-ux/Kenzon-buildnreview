@@ -18,7 +18,7 @@ The **Bambu Lab H3C** is Bambu's first true toolchanger, with **nine tools** tha
 > - **The H3C wastes much less filament:** in Tom's Hardware's test, an eight-colour model used 68 g of waste instead of 267 g on a single-nozzle printer and finished in under 24 hours instead of 37.
 > - **The K2 Plus Combo has the bigger build volume** (350 mm cube vs 330 × 320 × 325 mm) and costs $1,400 less.
 > - **Both have heated chambers** for engineering filaments: 65°C on the H3C, 60°C on the K2 Plus.
-> - **Want a toolchanger without the H3C's price?** The [Snapmaker U1](/en/review/snapmaker-u1/) has four toolheads for $699.
+> - **Want a toolchanger without the H3C's price?** The [Snapmaker U1](/en/review/snapmaker-u1/) has four toolheads for $749.
 
 ![Bambu Lab H3C toolchanger 3D printer](https://store.bblcdn.com/s6/qmpte/d83bacc0d22f44d7a945c68baa99035d/1-1-compressed.jpg)
 
@@ -67,7 +67,7 @@ Both are big machines. Measure your space and floor first; neither suits a small
 |---|---|---|
 | Creality K2 Plus Combo | $1,099 | 350 mm cube, heated chamber, 4–16 colours through one nozzle |
 | Bambu Lab H3C | $2,499 | 9-tool toolchanger, heated chamber, soft-TPU tool, AMS 3H dryer |
-| Snapmaker U1 | $699 | 4-toolhead toolchanger, 270 mm cube, open frame |
+| Snapmaker U1 | $749 | 4-toolhead toolchanger, 270 mm cube, open frame |
 
 **Our math:** the H3C costs $1,400 more than the K2 Plus Combo. You would need to print a lot of multicolour models to save that much in filament; the stronger reasons to pay it are time saved, the soft-TPU tool and fewer colour-change failures. If you want low-waste tool changes and can live with four colours and a smaller, open printer, the U1 costs $1,800 less than the H3C.
 
@@ -89,7 +89,7 @@ Both are big machines. Measure your space and floor first; neither suits a small
 
 {{product: creality-k2-plus-combo}}
 
-**Consider the Snapmaker U1 if** you want a toolchanger's low waste at a fraction of the price. It has four toolheads that swap in about five seconds and a 270 mm cube build volume for $699.
+**Consider the Snapmaker U1 if** you want a toolchanger's low waste at a fraction of the price. It has four toolheads that swap in about five seconds and a 270 mm cube build volume for $749.
 
 {{product: snapmaker-u1}}
 
@@ -110,4 +110,4 @@ Yes, with four CFS units linked together. One CFS, included in the combo, holds 
 Yes, up to 65°C. The K2 Plus Combo's chamber is actively heated to 60°C.
 
 **What is the cheapest toolchanger 3D printer?**
-Among the printers we cover, the Snapmaker U1 at $699, with four toolheads.
+Among the printers we cover, the Snapmaker U1 at $749, with four toolheads.

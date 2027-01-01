@@ -1,6 +1,6 @@
 ---
 title: Snapmaker U1 vs Bambu Lab P2S: toolchanger or AMS for multicolor? (2026)
-strapline: A $699 four-toolhead printer against Bambu's newer $449 enclosed CoreXY. Colour, purge waste, enclosure, size, speed and total cost, and who should buy each.
+strapline: A $749 four-toolhead printer against Bambu's newer $449 enclosed CoreXY. Colour, purge waste, enclosure, size, speed and total cost, and who should buy each.
 description: Snapmaker U1 vs Bambu Lab P2S: four toolheads against one nozzle plus AMS. Compare purge waste, materials, build volume, price and which projects each fits.
 date: 2026-12-31
 topic: Comparison
@@ -18,7 +18,7 @@ The P2S replaced the P1S as Bambu's mid-range enclosed printer, so many people w
 
 | | Snapmaker U1 | Bambu Lab P2S |
 |---|---|---|
-| Price (31 Dec 2026) | $699 | $449 holiday sale (usually $549); Combo with AMS 2 Pro costs more |
+| Price (31 Dec 2026) | $749 (1 Jan 2027) | $449 holiday sale (usually $549); Combo with AMS 2 Pro costs more |
 | Type | CoreXY toolchanger | Enclosed CoreXY, one nozzle |
 | Nozzles / toolheads | 4 toolheads, SnapSwap, ~5 s swap | 1 quick-swap hardened steel nozzle |
 | Build volume | 270 × 270 × 270 mm | 256 × 256 × 256 mm |
@@ -65,7 +65,7 @@ The U1 is also designed for quick setup and uses Snapmaker's own Orca-based slic
 
 On sticker price, the P2S wins clearly at $449 during the holiday sale. Two things narrow the gap:
 
-1. **Colour needs an AMS.** The P2S Combo with an AMS 2 Pro costs more than the printer alone, which brings it closer to the U1's $699.
+1. **Colour needs an AMS.** The P2S Combo with an AMS 2 Pro costs more than the printer alone, which brings it closer to the U1's $749.
 2. **Waste costs filament.** If you print multicolour often, the plastic the AMS purges is filament you pay for. The U1 avoids most of it.
 
 Our math, not a measured figure: for someone printing mostly in one colour, the P2S is the cheaper printer for years. For someone printing several multicolour jobs a week, the U1's lower waste can make up part of its higher price over time. Remember that the U1 needs four spools loaded to use all four colours, and a filament dryer such as the [SnapDryer](/en/review/snapdryer-bundle/) helps with moisture-sensitive materials.
@@ -101,4 +101,4 @@ No. It is an open-frame toolchanger. Snapmaker sells an optional top cover for p
 The Snapmaker U1, at 270 × 270 × 270 mm, against 256 × 256 × 256 mm on the P2S.
 
 **How much do they cost?**
-On 31 December 2026 the Snapmaker U1 was $699 on Snapmaker's US store. The Bambu Lab P2S was $449 in Bambu's holiday sale, which Bambu lists until 5 January 2027; it is usually $549.
+On 1 January 2027 the Snapmaker U1 was $749 on Snapmaker's US store. On 31 December 2026 the Bambu Lab P2S was $449 in Bambu's holiday sale, which Bambu lists until 5 January 2027; it is usually $549.

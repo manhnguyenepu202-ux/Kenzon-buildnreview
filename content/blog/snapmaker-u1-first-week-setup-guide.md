@@ -20,7 +20,7 @@ The [Snapmaker U1](/en/review/snapmaker-u1/) is a four-head toolchanger: instead
 > - **Day 3:** learn the slicer: assign colours, check the prime tower and plate layout.
 > - **Day 4:** try a second material, such as PETG or TPU, in one head.
 > - **Day 5 to 7:** batch printing, backup spools and a maintenance routine.
-> - **Price checked:** $699 on Snapmaker's US store, 23 December 2026.
+> - **Price checked:** $749 on Snapmaker's US store, 1 January 2027.
 
 ![Snapmaker U1 four-head toolchanger 3D printer](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/SnapmakerU13DPrinter_2.webp?v=1784886329)
 

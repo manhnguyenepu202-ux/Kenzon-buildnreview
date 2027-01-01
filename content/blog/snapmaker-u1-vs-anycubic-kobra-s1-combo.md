@@ -1,6 +1,6 @@
 ---
 title: Snapmaker U1 vs Anycubic Kobra S1 Combo: which multicolour printer? (2026)
-strapline: An open toolchanger with four hotends for $699 against an enclosed printer with a four-spool drying feeder for $459. Waste, reliability, materials and the full cost.
+strapline: An open toolchanger with four hotends for $749 against an enclosed printer with a four-spool drying feeder for $459. Waste, reliability, materials and the full cost.
 description: Snapmaker U1 vs Anycubic Kobra S1 Combo: toolchanger vs ACE 2 Pro feeder, purge waste, enclosure, filament drying, price and who should buy each.
 date: 2026-12-28
 topic: Comparison
@@ -10,13 +10,13 @@ related: snapmaker-u1, anycubic-kobra-s1-combo, anycubic-kobra-s1-max, bambu-lab
 
 *Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested these printers hands-on. Specs and prices come from Snapmaker's and Anycubic's official US stores and the published reviews linked on our product pages, checked on 28 December 2026.*
 
-The Snapmaker U1 and the Anycubic Kobra S1 Combo are both four-colour CoreXY printers under $700, but they solve different problems. The short answer: **pick the U1 for low-waste multicolour printing and mixed materials; pick the Kobra S1 Combo for an enclosed printer that also dries your filament, at a lower price.**
+The Snapmaker U1 and the Anycubic Kobra S1 Combo are both four-colour CoreXY printers under $750, but they solve different problems. The short answer: **pick the U1 for low-waste multicolour printing and mixed materials; pick the Kobra S1 Combo for an enclosed printer that also dries your filament, at a lower price.**
 
-The **Snapmaker U1** costs **$699** and uses **four separate toolheads** that swap in about five seconds. The **Anycubic Kobra S1 Combo** costs **$459** on Anycubic's US store and pairs an enclosed CoreXY printer with the **ACE 2 Pro**, a four-spool feeder that also **dries filament**.
+The **Snapmaker U1** costs **$749** and uses **four separate toolheads** that swap in about five seconds. The **Anycubic Kobra S1 Combo** costs **$459** on Anycubic's US store and pairs an enclosed CoreXY printer with the **ACE 2 Pro**, a four-spool feeder that also **dries filament**.
 
 > **Key takeaways**
 > - **The U1 wastes far less filament** on colour changes; reviewers call the Kobra S1's purge waste high.
-> - **The Kobra S1 Combo is $240 cheaper, enclosed, and dries filament** in the feeder, which matters for PETG and TPU.
+> - **The Kobra S1 Combo is $290 cheaper, enclosed, and dries filament** in the feeder, which matters for PETG and TPU.
 > - **Reliability reports are mixed on the Kobra S1**: reviewers saw screen freezes and a faulty first unit, while print quality is rated close to Bambu Lab.
 > - **Build volume:** 270 mm cube on the U1, 250 mm cube on the Kobra S1.
 
@@ -26,7 +26,7 @@ The **Snapmaker U1** costs **$699** and uses **four separate toolheads** that sw
 
 | | Snapmaker U1 | Anycubic Kobra S1 Combo |
 |---|---|---|
-| Price (US store, 28 Dec 2026) | $699 | $459 (with ACE 2 Pro) |
+| Price (US store, 28 Dec 2026) | $749 (1 Jan 2027) | $459 (with ACE 2 Pro) |
 | Multicolour method | 4 toolheads, about 5 s swap | ACE 2 Pro 4-spool feeder, one nozzle |
 | Max colours | 4 | 4, or 8 with a second ACE |
 | Filament drying | No (separate dryer) | Built into the ACE 2 Pro |
@@ -66,12 +66,12 @@ Each U1 toolhead holds its own filament at its own temperature, so mixing PLA wi
 
 | | Snapmaker U1 | Anycubic Kobra S1 Combo |
 |---|---|---|
-| Printer, 28 Dec 2026 | $699 | $459 |
+| Printer, 28 Dec 2026 | $749 (1 Jan 2027) | $459 |
 | Enclosure | Optional top cover | Included |
 | Filament dryer | Buy separately | Built into the feeder |
 | Filament lost to colour changes | Low | High on detailed prints |
 
-**Our math:** the Kobra S1 Combo is $240 cheaper and already includes an enclosure and drying. The U1 earns that back only if you print a lot of multicolour models, where its lower waste and shorter print times matter.
+**Our math:** the Kobra S1 Combo is $290 cheaper and already includes an enclosure and drying. The U1 earns that back only if you print a lot of multicolour models, where its lower waste and shorter print times matter.
 
 ## Who should buy which
 

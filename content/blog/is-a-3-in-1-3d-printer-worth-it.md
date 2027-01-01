@@ -15,7 +15,7 @@ related: snapmaker-artisan-3-in-1, snapmaker-u1, xtool-m2, genmitsu-4040-pro-max
 The machine most people mean by "3-in-1" is the [Snapmaker Artisan](/en/review/snapmaker-artisan-3-in-1/). Below we price it against a set of three single-job machines, then against a budget set, and show where each choice wins.
 
 > **Quick answer**
-> - **Best 3-in-1:** Snapmaker Artisan, $1,799 (10W laser) or $2,249 (40W laser Premium)
+> - **Best 3-in-1:** Snapmaker Artisan Premium, $2,199 with a 40W laser (the 10W standard kit is no longer listed on the US store)
 > - **Separate set at about the same price:** Snapmaker U1 + xTool M2 10W + Genmitsu 4040-PRO MAX, $2,157 (our math)
 > - **Budget separate set:** Anycubic Kobra S1 Combo + LONGER Ray5 10W + Genmitsu Cubiko, about $1,068 (our math)
 
@@ -40,9 +40,9 @@ Here is the Artisan against three machines that each do one job, all priced on t
 
 | Option | What you get | Price on 22 Dec 2026 |
 |---|---|---|
-| Snapmaker Artisan | 3D printer, 10W laser, 200W CNC, enclosure | $1,799 |
+| Snapmaker Artisan Premium | 3D printer, 40W laser, 200W CNC, enclosure | $2,199 |
 | Snapmaker Artisan Premium | Same, but 40W laser, exhaust fan, quick-swap plate | $2,249 |
-| Separate set | Snapmaker U1 ($699) + xTool M2 10W ($499) + Genmitsu 4040-PRO MAX ($959) | $2,157 (our math) |
+| Separate set | Snapmaker U1 ($749) + xTool M2 10W ($499) + Genmitsu 4040-PRO MAX ($959) | $2,207 (our math) |
 | Budget separate set | Anycubic Kobra S1 Combo ($429) + LONGER Ray5 10W ($239.99) + Genmitsu Cubiko ($399) | $1,067.99 (our math) |
 
 ## What the table doesn't show
@@ -83,7 +83,7 @@ The Artisan makes sense if most of these are true:
 Pick the separate set if:
 
 - You run long prints and want the laser free at the same time.
-- You want multicolor printing. The [Snapmaker U1](/en/review/snapmaker-u1/) was $699 on 22 December (list price $999), with four toolheads and a 270 × 270 × 270 mm build volume.
+- You want multicolor printing. The [Snapmaker U1](/en/review/snapmaker-u1/) was $749 on 1 January 2027, with four toolheads and a 270 × 270 × 270 mm build volume.
 - You need a stronger CNC for hardwood or aluminum work.
 
 ![Snapmaker U1 four-toolhead 3D printer](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/SnapmakerU13DPrinter_2.webp?v=1784886329)
@@ -134,7 +134,7 @@ Yes, for beginners who want to try printing, laser engraving and CNC carving wit
 
 ### Is the Snapmaker Artisan cheaper than buying three machines?
 
-Not by much. On 22 December 2026 the Artisan was $1,799, and a U1, xTool M2 10W and Genmitsu 4040-PRO MAX together came to $2,157 (our math). A budget set of three machines was about $1,068. The Artisan's savings are mostly space and setup, not money.
+Not by much. On 1 January 2027 the Artisan Premium was $2,199, and a U1 ($749 that day), xTool M2 10W and Genmitsu 4040-PRO MAX together came to $2,207 (our math, with the xTool and Genmitsu prices from 22 December 2026). A budget set of three machines was about $1,068. The Artisan's savings are mostly space and setup, not money.
 
 ### Can a 3-in-1 machine cut metal?
 

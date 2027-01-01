@@ -64,7 +64,7 @@ A basic single-spool dryer costs less and dries one spool at a time, but you usu
 
 ## Pairing it with a Snapmaker printer
 
-The bundle makes the most sense with the **Snapmaker U1** ($699 on Snapmaker's US store on 29 December 2026). Four toolheads plus four dry boxes is a clean multicolour setup with little purge waste. It also works with the Snapmaker Artisan's dual-extrusion module, for example a PLA part with PVA support, since PVA is one of the most moisture-sensitive materials.
+The bundle makes the most sense with the **Snapmaker U1** ($749 on Snapmaker's US store on 1 January 2027). Four toolheads plus four dry boxes is a clean multicolour setup with little purge waste. It also works with the Snapmaker Artisan's dual-extrusion module, for example a PLA part with PVA support, since PVA is one of the most moisture-sensitive materials.
 
 {{product: snapmaker-u1}}
 

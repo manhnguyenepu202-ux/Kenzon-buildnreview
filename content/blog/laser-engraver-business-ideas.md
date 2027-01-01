@@ -16,7 +16,7 @@ A laser business works because the machine turns cheap blanks into personal gift
 
 > **Quick answer**
 > - **Lowest-cost start:** add a laser module to a machine you own, such as the [Snapmaker 10W module](/en/review/snapmaker-10w-laser-module/) ($149) on a Snapmaker 2.0.
-> - **All-in-one start:** [Snapmaker Artisan](/en/review/snapmaker-artisan-3-in-1/) ($1,799) prints, engraves and carves.
+> - **All-in-one start:** [Snapmaker Artisan](/en/review/snapmaker-artisan-3-in-1/) ($2,199, Premium kit) prints, engraves and carves.
 > - **Enclosed and office-friendly:** [xTool S1](/en/review/xtool-s1/) 40W ($1,448).
 > - **Metal and fine detail:** [xTool F1 Ultra](/en/review/xtool-f1-ultra/) ($2,549).
 > - **Clear acrylic signs:** a CO2 laser such as the [OMTech K40+](/en/review/omtech-k40-plus/) ($579.99).

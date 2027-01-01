@@ -18,7 +18,7 @@ Resin and FDM printers work in completely different ways, and that changes what 
 > - **Best resin for detail:** [ELEGOO Saturn 4 Ultra 16K](/en/review/elegoo-saturn-4-ultra-16k/), $563
 > - **Smaller resin:** [ELEGOO Mars 5 Ultra](/en/review/elegoo-mars-5-ultra/), $293
 > - **Lowest-cost resin:** [Anycubic Photon Mono 4](/en/review/anycubic-photon-mono-4/), $159
-> - **Best multi-colour FDM:** [Snapmaker U1](/en/review/snapmaker-u1/), $699
+> - **Best multi-colour FDM:** [Snapmaker U1](/en/review/snapmaker-u1/), $749
 > - **Best value FDM:** [Bambu Lab P1S](/en/review/bambu-lab-p1s/), $349
 > - **Enclosed FDM combo:** [ELEGOO Centauri Carbon 2 Combo](/en/review/elegoo-centauri-carbon-2-combo/), $449
 

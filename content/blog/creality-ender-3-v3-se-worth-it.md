@@ -57,7 +57,7 @@ This is the comparison most first-time buyers make. The **A1 mini** is more auto
 If you already know you want multicolour or faster CoreXY printing, saving for a bigger step makes sense:
 
 - **Creality K2 Pro Combo:** a 300 mm cube CoreXY printer with a heated chamber and a four-colour CFS, $799 on Creality's store on 29 December 2026 (down from $1,099).
-- **Snapmaker U1:** a four-toolhead colour printer with much less purge waste than single-nozzle colour changers, $699 on Snapmaker's US store. Our guide to [printing multicolour on the U1](/en/blog/how-to-print-multicolor-on-snapmaker-u1/) shows how it works.
+- **Snapmaker U1:** a four-toolhead colour printer with much less purge waste than single-nozzle colour changers, $749 on Snapmaker's US store. Our guide to [printing multicolour on the U1](/en/blog/how-to-print-multicolor-on-snapmaker-u1/) shows how it works.
 
 {{product: snapmaker-u1}}
 

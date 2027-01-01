@@ -121,7 +121,7 @@ Any well-tuned printer can produce a print worth finishing, but fine layers, sta
 
 {{product: snapmaker-u1}}
 
-An enclosed CoreXY toolchanger with four toolheads and a 270 mm cube build volume. Separate toolheads let you print a PLA support interface under a part, which peels away cleanly and leaves smaller scars to sand. Snapmaker lists it at $699.
+An enclosed CoreXY toolchanger with four toolheads and a 270 mm cube build volume. Separate toolheads let you print a PLA support interface under a part, which peels away cleanly and leaves smaller scars to sand. Snapmaker lists it at $749.
 
 ### Bambu Lab P1S
 

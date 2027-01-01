@@ -91,7 +91,7 @@ Rigid CoreXY frames, fast motors and built-in calibration do much of this work f
 
 {{product: snapmaker-u1}}
 
-The U1 is a four-toolhead CoreXY printer with an all-metal frame. Snapmaker says its input shaping uses a precision accelerometer to compensate for resonance during fast moves, and lists up to 500 mm/s and 20,000 mm/s² acceleration with a 270 mm cube build volume. It's $699 at Snapmaker's US store (list $999).
+The U1 is a four-toolhead CoreXY printer with an all-metal frame. Snapmaker says its input shaping uses a precision accelerometer to compensate for resonance during fast moves, and lists up to 500 mm/s and 20,000 mm/s² acceleration with a 270 mm cube build volume. It's $749 at Snapmaker's US store.
 
 ### Creality K2 Combo
 

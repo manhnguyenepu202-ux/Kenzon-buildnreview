@@ -135,7 +135,7 @@ The full-size version with a 256 mm cube volume, better for larger planters and 
 
 ### Snapmaker U1
 
-A four-toolhead printer, **$699** on Snapmaker's US store when we checked. Vase mode itself is single-colour, but the U1 suits makers who switch between vase prints and multi-colour work.
+A four-toolhead printer, **$749** on Snapmaker's US store when we checked. Vase mode itself is single-colour, but the U1 suits makers who switch between vase prints and multi-colour work.
 
 {{product: snapmaker-u1}}
 

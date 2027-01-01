@@ -112,7 +112,7 @@ The Snapmaker 40W module ($429) adds a stronger diode with built-in air assist f
 
 {{product: snapmaker-artisan-3-in-1}}
 
-The Artisan combines 3D printing, a 40W laser and a 200W CNC in one enclosure, from $1,799. For wood workers, the CNC handles thick, deep carving and the laser handles engraving and thin cutting.
+The Artisan combines 3D printing, a 40W laser and a 200W CNC in one enclosure, from $2,199 (Artisan Premium). For wood workers, the CNC handles thick, deep carving and the laser handles engraving and thin cutting.
 
 {{product: xtool-s1}}
 

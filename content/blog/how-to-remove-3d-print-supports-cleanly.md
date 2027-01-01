@@ -120,7 +120,7 @@ A smaller gap gives a better-looking underside; a larger gap makes removal easie
 
 ### Snapmaker U1
 
-A four-toolhead printer that can print a different material at the support interface without long purges between swaps. Snapmaker's US store listed it at **$699** when we checked.
+A four-toolhead printer that can print a different material at the support interface without long purges between swaps. Snapmaker's US store listed it at **$749** when we checked.
 
 {{product: snapmaker-u1}}
 

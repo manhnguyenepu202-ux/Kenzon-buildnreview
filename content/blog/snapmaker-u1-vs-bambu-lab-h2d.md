@@ -1,6 +1,6 @@
 ---
 title: Snapmaker U1 vs Bambu Lab H2D: four toolheads or two nozzles and a laser? (2026)
-strapline: A $699 toolchanger against a $1,399 dual-nozzle workshop printer. Colours, waste, materials, size, extras and which one fits your projects.
+strapline: A $749 toolchanger against a $1,399 dual-nozzle workshop printer. Colours, waste, materials, size, extras and which one fits your projects.
 description: Snapmaker U1 vs Bambu Lab H2D: four toolheads against two 350°C nozzles, waste, build volume, materials, price and who should buy each.
 date: 2026-12-23
 topic: Comparison
@@ -12,7 +12,7 @@ related: snapmaker-u1, bambu-lab-h2d, bambu-lab-h3c, snapdryer-bundle
 
 The Snapmaker U1 and the Bambu Lab H2D both solve the same headache: printing in more than one colour or material without throwing away a pile of purged plastic every time the colour changes. They solve it in different ways and at very different prices.
 
-The **U1** is a CoreXY printer with **four independent toolheads** that swap in about five seconds. It costs **$699**. The **H2D** has **two direct-drive nozzles** that reach 350 °C, a **heated chamber**, a larger build volume and optional **laser, cutter and pen** modules. It costs **$1,399**, and much more with a laser.
+The **U1** is a CoreXY printer with **four independent toolheads** that swap in about five seconds. It costs **$749**. The **H2D** has **two direct-drive nozzles** that reach 350 °C, a **heated chamber**, a larger build volume and optional **laser, cutter and pen** modules. It costs **$1,399**, and much more with a laser.
 
 > **Key takeaways**
 > - **Choose the Snapmaker U1** for low-waste prints in up to four colours or materials, mainly PLA, PETG and TPU, at about half the price.
@@ -24,7 +24,7 @@ The **U1** is a CoreXY printer with **four independent toolheads** that swap in 
 
 | | Snapmaker U1 | Bambu Lab H2D |
 |---|---|---|
-| Price (US store) | $699 | $1,399 (laser bundles cost more) |
+| Price (US store) | $749 | $1,399 (laser bundles cost more) |
 | Type | CoreXY toolchanger | Enclosed CoreXY, two nozzles |
 | Nozzles / toolheads | 4 toolheads, SnapSwap, ~5 s swap | 2 direct-drive nozzles, up to 350 °C |
 | Build volume | 270 × 270 × 270 mm | 350 × 320 × 325 mm total; 300 mm wide when using both nozzles |
@@ -81,7 +81,7 @@ Whichever you choose, our [3D printer calibration guide](/en/blog/how-to-calibra
 
 ## Cost to own
 
-At $699, the U1 costs about half the H2D's $1,399, before you add an AMS or laser to the Bambu. That gap buys a lot of filament, or a dryer and a second printer. The H2D's extra cost is worth it if you need what only it offers: the heated chamber, 350 °C nozzles, the larger volume or the laser and cutter.
+At $749, the U1 costs about half the H2D's $1,399, before you add an AMS or laser to the Bambu. That gap buys a lot of filament, or a dryer and a second printer. The H2D's extra cost is worth it if you need what only it offers: the heated chamber, 350 °C nozzles, the larger volume or the laser and cutter.
 
 ## Who should buy which
 

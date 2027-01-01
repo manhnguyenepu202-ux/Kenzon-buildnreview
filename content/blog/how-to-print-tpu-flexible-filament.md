@@ -126,7 +126,7 @@ TPU behaves differently from rigid plastic, so a few slicer choices change how t
 
 {{product: snapmaker-u1}}
 
-The Snapmaker U1 ($699) has four direct-drive toolheads and lists TPU among its materials. Dedicating one toolhead to TPU lets you combine soft and rigid parts in a single print, with far less purge waste than single-nozzle colour systems.
+The Snapmaker U1 ($749) has four direct-drive toolheads and lists TPU among its materials. Dedicating one toolhead to TPU lets you combine soft and rigid parts in a single print, with far less purge waste than single-nozzle colour systems.
 
 {{product: bambu-lab-a1}}
 

@@ -147,7 +147,7 @@ You can print strong PLA and PETG parts on almost any modern printer. ABS, ASA a
 
 {{product: snapmaker-u1}}
 
-The U1 is an enclosed CoreXY toolchanger with four independent toolheads and a 270 × 270 × 270 mm build volume. For strong parts, the toolheads let you load a tough material for the part and a different one for easy-release support interfaces in another toolhead, without purging one nozzle between them. Snapmaker listed it at $699 (from $999) on 25 December 2026.
+The U1 is an enclosed CoreXY toolchanger with four independent toolheads and a 270 × 270 × 270 mm build volume. For strong parts, the toolheads let you load a tough material for the part and a different one for easy-release support interfaces in another toolhead, without purging one nozzle between them. Snapmaker listed it at $749 on 1 January 2027.
 
 ### Creality K2 Pro Combo
 

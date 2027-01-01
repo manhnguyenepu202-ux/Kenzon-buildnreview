@@ -125,7 +125,7 @@ If you would rather spend your time printing than tuning, look for these feature
 
 {{product: snapmaker-u1}}
 
-The Snapmaker U1 is a four-toolhead CoreXY printer at $699. It lists smart automatic calibration, and because each colour has its own nozzle, you calibrate each toolhead's filament profile once rather than fighting purge settings.
+The Snapmaker U1 is a four-toolhead CoreXY printer at $749. It lists smart automatic calibration, and because each colour has its own nozzle, you calibrate each toolhead's filament profile once rather than fighting purge settings.
 
 {{product: bambu-lab-p2s}}
 

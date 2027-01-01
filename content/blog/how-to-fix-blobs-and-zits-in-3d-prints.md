@@ -116,7 +116,7 @@ If slicer changes don't help, look at the printer:
 
 ### Example: Snapmaker U1
 
-Multi-color printers add more starts and stops, so seams and blobs matter more. The **Snapmaker U1** uses four independent toolheads, so it switches colors by changing heads instead of pushing old filament out of one nozzle. Idle toolheads still need to be kept from oozing, so prime towers and wipe settings help. Snapmaker's US store listed it at **$699** (list $999) on 27 December 2026.
+Multi-color printers add more starts and stops, so seams and blobs matter more. The **Snapmaker U1** uses four independent toolheads, so it switches colors by changing heads instead of pushing old filament out of one nozzle. Idle toolheads still need to be kept from oozing, so prime towers and wipe settings help. Snapmaker's US store listed it at **$749** on 1 January 2027.
 
 ## Quick fixes by symptom
 

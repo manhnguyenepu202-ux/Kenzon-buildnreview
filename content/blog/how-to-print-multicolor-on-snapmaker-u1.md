@@ -18,7 +18,7 @@ related: snapmaker-u1, bambu-lab-h2d, creality-k2-combo, elegoo-centauri-carbon-
 > - **Model types:** a painted 3MF, or separate STL parts for each colour
 > - **Waste:** much lower than single-nozzle changers, but keep a small prime tower for clean colour starts
 > - **Calibrate:** run toolhead offset calibration after setup and after changing a nozzle
-> - **Printer:** [Snapmaker U1](/en/review/snapmaker-u1/), $699 on Snapmaker's US store on 31 December 2026 (was $999). [Check the current price at Snapmaker](/go/snapmaker-u1)
+> - **Printer:** [Snapmaker U1](/en/review/snapmaker-u1/), $749 on Snapmaker's US store on 1 January 2027. [Check the current price at Snapmaker](/go/snapmaker-u1)
 
 The U1 is built around multicolor printing. Its SnapSwap system holds four independent toolheads and docks them while the active one prints, a design known as a toolchanger. That changes how you should set up a multicolor print compared with an AMS or CFS-style printer, where one nozzle is purged every time the colour changes. This guide walks through the whole process, from loading filament to fixing common first-print problems. If your printer is new, start with our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/).
 
@@ -108,7 +108,7 @@ The U1 competes with single-nozzle printers that add a filament changer, such as
 
 ## Our verdict
 
-Printing in colour on the U1 is mostly about preparation: dry filament, calibrated toolheads and a slicer setup where every colour is on the right toolhead. Get those right and the toolchanger does the rest with far less waste than single-nozzle colour changers. At $699 on Snapmaker's US store on 31 December 2026, the **Snapmaker U1** is one of the most affordable ways into four-colour printing without the purge pile.
+Printing in colour on the U1 is mostly about preparation: dry filament, calibrated toolheads and a slicer setup where every colour is on the right toolhead. Get those right and the toolchanger does the rest with far less waste than single-nozzle colour changers. At $749 on Snapmaker's US store on 1 January 2027, the **Snapmaker U1** is one of the most affordable ways into four-colour printing without the purge pile.
 
 **Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
 

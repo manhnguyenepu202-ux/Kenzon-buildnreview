@@ -15,7 +15,7 @@ related: snapmaker-u1, bambu-lab-a1-mini, bambu-lab-a1, elegoo-centauri-carbon-2
 Lithophanes are one of the most popular things people print as gifts, and they suit Valentine's Day, anniversaries and birthdays. Almost any FDM printer can make one. What matters most is the slicer settings and the photo, not an expensive machine.
 
 > **Quick picks**
-> - **Multicolor printing too:** Snapmaker U1, $699 on Snapmaker's US store (was $999)
+> - **Multicolor printing too:** Snapmaker U1, $749 on Snapmaker's US store
 > - **Cheapest good printer:** Bambu Lab A1 mini, $199
 > - **Bigger lithophanes and lamps:** Bambu Lab A1, $259
 > - **Enclosed, for PETG and ABS lamps:** ELEGOO Centauri Carbon 2 Combo
@@ -85,7 +85,7 @@ Any well-tuned FDM printer can print lithophanes. What helps is a printer that h
 
 ### Snapmaker U1
 
-The Snapmaker U1 is a four-toolhead toolchanger. For lithophanes that matters when you want to go beyond plain white: a colored frame, a name plate or a multi-color lithophane where colors sit in separate layers. It was $699 on Snapmaker's US store on 24 December, down from $999. See our [Snapmaker U1 multicolor guide](/en/blog/how-to-print-multicolor-on-snapmaker-u1/).
+The Snapmaker U1 is a four-toolhead toolchanger. For lithophanes that matters when you want to go beyond plain white: a colored frame, a name plate or a multi-color lithophane where colors sit in separate layers. It was $749 on Snapmaker's US store on 1 January 2027. See our [Snapmaker U1 multicolor guide](/en/blog/how-to-print-multicolor-on-snapmaker-u1/).
 
 {{product: snapmaker-u1}}
 

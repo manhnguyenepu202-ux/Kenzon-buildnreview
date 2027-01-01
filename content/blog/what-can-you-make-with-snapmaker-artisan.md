@@ -10,14 +10,14 @@ related: snapmaker-artisan-3-in-1, snapmaker-u1, snapdryer-bundle, laserpecker-l
 
 *Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested the Snapmaker Artisan hands-on. Specs and prices come from Snapmaker's official US store, checked on 29 December 2026.*
 
-**The Snapmaker Artisan can make almost anything a small maker workshop makes: 3D-printed parts and two-colour models, laser-engraved and laser-cut wood, leather and acrylic, and CNC-carved signs and trays.** It does all three on the same 400 × 400 mm bed by swapping toolheads, which Snapmaker says takes about a minute. The Artisan was **$1,799** on Snapmaker's US store on 29 December 2026, and the **Artisan Premium** with the 40W laser was **$2,199**.
+**The Snapmaker Artisan can make almost anything a small maker workshop makes: 3D-printed parts and two-colour models, laser-engraved and laser-cut wood, leather and acrylic, and CNC-carved signs and trays.** It does all three on the same 400 × 400 mm bed by swapping toolheads, which Snapmaker says takes about a minute. On 1 January 2027 Snapmaker's US store listed only the **Artisan Premium** with the 40W laser, at **$2,199**. The standard Artisan ($1,799 on 29 December 2026) is no longer listed.
 
 > **Key takeaways**
 > - **3D printing:** dual extrusion on a 400 × 400 × 400 mm build volume, for big parts, two colours or soluble support.
 > - **Laser:** engraving and cutting over 400 × 400 mm, with a 10W module in the standard kit and a 40W module in the Premium kit.
 > - **CNC:** a 200W spindle for carving wood signs, trays and acrylic.
 > - **Best projects** combine two modules, such as a carved sign with laser-engraved detail or a printed stand with a laser-cut face.
-> - **Price:** $1,799 (Artisan) and $2,199 (Artisan Premium) on 29 Dec 2026.
+> - **Price:** $2,199 for the Artisan Premium on 1 Jan 2027; the standard Artisan is no longer listed on the US store.
 
 ![Snapmaker Artisan 3-in-1 3D printer, laser and CNC](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/Artisan-3-in-1-3D-Printer_1.jpg)
 
@@ -68,7 +68,7 @@ This is where a 3-in-1 machine pays off.
 
 ## Is the Artisan the right machine for these projects?
 
-If you want all three crafts and have the bench space for a large enclosed machine, yes. If you mainly want to 3D print in colour, the **Snapmaker U1** ($699) is faster and cheaper. Our [Snapmaker U1 vs Snapmaker Artisan comparison](/en/blog/snapmaker-u1-vs-snapmaker-artisan/) and [is a 3-in-1 3D printer worth it?](/en/blog/is-a-3-in-1-3d-printer-worth-it/) help you decide.
+If you want all three crafts and have the bench space for a large enclosed machine, yes. If you mainly want to 3D print in colour, the **Snapmaker U1** ($749) is faster and cheaper. Our [Snapmaker U1 vs Snapmaker Artisan comparison](/en/blog/snapmaker-u1-vs-snapmaker-artisan/) and [is a 3-in-1 3D printer worth it?](/en/blog/is-a-3-in-1-3d-printer-worth-it/) help you decide.
 
 {{product: snapmaker-u1}}
 
@@ -82,7 +82,7 @@ If you want all three crafts and have the bench space for a large enclosed machi
 
 **How long does it take to switch modules?** Snapmaker says about one minute between printing, laser and CNC.
 
-**What is the difference between the Artisan and the Artisan Premium?** The Premium kit ($2,199 on 29 December 2026) has the 40W laser module; the standard Artisan ($1,799) has the 10W module.
+**What is the difference between the Artisan and the Artisan Premium?** The Premium kit ($2,199 on 29 December 2026) has the 40W laser module; the standard Artisan ($1,799 in December) has the 10W module. On 1 January 2027 only the Premium kit was listed on Snapmaker's US store.
 
 ## Sources
 

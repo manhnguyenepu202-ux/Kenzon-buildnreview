@@ -110,7 +110,7 @@ A 40W diode laser with built-in air assist for Snapmaker 2.0, Artisan and Ray, *
 
 ### Snapmaker Artisan 3-in-1
 
-The Artisan pairs 3D printing, laser engraving and CNC in one enclosed machine, from **$1,799** on Snapmaker's US store. The enclosure makes indoor laser work cleaner and safer.
+The Artisan pairs 3D printing, laser engraving and CNC in one enclosed machine, from **$2,199** (Artisan Premium) on Snapmaker's US store. The enclosure makes indoor laser work cleaner and safer.
 
 {{product: snapmaker-artisan-3-in-1}}
 

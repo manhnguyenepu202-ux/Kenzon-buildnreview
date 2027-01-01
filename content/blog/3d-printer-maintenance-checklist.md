@@ -15,8 +15,8 @@ related: snapmaker-u1, snapmaker-artisan-3-in-1, bambu-lab-a1, elegoo-centauri-c
 Most failed prints are not random. They come from a greasy plate, a partly clogged nozzle, a loose belt or damp filament. A few minutes of maintenance on a schedule prevents most of them and keeps a printer running for years.
 
 > **Quick picks**
-> - **Multicolor toolchanger with smart calibration:** Snapmaker U1, $699 on Snapmaker's US store (was $999)
-> - **3-in-1 with laser and CNC modules:** Snapmaker Artisan, from $1,799
+> - **Multicolor toolchanger with smart calibration:** Snapmaker U1, $749 on Snapmaker's US store
+> - **3-in-1 with laser and CNC modules:** Snapmaker Artisan, from $2,199 (Artisan Premium)
 > - **Low-maintenance budget printer:** Bambu Lab A1, $259
 
 ## The checklist at a glance
@@ -90,7 +90,7 @@ Damp filament causes stringing, bubbles, popping sounds and weak parts. Store fi
 
 ### Snapmaker U1
 
-The U1 is a four-toolhead toolchanger. That means four nozzles to keep clean, four hotends to check and a toolchanging mechanism to keep free of debris. Snapmaker lists smart calibration features that automate several checks, but the basics above still apply: clean the plate, keep the nozzles clean and keep filament dry. Our [U1 first week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers the setup steps. It was $699 on Snapmaker's US store on 24 December, down from $999.
+The U1 is a four-toolhead toolchanger. That means four nozzles to keep clean, four hotends to check and a toolchanging mechanism to keep free of debris. Snapmaker lists smart calibration features that automate several checks, but the basics above still apply: clean the plate, keep the nozzles clean and keep filament dry. Our [U1 first week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers the setup steps. It was $749 on Snapmaker's US store on 1 January 2027.
 
 ![Snapmaker U1 smart calibration](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/SmartCalibration.webp?v=1787367543)
 
@@ -98,7 +98,7 @@ The U1 is a four-toolhead toolchanger. That means four nozzles to keep clean, fo
 
 ### Snapmaker Artisan 3-in-1
 
-The Artisan switches between 3D printing, laser and CNC. Each mode adds its own maintenance. After laser work, clean smoke residue from the enclosure and the laser window. After CNC work, vacuum wood dust before you print again, because dust in rails and fans causes print problems. Check the module connectors when you swap heads. It was from $1,799 on our check date.
+The Artisan switches between 3D printing, laser and CNC. Each mode adds its own maintenance. After laser work, clean smoke residue from the enclosure and the laser window. After CNC work, vacuum wood dust before you print again, because dust in rails and fans causes print problems. Check the module connectors when you swap heads. On 1 January 2027 it was from $2,199, for the Artisan Premium (the only kit then listed on Snapmaker's US store).
 
 ![Snapmaker Artisan 3-in-1 3D printer with laser and CNC modules](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/Artisan-3-in-1-3D-Printer_1.jpg?v=1775138101)
 

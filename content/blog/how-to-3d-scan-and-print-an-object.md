@@ -75,7 +75,7 @@ Open the file in your slicer, choose the material, and print a test first.
 - **Print a small test** of the critical feature, such as a hole or a clip, before the full part.
 - **Adjust and reprint.** If a hole is tight, scale it in the slicer or fix it in CAD.
 
-If you print in several colors, a multicolor printer helps. The [Snapmaker U1](/en/review/snapmaker-u1/) was $699 on 22 December with four toolheads and a 270 × 270 × 270 mm build volume. Our [best 3D printers for beginners](/en/blog/best-3d-printers-for-beginners/) lists more options.
+If you print in several colors, a multicolor printer helps. The [Snapmaker U1](/en/review/snapmaker-u1/) was $749 on 1 January 2027 with four toolheads and a 270 × 270 × 270 mm build volume. Our [best 3D printers for beginners](/en/blog/best-3d-printers-for-beginners/) lists more options.
 
 {{product: snapmaker-u1}}
 

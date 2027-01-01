@@ -112,7 +112,7 @@ An enclosed CoreXY printer with a 350 °C hotend and a four-colour system. ELEGO
 
 ### Snapmaker U1
 
-Snapmaker's four-toolhead printer, **$699** on its US store when we checked. Snapmaker notes that engineering filaments need the optional top cover, so add it if you plan to print ABS or ASA.
+Snapmaker's four-toolhead printer, **$749** on its US store when we checked. Snapmaker notes that engineering filaments need the optional top cover, so add it if you plan to print ABS or ASA.
 
 {{product: snapmaker-u1}}
 

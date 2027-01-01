@@ -15,7 +15,7 @@ related: snapmaker-artisan-3-in-1, snapmaker-40w-laser-module, creality-falcon2-
 A finger-joint box is a classic first laser cutting project. It teaches you how thickness, kerf, power and speed work together, and the result makes a good gift: a keepsake box, a jewelry box, a tea box or a box for a small present.
 
 > **Quick picks**
-> - **3D printer, laser and CNC in one:** Snapmaker Artisan 3-in-1, from $1,799 on Snapmaker's US store
+> - **3D printer, laser and CNC in one:** Snapmaker Artisan 3-in-1, from $2,199 (Artisan Premium) on Snapmaker's US store
 > - **Upgrade for Snapmaker A350 or Artisan owners:** Snapmaker 40W Laser Module, $429
 > - **Open-frame diode with strong cutting:** Creality Falcon2 22W, $549
 > - **Enclosed craft machine:** xTool M2, from $499
@@ -89,7 +89,7 @@ A small 100 x 70 x 50 mm box in 3 mm plywood usually takes 10 to 30 minutes of l
 
 ### Snapmaker Artisan 3-in-1
 
-The Artisan combines a 3D printer, a laser and a CNC module. For box making, the CNC module can cut thicker wood than a diode laser, and the laser handles engraving and thin plywood. It was from $1,799 on Snapmaker's US store on our check date. Read [is a 3-in-1 printer worth it](/en/blog/is-a-3-in-1-3d-printer-worth-it/) before you decide.
+The Artisan combines a 3D printer, a laser and a CNC module. For box making, the CNC module can cut thicker wood than a diode laser, and the laser handles engraving and thin plywood. On 1 January 2027 Snapmaker's US store listed only the Artisan Premium, from $2,199. Read [is a 3-in-1 printer worth it](/en/blog/is-a-3-in-1-3d-printer-worth-it/) before you decide.
 
 ![Snapmaker Artisan 3-in-1 with laser module](https://cdn.shopify.com/s/files/1/0585/1499/7435/files/Artisan-3-in-1-3D-Printer_1.jpg?v=1775138101)
 

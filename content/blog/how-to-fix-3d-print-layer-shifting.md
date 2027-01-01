@@ -117,7 +117,7 @@ An enclosed CoreXY with a stiff frame and four-colour system, **$399** on ELEGOO
 
 ### Snapmaker U1
 
-A four-toolhead CoreXY printer with automatic calibration, **$699** on Snapmaker's US store when we checked.
+A four-toolhead CoreXY printer with automatic calibration, **$749** on Snapmaker's US store when we checked.
 
 {{product: snapmaker-u1}}
 

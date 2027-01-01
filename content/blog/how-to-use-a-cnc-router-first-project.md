@@ -120,7 +120,7 @@ The 4040 Pro Max ($949) offers a larger work area for bigger signs and furniture
 
 {{product: snapmaker-artisan-3-in-1}}
 
-The Snapmaker Artisan ($1,799) combines a 200W CNC, a 40W laser and dual-extrusion 3D printing in a 400 mm enclosed machine. The enclosure helps contain chips and noise.
+The Snapmaker Artisan Premium ($2,199 on 1 January 2027) combines a 200W CNC, a 40W laser and dual-extrusion 3D printing in a 400 mm enclosed machine. The enclosure helps contain chips and noise.
 
 {{product: snapmaker-200w-cnc-module}}
 
