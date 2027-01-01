@@ -18,8 +18,8 @@ export const COMPARISON_SEO = {
     description: 'H2D has two nozzles and laser options. H3C swaps nine tools with less color waste. Compare price, specs and build volume to pick the right one.',
   },
   'bambu-lab-h3c-vs-snapmaker-u1': {
-    title: 'Bambu H3C vs Snapmaker U1: Is 9 Tools Worth $1,800 More?',
-    description: 'H3C ($2,499) or U1 ($699)? Compare tool count, purge waste, build size, heated chamber and soft TPU support to see which toolchanger fits you.',
+    title: 'Bambu H3C vs Snapmaker U1: Is 9 Tools Worth $1,750 More?',
+    description: 'H3C ($2,499) or U1 ($749)? Compare tool count, purge waste, build size, heated chamber and soft TPU support to see which toolchanger fits you.',
   },
   'snapmaker-u1-vs-bambu-lab-p1s': {
     title: 'Snapmaker U1 vs Bambu P1S: Which Wastes Less Filament?',
@@ -30,8 +30,8 @@ export const COMPARISON_SEO = {
     description: 'Falcon A1 ($439) has a 381 × 305 mm bed; the A1C ($339 with camera) is smaller and takes an IR module for metal. Compare size, power and who each suits.',
   },
   'flashforge-creator-5-pro-vs-snapmaker-u1': {
-    title: 'Flashforge Creator 5 Pro vs Snapmaker U1: $649 vs $699',
-    description: 'Two four-toolhead printers that skip most purge waste. The Creator 5 Pro ($649) adds a heated chamber and filters; the U1 ($699) is more compact. Which fits you?',
+    title: 'Flashforge Creator 5 Pro vs Snapmaker U1: $649 vs $749',
+    description: 'Two four-toolhead printers that skip most purge waste. The Creator 5 Pro ($649) adds a heated chamber and filters; the U1 ($749) is more compact. Which fits you?',
   },
   'xtool-s1-vs-xtool-m2': {
     title: 'xTool S1 vs M2: S1 Discontinued, Is the M2 ($499) Enough?',
