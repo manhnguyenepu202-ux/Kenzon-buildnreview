@@ -88,6 +88,8 @@ You can still make acrylic projects:
 
 Our [laser engraver safety setup guide](/en/blog/laser-engraver-safety-setup/) covers ventilation and fire safety in detail.
 
+**Next project:** make an [edge-lit acrylic LED sign](/en/blog/how-to-make-an-acrylic-led-sign-with-a-laser/).
+
 **Choosing a laser?** Compare [xTool S1 vs xTool M2](/en/compare/xtool-s1-vs-xtool-m2/) or browse [the best portable laser engravers](/en/best/best-portable-laser-engravers/).
 
 ## FAQ

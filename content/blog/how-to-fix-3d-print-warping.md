@@ -134,6 +134,9 @@ Most PLA and PETG warping comes down to a dirty bed, a first layer that is too h
 
 **Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
 
+
+**Printing in a garage or cold spare room?** See [how to 3D print in a cold room](/en/blog/how-to-3d-print-in-a-cold-room/) for winter fixes.
+
 ## FAQ
 
 **Why do my PLA prints warp?** Usually a dirty bed, a first layer that is too high, the fan cooling the first layers too fast or a draft across the printer.
