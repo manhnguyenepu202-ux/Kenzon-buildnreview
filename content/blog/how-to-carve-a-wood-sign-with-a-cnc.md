@@ -1,7 +1,7 @@
 ---
 title: How to carve a wood sign with a CNC router: design, bits, feeds and finishing (2026)
 strapline: A step-by-step guide to your first carved wood sign, from choosing the board and bit to V-carving letters and painting them clean.
-description: How to carve a wood sign with a CNC router step by step: picking the wood, V-bit and end mill, designing the lettering, setting depth and feeds, carving, painting and finishing, with Snapmaker and Genmitsu machine options.
+description: How to carve a wood sign with a CNC router: pick wood and bits, design lettering, set depth and feeds, carve, paint and finish.
 date: 2026-12-23
 topic: How-to
 cover: snapmaker-200w-cnc-module

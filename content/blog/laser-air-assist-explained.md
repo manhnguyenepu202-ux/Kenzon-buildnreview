@@ -1,7 +1,7 @@
 ---
 title: Do you need air assist on a laser engraver?
 strapline: For engraving, often not. For cutting wood, almost always.
-description: What air assist does on a laser engraver, why it matters for cutting, how much airflow guides suggest, and when to turn it down. Plus the fire-safety rules it does not replace.
+description: What air assist does on a laser engraver, why it matters for cutting, how much airflow you need, when to turn it down and fire-safety rules.
 date: 2026-12-09
 topic: Laser engravers
 cover: creality-falcon2-22w

@@ -1,7 +1,7 @@
 ---
 title: How to fix Z banding on 3D prints: lead screws, layer height and temperature (2026)
 strapline: Regular ridges or stripes running around your prints usually trace back to the Z axis, the layer height or a heater that can't hold steady. Here's how to find which one.
-description: How to fix Z banding (Z wobble) on 3D prints. Check lead screws and couplers, level the gantry, use full-step layer heights, tune bed and nozzle PID, and rule out extrusion.
+description: How to fix Z banding on 3D prints: check lead screws and couplers, level the gantry, use full-step layer heights, tune PID and rule out extrusion.
 date: 2026-12-27
 topic: How-to
 cover: creality-k2-combo

@@ -1,7 +1,7 @@
 ---
 title: How to fix a clogged 3D printer nozzle: cold pull, heat-up push and when to replace it (2026 guide)
 strapline: Under-extrusion, clicking extruders and thin, gappy layers usually point to a partial clog. Here is how to find it and clear it in the right order, from the gentlest fix to a new nozzle.
-description: How to unclog a 3D printer nozzle step by step. Spot the signs, heat and push filament through, do a cold pull (atomic pull), use a cleaning needle, clear a heat-creep jam, and replace the nozzle safely, with a troubleshooting table and prevention tips.
+description: How to unclog a 3D printer nozzle: spot the signs, do a cold pull, use a cleaning needle, clear heat creep and replace the nozzle safely.
 date: 2026-12-26
 topic: How-to
 cover: flashforge-ad5x

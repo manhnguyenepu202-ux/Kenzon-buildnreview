@@ -1,7 +1,7 @@
 ---
 title: How to laser engrave glass with a diode, CO2 or IR laser
 strapline: Glass frosts under a CO2 laser but reflects a diode beam. The coating trick, the wet-paper trick and the settings that stop cracks.
-description: How to laser engrave glass: which lasers can do it, the paint and wet-paper methods for diode lasers, CO2 settings, rotary setup for glasses and how to avoid cracks. Priced 24 December 2026.
+description: How to laser engrave glass: which lasers work, paint and wet-paper methods for diodes, CO2 settings, rotary setup and how to avoid cracks.
 date: 2026-12-24
 topic: Laser engravers
 cover: xtool-f2

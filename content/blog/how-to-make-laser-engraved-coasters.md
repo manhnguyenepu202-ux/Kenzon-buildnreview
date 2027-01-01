@@ -1,7 +1,7 @@
 ---
 title: How to make laser-engraved coasters: materials, settings, finishing and selling tips (2026 guide)
 strapline: Coasters are the classic first laser project and one of the best sellers for Valentine's Day, weddings and housewarmings. Here is how to make a set that looks professional, from blank to sealed.
-description: How to make laser-engraved coasters with a diode laser. Choose wood, slate, cork or leather blanks, prepare the design, run test grids, engrave and cut, sand and seal, and make a matching set, with a materials table, finishing tips and ideas to sell.
+description: Make laser-engraved coasters with a diode laser: choose wood, slate, cork or leather, run test grids, engrave, seal and build a matching set.
 date: 2026-12-26
 topic: How-to
 cover: creality-falcon-a1c

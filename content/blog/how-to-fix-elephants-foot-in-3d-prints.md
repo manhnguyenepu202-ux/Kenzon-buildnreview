@@ -1,7 +1,7 @@
 ---
 title: How to fix elephant's foot in 3D prints: 7 fixes that work (2026)
 strapline: A bulging first few layers make parts look sloppy and stop them fitting together. Here is why it happens and how to fix it, from Z offset to a small chamfer in your model.
-description: How to fix elephant's foot in 3D prints: raise the Z offset, lower bed temperature, reduce first-layer flow, use elephant foot compensation in your slicer and add a chamfer.
+description: Fix elephant's foot in 3D prints: raise the Z offset, lower bed temperature, reduce first-layer flow, use slicer compensation and add a chamfer.
 date: 2026-12-27
 topic: How-to
 cover: flashforge-adventurer-5m

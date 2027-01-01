@@ -1,7 +1,7 @@
 ---
 title: How to calibrate a 3D printer: the 7 tests that matter, in the right order (2026)
 strapline: Bed level, Z offset, temperature, flow, pressure advance, retraction and dimensions. What each test fixes, how to run it, and which ones your printer already does for you.
-description: How to calibrate a 3D printer step by step: bed levelling, Z offset and first layer, temperature tower, flow rate, pressure advance, retraction and dimensional accuracy, with the order to run them in.
+description: How to calibrate a 3D printer in the right order: bed level, Z offset, temperature, flow, pressure advance, retraction and dimensional accuracy.
 date: 2026-12-23
 topic: How-to
 cover: snapmaker-u1

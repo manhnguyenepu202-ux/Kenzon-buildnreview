@@ -1,7 +1,7 @@
 ---
 title: Valentine's Day 3D print and laser gift ideas: 12 projects you can make at home (2027)
 strapline: Photo plaques, lithophane hearts, engraved coasters, printed flowers and custom cards, with the xTool, Creality Falcon and Bambu Lab machines that suit each project.
-description: 12 Valentine's Day gifts you can 3D print or laser engrave at home, from lithophane hearts to engraved photo plaques, plus which xTool, Creality Falcon and Bambu Lab machine fits.
+description: 12 Valentine's Day gifts to 3D print or laser engrave at home, from lithophane hearts to photo plaques, plus which machine fits each.
 date: 2026-12-23
 topic: Project ideas
 cover: creality-falcon-a1c

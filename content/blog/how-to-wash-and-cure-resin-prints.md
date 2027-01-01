@@ -1,7 +1,7 @@
 ---
 title: How to wash and cure resin 3D prints: a step-by-step guide (2026)
 strapline: Washing, drying, support removal and UV curing explained, plus what an Anycubic or ELEGOO wash and cure station does and whether you need one.
-description: How to wash and cure resin 3D prints step by step: alcohol or water wash, drying, UV curing times, safe waste disposal, and when an Anycubic or ELEGOO wash and cure station is worth it.
+description: How to wash and cure resin prints: alcohol or water wash, drying, UV curing times, safe waste disposal and when a wash and cure station pays off.
 date: 2026-12-23
 topic: How-to
 cover: anycubic-photon-mono-m7-pro

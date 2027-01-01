@@ -1,7 +1,7 @@
 ---
 title: 3D printer nozzle size guide: 0.2 vs 0.4 vs 0.6 vs 0.8 mm and when to switch (2026)
 strapline: The 0.4 mm nozzle that came with your printer is a compromise. Smaller nozzles print finer detail, bigger ones print faster and stronger. Here is how to choose, and the slicer settings to change when you swap.
-description: 3D printer nozzle size explained. Compare 0.2, 0.4, 0.6 and 0.8 mm nozzles for detail, speed and strength, see layer height and line width rules, choose brass, hardened steel or other materials, and change slicer settings after a nozzle swap.
+description: 3D printer nozzle sizes explained: compare 0.2 to 0.8 mm for detail, speed and strength, pick a material and adjust slicer settings after a swap.
 date: 2026-12-26
 topic: How-to
 cover: flashforge-ad5x

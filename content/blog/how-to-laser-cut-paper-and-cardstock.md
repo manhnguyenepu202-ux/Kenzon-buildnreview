@@ -1,7 +1,7 @@
 ---
 title: How to laser cut paper and cardstock: settings, hold-down and fire safety (2026)
 strapline: Paper cuts beautifully on even a small diode laser, as long as you keep power low, speed high and the sheet flat. Here's a setup that works for cards, invitations and papercraft.
-description: How to laser cut paper and cardstock with a diode or galvo laser. Power and speed starting points, test grids, holding the sheet flat, air assist, charring and fire safety.
+description: How to laser cut paper and cardstock with a diode or galvo laser: starting settings, test grids, holding sheets flat, air assist and fire safety.
 date: 2026-12-27
 topic: How-to
 cover: creality-falcon-a1c

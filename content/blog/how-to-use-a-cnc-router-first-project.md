@@ -1,7 +1,7 @@
 ---
 title: How to use a CNC router: your first project, step by step (2026)
 strapline: From design to finished sign: CAD, CAM, bits, workholding, zeroing, feeds and speeds, and the safety habits that keep a first carve from going wrong.
-description: How to use a desktop CNC router for your first project: design a sign, set up CAM toolpaths, choose a bit, clamp the stock, set zero, pick feeds and speeds, run the job safely and finish the piece.
+description: Your first desktop CNC project: design a sign, set toolpaths, choose a bit, clamp the stock, set zero, run the job safely and finish it.
 date: 2026-12-23
 topic: How-to
 cover: snapmaker-artisan-3-in-1

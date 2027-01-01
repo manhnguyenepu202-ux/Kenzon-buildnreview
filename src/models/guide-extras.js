@@ -14,6 +14,24 @@ const DIR = path.join(ROOT, 'content', 'guides');
 // Same format for head-to-head pages: content/compare/<slug>.md
 const COMPARE_DIR = path.join(ROOT, 'content', 'compare');
 
+// "### question" blocks under "## FAQ" or "## Frequently asked questions".
+export function parseFaq(body) {
+  const faq = [];
+  const faqPart = body.split(/^## (?:FAQ|Frequently asked questions)\s*$/m)[1];
+  if (faqPart) {
+    const section = faqPart.split(/^## /m)[0];
+    // Questions are "### " headings, or a line starting with a bold question.
+    const blocks = /^### /m.test(section) ? section.split(/^### /m) : section.split(/^(?=\*\*[^*\n]+\?\*\*)/m);
+    for (const block of blocks.slice(/^### /m.test(section) ? 1 : 0)) {
+      const [q, ...rest] = block.replace(/^\*\*([^*\n]+\?)\*\*[ \t]*/, '$1\n').split('\n');
+      if (!q.trim().endsWith('?')) continue;
+      const a = rest.join('\n').trim().split(/\n\s*\n/).filter((x) => !x.startsWith('**Sources')).slice(0, 2).join(' ').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\{\{[^}]*\}\}/g, '').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+      if (q.trim() && a) faq.push({ q: q.trim(), a });
+    }
+  }
+  return faq;
+}
+
 export const getCompareExtras = (slug) => getGuideExtras(slug, COMPARE_DIR);
 
 export function getGuideExtras(slug, dir = DIR) {
@@ -30,16 +48,7 @@ export function getGuideExtras(slug, dir = DIR) {
     }
   }
   const body = m ? m[2] : raw;
-  const faq = [];
-  const faqPart = body.split(/^## Frequently asked questions\s*$/m)[1];
-  if (faqPart) {
-    const section = faqPart.split(/^## /m)[0];
-    for (const block of section.split(/^### /m).slice(1)) {
-      const [q, ...rest] = block.split('\n');
-      const a = rest.join(' ').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
-      if (q.trim() && a) faq.push({ q: q.trim(), a });
-    }
-  }
+  const faq = parseFaq(body);
   return {
     updated: meta.updated || null,
     posts: (meta.posts || '').split(',').map((s) => s.trim()).filter(Boolean),

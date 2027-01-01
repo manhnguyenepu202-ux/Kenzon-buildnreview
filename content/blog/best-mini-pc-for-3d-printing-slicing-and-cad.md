@@ -1,7 +1,7 @@
 ---
 title: Best mini PC for 3D printing, slicing and CAD (2026): what specs you really need
 strapline: How much CPU, RAM and graphics a slicer, CAD program or laser software needs, and why the GMKtec K8 Plus suits most maker workshops while the EVO-X2 is for heavy work.
-description: The best mini PC for 3D printing, slicing and CAD in 2026: the specs that matter for slicers, CAD and LightBurn, plus the GMKtec K8 Plus and EVO-X2 compared for a maker workshop.
+description: Best mini PC for 3D printing, slicing and CAD in 2026: the specs that matter, plus GMKtec K8 Plus and EVO-X2 compared for a maker workshop.
 date: 2026-12-23
 topic: Buying advice
 cover: gmktec-k8-plus

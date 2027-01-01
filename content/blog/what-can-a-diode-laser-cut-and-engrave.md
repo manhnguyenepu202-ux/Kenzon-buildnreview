@@ -1,7 +1,7 @@
 ---
 title: What can a diode laser cut and engrave? A materials guide
 strapline: Wood, card and dark acrylic are easy. PVC is never okay.
-description: Which materials a hobby diode laser can cut or engrave, what works poorly (clear acrylic, glass, metal), and the materials that release toxic gas and must never go under the beam.
+description: What a hobby diode laser can cut or engrave, what works poorly, like clear acrylic and glass, and which toxic materials must never go under it.
 date: 2026-12-09
 topic: Laser engravers
 cover: creality-falcon-a1

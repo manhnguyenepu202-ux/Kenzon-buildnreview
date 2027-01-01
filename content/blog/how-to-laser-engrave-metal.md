@@ -1,7 +1,7 @@
 ---
 title: How to laser engrave metal: which laser marks which metal (2026 guide)
 strapline: Stainless, aluminum, anodized aluminum, brass and coated tumblers. What a diode, CO2, fiber or MOPA laser actually leaves on each one: a surface mark, a deep engrave or color.
-description: How to laser engrave metal: which lasers mark bare steel, aluminum and brass, what a diode or CO2 can do with coatings or spray, settings, safety and a metal-by-metal table.
+description: How to laser engrave metal: which lasers mark bare steel, aluminum and brass, what diode and CO2 can do with spray, settings and safety.
 date: 2026-12-24
 topic: Laser engravers
 cover: xtool-f2-ultra

@@ -1,7 +1,7 @@
 ---
 title: Snapmaker U1 vs Bambu Lab P2S: toolchanger or AMS for multicolor? (2026)
 strapline: A $699 four-toolhead printer against Bambu's newer $449 enclosed CoreXY. Colour, purge waste, enclosure, size, speed and total cost, and who should buy each.
-description: Snapmaker U1 vs Bambu Lab P2S compared: four SnapSwap toolheads against one nozzle plus AMS, purge waste, enclosure and materials, build volume, speed, price with AMS, and which printer fits your projects.
+description: Snapmaker U1 vs Bambu Lab P2S: four toolheads against one nozzle plus AMS. Compare purge waste, materials, build volume, price and which projects each fits.
 date: 2026-12-31
 topic: Comparison
 cover: snapmaker-u1

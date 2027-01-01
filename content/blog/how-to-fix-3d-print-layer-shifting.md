@@ -1,7 +1,7 @@
 ---
 title: How to fix 3D print layer shifting: belts, speed, collisions and stepper fixes (2026)
 strapline: When a print suddenly steps sideways halfway up, the cause is almost always mechanical. Here is how to find it and fix it, in order from quickest to hardest.
-description: How to fix 3D print layer shifting step by step: find whether X or Y shifted, tighten belts and pulleys, lower speed and acceleration, stop nozzle collisions and curling, check stepper drivers and cooling, and when a CoreXY printer helps.
+description: Fix 3D print layer shifting: find the shifted axis, tighten belts and pulleys, lower speed, stop nozzle collisions and check stepper cooling.
 date: 2026-12-24
 topic: How-to
 cover: creality-k2-combo

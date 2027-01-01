@@ -1,7 +1,7 @@
 ---
 title: Is the Creality Ender-3 V3 SE still worth it in 2026? (69 price check)
 strapline: The cheapest Creality printer worth buying drops to $169. What you get, what you give up, and when a Bambu Lab A1 mini or a CoreXY printer is the better first printer.
-description: Is the Creality Ender-3 V3 SE worth it in 2026? At $169 it has auto-levelling, a direct-drive extruder and a 220 mm bed. Here's who should buy it, its weak points and the alternatives.
+description: Is the Creality Ender-3 V3 SE worth it in 2026? At $169 you get auto-levelling and direct drive. See who should buy it, its weak points and alternatives.
 date: 2026-12-29
 topic: Buying advice
 cover: creality-ender-3-v3-se

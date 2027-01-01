@@ -1,7 +1,7 @@
 ---
 title: Does the Snapmaker U1 have an AMS? How its four toolheads replace one
 strapline: There is no AMS unit for the Snapmaker U1, and it doesn't need one. Here's how its four toolheads handle colour, how many colours you get, and what to add instead.
-description: Snapmaker U1 AMS explained: the U1 has no AMS or CFS unit because its four toolheads each hold a spool. How it compares with Bambu AMS and Creality CFS, colour limits, waste and what to buy instead.
+description: The Snapmaker U1 has no AMS or CFS unit: its four toolheads each hold a spool. See how that compares with Bambu AMS and Creality CFS, and what to buy.
 date: 2026-12-29
 topic: Explainer
 cover: snapmaker-u1

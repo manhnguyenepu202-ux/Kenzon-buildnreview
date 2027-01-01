@@ -1,7 +1,7 @@
 ---
 title: Open-frame or enclosed 3D printer? What your filament decides
 strapline: PLA doesn't need a box. ABS and ASA almost always do.
-description: Open-frame or enclosed 3D printer? Which filaments need an enclosure, what an enclosure changes for noise, fumes and dust, and which of our reviewed printers fit each case.
+description: Open-frame or enclosed 3D printer? See which filaments need an enclosure, what it changes for noise and fumes, and which printers fit each case.
 date: 2026-12-09
 topic: 3D printers
 cover: bambu-lab-p2s

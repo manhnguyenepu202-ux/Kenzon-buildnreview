@@ -1,7 +1,7 @@
 ---
 title: Best wood for laser engraving and cutting: plywood, MDF, hardwoods and what to avoid (2026)
 strapline: Basswood, birch plywood, walnut, cherry, MDF and bamboo compared for contrast, cutting depth, smell and price, with settings tips for diode and CO2 lasers.
-description: The best wood for laser engraving and cutting: basswood, birch plywood, maple, cherry, walnut, alder, MDF and bamboo compared, which woods to avoid, how thick a diode laser can cut, and how to test settings.
+description: Best wood for laser engraving and cutting: basswood, plywood, maple, walnut, MDF, bamboo and more, woods to avoid and how thick a diode can cut.
 date: 2026-12-23
 topic: How-to
 cover: snapmaker-40w-laser-module

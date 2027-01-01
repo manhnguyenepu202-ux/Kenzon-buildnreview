@@ -1,7 +1,7 @@
 ---
 title: 3D printer maintenance checklist: what to do every print, week, month and year
 strapline: Clean the plate, check belts, lube rails, replace nozzles and keep filament dry. A simple schedule that prevents most failed prints.
-description: A 3D printer maintenance checklist for FDM printers: daily, weekly, monthly and yearly tasks for the build plate, nozzle, belts, rails, fans and filament, with Snapmaker U1 and Artisan notes. Priced 24 December 2026.
+description: 3D printer maintenance checklist for FDM machines: daily to yearly tasks for plate, nozzle, belts, rails, fans and filament.
 date: 2026-12-24
 topic: 3D printers
 cover: snapmaker-u1

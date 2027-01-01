@@ -1,7 +1,7 @@
 ---
 title: Snapmaker U1 vs Anycubic Kobra S1 Combo: which multicolour printer? (2026)
 strapline: An open toolchanger with four hotends for $699 against an enclosed printer with a four-spool drying feeder for $459. Waste, reliability, materials and the full cost.
-description: Snapmaker U1 vs Anycubic Kobra S1 Combo compared: toolchanger vs ACE 2 Pro feeder, purge waste, enclosure, filament drying, reliability reports, price and who should buy each.
+description: Snapmaker U1 vs Anycubic Kobra S1 Combo: toolchanger vs ACE 2 Pro feeder, purge waste, enclosure, filament drying, price and who should buy each.
 date: 2026-12-28
 topic: Comparison
 cover: anycubic-kobra-s1-combo

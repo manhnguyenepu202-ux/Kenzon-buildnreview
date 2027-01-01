@@ -1,7 +1,7 @@
 ---
 title: How to 3D scan shiny, black and transparent objects (2026 guide)
 strapline: Chrome, black plastic and glass are the three surfaces that make 3D scanners fail. Here is why, which scanner types cope best, how to use scanning spray safely, and the settings that save a scan.
-description: How to 3D scan shiny, black and transparent objects: why they fail, blue laser vs structured light, scanning spray and alternatives, exposure settings, markers and the scanners that handle metal parts with little or no spray.
+description: How to 3D scan shiny, black and transparent objects: why scans fail, blue laser vs structured light, scanning spray, exposure settings and markers.
 date: 2026-12-31
 topic: How-to
 cover: revopoint-metroy-pro

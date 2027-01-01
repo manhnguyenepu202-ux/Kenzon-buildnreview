@@ -1,7 +1,7 @@
 ---
 title: Hyper3D (Rodin) Review (Preview): AI 3D Model Generator for 3D Printing in 2026
 strapline: What Hyper3D's Rodin model actually generates, what it costs, and how to take its output from a text prompt to a printable STL.
-description: Hyper3D (Rodin) review: text-to-3D and image-to-3D features, export formats, pricing (Free, Creator, Business), generation speed, and a practical workflow for 3D printing the output.
+description: Hyper3D (Rodin) review: text-to-3D and image-to-3D, export formats, pricing plans, speed and a practical workflow for 3D printing the output.
 date: 2026-12-25
 topic: AI design tools
 cover: snapmaker-u1

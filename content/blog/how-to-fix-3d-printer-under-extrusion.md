@@ -1,7 +1,7 @@
 ---
 title: How to fix 3D printer under-extrusion: 9 causes and fixes, in the right order (2026)
 strapline: Gaps between lines, thin walls and weak, spongy prints all mean too little plastic is coming out. Here is the order to check it in, from filament to firmware.
-description: How to fix 3D printer under-extrusion: check filament and diameter, clear partial clogs, raise temperature, fix extruder grip, calibrate flow rate and slow down, with tests for each.
+description: How to fix 3D printer under-extrusion: check filament, clear partial clogs, raise temperature, fix extruder grip, calibrate flow and slow down.
 date: 2026-12-26
 topic: How-to
 cover: flashforge-ad5x

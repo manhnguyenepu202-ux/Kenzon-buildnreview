@@ -1,7 +1,7 @@
 ---
 title: How to 3D print in vase mode: settings, best models and fixes (2026)
 strapline: Spiral vase mode prints a hollow, seamless part in one continuous line. Here is how to turn it on in each slicer, what to print and how to make the walls stronger.
-description: How to 3D print in vase mode (spiralize outer contour) step by step: when to use it, slicer settings in Bambu Studio, OrcaSlicer, PrusaSlicer and Cura, nozzle and line width tips, filament choice, and fixes for holes, seams and weak walls.
+description: How to 3D print in vase mode: when to use it, settings in popular slicers, nozzle and line width tips, filament choice and fixes for weak walls.
 date: 2026-12-24
 topic: How-to
 cover: bambu-lab-a1-mini

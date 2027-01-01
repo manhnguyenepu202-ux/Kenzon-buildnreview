@@ -1,7 +1,7 @@
 ---
 title: SnapDryer bundle review: is Snapmaker's $119 filament dryer and storage kit worth it?
 strapline: One dryer dock and four sealed boxes for $119. What the SnapDryer bundle does, which filaments it handles, how it compares with a basic dryer, and who should buy it.
-description: SnapDryer bundle review (2026): Snapmaker and Polymaker's modular filament dryer with one dock and four sealed storage boxes, $119. Specs, supported materials, pros, cons and alternatives.
+description: SnapDryer bundle review (2026): Snapmaker and Polymaker's modular filament dryer with four sealed boxes, $119. Specs, materials, pros and cons.
 date: 2026-12-29
 topic: Review roundup
 cover: snapdryer-bundle

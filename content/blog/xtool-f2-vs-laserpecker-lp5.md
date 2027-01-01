@@ -1,7 +1,7 @@
 ---
 title: xTool F2 vs LaserPecker LP5: which portable laser engraver? (2026)
 strapline: A $1,299 diode and infrared galvo against a $2,699 fibre and diode engraver. Metal marking, speed, work area, software and who should pay double.
-description: xTool F2 vs LaserPecker LP5 compared: 15W diode + 5W IR vs 20W fibre + 20W diode, metal engraving, speed, work area, software, price and the best portable laser for craft fairs.
+description: xTool F2 vs LaserPecker LP5: 15W diode + 5W IR vs 20W fibre + 20W diode, metal engraving, work area, price and the best portable laser for craft fairs.
 date: 2026-12-28
 topic: Comparison
 cover: xtool-f2

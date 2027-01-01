@@ -1,7 +1,7 @@
 ---
 title: Flashforge AD5X vs Bambu Lab A1 Combo: same $359, which four-colour printer? (2026)
 strapline: A four-colour CoreXY against Bambu's best-selling bed-slinger with the AMS Lite. Same price this week, very different machines.
-description: Flashforge AD5X vs Bambu Lab A1 Combo compared: CoreXY vs bed-slinger, IFS vs AMS Lite, build volume, speed, multicolour waste, software, footprint and which $359 3D printer to buy.
+description: Flashforge AD5X vs Bambu Lab A1 Combo: CoreXY vs bed-slinger, IFS vs AMS Lite, build volume, speed, waste and which $359 3D printer to buy.
 date: 2026-12-29
 topic: Comparison
 cover: flashforge-ad5x

@@ -1,7 +1,7 @@
 ---
 title: What can you make with the Snapmaker Artisan? 12 project ideas for its printer, laser and CNC
 strapline: Signs, boxes, coasters, two-colour prints and carved wood: what the Artisan's 3D printing, laser and CNC modules can make on one 400 mm bed, and which projects combine all three.
-description: What can you make with the Snapmaker Artisan 3-in-1? 12 project ideas using its dual-extrusion 3D printer, laser engraver and 200W CNC, with materials, sizes and tips for selling.
+description: What can you make with the Snapmaker Artisan 3-in-1? 12 project ideas for 3D printing, laser engraving and CNC, with materials, sizes and selling tips.
 date: 2026-12-29
 topic: Project ideas
 cover: snapmaker-artisan-3-in-1

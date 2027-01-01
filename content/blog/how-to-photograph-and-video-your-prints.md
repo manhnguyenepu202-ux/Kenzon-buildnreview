@@ -1,7 +1,7 @@
 ---
 title: How to Photograph and Video Your 3D Prints and Laser Projects (Phone Only)
 strapline: Window light, a six-shot list and short vertical clips: everything a maker needs for listings that sell.
-description: A phone-only guide to photographing and filming 3D prints and laser-engraved products for Etsy, Shopify, Pinterest, TikTok and Reels: lighting, settings, shot list, packaging and video ideas.
+description: Photograph and film 3D prints and laser work with just a phone: lighting, settings, shot list, packaging and video ideas for shops and social.
 date: 2026-11-18
 topic: Selling your prints
 related: pacdora, invideo-ai, vista-social, shopify-for-makers, etsy-for-makers

@@ -1,7 +1,7 @@
 ---
 title: How to print TPU and other flexible filaments without jams (2026)
 strapline: Shore hardness, direct drive, slow speeds and dry spools: a step-by-step guide to printing flexible parts that come out right the first time.
-description: How to print TPU flexible filament: choosing Shore hardness, why direct drive matters, the speed, temperature and retraction settings to start with, drying, bed adhesion and fixes for jams and stringing.
+description: How to print TPU: choose Shore hardness, why direct drive matters, starting speed and temperature, drying, adhesion and fixes for jams.
 date: 2026-12-23
 topic: How-to
 cover: snapmaker-u1

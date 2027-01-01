@@ -1,7 +1,7 @@
 ---
 title: How to laser engrave wood: 8 steps from prep to finish, with settings that work (2026)
 strapline: Pick the right board, sand and mask it, run a test grid, focus, engrave and seal. The full process for clean, dark engraving on wood with a diode laser.
-description: How to laser engrave wood step by step: choose and prep the wood, mask it, run a power and speed test grid, focus, engrave, clean off resin and seal it. Settings tips for 5W to 40W diode lasers.
+description: How to laser engrave wood: prep and mask it, run a power and speed test grid, focus, engrave, clean and seal. Tips for 5W to 40W diode lasers.
 date: 2026-12-26
 topic: How-to
 cover: creality-falcon-a1c

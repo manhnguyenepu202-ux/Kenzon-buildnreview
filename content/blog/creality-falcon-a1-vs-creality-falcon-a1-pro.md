@@ -1,7 +1,7 @@
 ---
 title: Creality Falcon A1 vs Falcon A1 Pro: is the 20W upgrade worth it? (2026)
 strapline: Two enclosed Creality lasers with cameras: a 10W A1 for $439 and a 20W A1 Pro with autofocus and a touchscreen for $835. Cutting depth, ease of use and real cost.
-description: Creality Falcon A1 vs Falcon A1 Pro compared: 10W vs 20W diode, autofocus, camera, cutting depth, work area, IR option, price and which enclosed laser engraver beginners should buy.
+description: Creality Falcon A1 vs A1 Pro: 10W vs 20W diode, autofocus, camera, cutting depth, IR option, price and which enclosed laser beginners should buy.
 date: 2026-12-28
 topic: Comparison
 cover: creality-falcon-a1-pro

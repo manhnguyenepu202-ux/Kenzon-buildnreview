@@ -1,7 +1,7 @@
 ---
 title: How to make personalized keychains with a 3D printer (name, logo and multicolor)
 strapline: Design a name or logo tag, add a ring hole that won't snap, and print it in two or more colors. A small project that makes quick gifts and craft-fair stock.
-description: How to make personalized keychains with a 3D printer: design the tag, size the ring hole, pick PLA or PETG, print color changes or multicolor, and batch print. Printers priced 24 December 2026.
+description: Make personalized keychains with a 3D printer: design the tag, size the ring hole, pick PLA or PETG, add colour changes and batch print.
 date: 2026-12-24
 topic: 3D printers
 cover: snapmaker-u1

@@ -1,7 +1,7 @@
 ---
 title: How to laser cut plywood: settings, glue, focus and clean edges (2026)
 strapline: Plywood is the most popular laser material and the most unpredictable. Here's how to pick the right sheet, dial in a cut and keep the edges and surface clean.
-description: How to laser cut plywood with a diode or CO2 laser. Choose laser-grade plywood, focus, use air assist, run a test grid, set power, speed and passes, and stop scorch marks.
+description: How to laser cut plywood with a diode or CO2 laser: pick laser-grade sheets, focus, use air assist, test power and speed, and stop scorch marks.
 date: 2026-12-27
 topic: How-to
 cover: xtool-p2s

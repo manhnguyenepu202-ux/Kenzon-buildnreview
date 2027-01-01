@@ -1,7 +1,7 @@
 ---
 title: How to remove 3D print supports cleanly: slicer settings, tools and finishing (2026)
 strapline: Clean support removal starts in the slicer. Set the right gap and interface, pick tree or normal supports, then use the right tools to finish the surface.
-description: How to remove 3D print supports cleanly: set the top Z distance and interface layers, choose tree or normal supports, use support blockers and paint-on supports, try a support material, then remove and sand with the right tools.
+description: Remove 3D print supports cleanly: set the Z distance and interface layers, choose tree or normal supports, paint blockers, then sand the marks.
 date: 2026-12-24
 topic: How-to
 cover: snapmaker-u1

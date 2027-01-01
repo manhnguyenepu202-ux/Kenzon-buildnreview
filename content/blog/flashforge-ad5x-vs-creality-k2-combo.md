@@ -1,7 +1,7 @@
 ---
 title: Flashforge AD5X vs Creality K2 Combo: is the enclosed K2 worth $140 more? (2026)
 strapline: Two four-colour CoreXY printers, one open and one enclosed. What the extra $140 buys in build volume, materials, camera and noise.
-description: Flashforge AD5X vs Creality K2 Combo compared: IFS vs CFS four-colour systems, open vs enclosed CoreXY, build volume, ABS and ASA, camera, noise, software and which budget multicolour 3D printer to buy.
+description: Flashforge AD5X vs Creality K2 Combo: IFS vs CFS four-colour systems, open vs enclosed CoreXY, materials, noise and which budget multicolour printer to buy.
 date: 2026-12-29
 topic: Comparison
 cover: creality-k2-combo

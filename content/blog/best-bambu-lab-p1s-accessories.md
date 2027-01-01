@@ -1,7 +1,7 @@
 ---
 title: Best Bambu Lab P1S Accessories: 4 Add-Ons Worth Considering
 strapline: An air filter, an AMS, matte PLA and a spare PEI plate. What each one does and who it suits.
-description: Four popular Bambu Lab P1S accessories compared: the original AMS, the Mintion HEPA and carbon filter, Bambu PLA Matte and a Giorbo textured PEI plate, with honest pros and cons.
+description: Four Bambu Lab P1S accessories compared: the AMS, a Mintion HEPA and carbon filter, PLA Matte and a textured PEI plate, with pros and cons.
 date: 2026-11-25
 topic: 3D printers
 cover: bambu-lab-p1s

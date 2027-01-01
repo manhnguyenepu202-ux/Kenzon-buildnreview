@@ -1,7 +1,7 @@
 ---
 title: How to 3D print a lithophane (photo light panel) step by step
 strapline: Pick the right photo, convert it, set the slicer and light it from behind. A lithophane is one of the best first gifts to print on any FDM printer.
-description: How to 3D print a lithophane: choose and edit the photo, convert it to a model, slice with 100% infill in white PLA, print upright and light it. Printers priced 24 December 2026.
+description: How to 3D print a lithophane: choose and edit the photo, convert it to a model, slice in white PLA at 100% infill, print upright and light it.
 date: 2026-12-24
 topic: 3D printers
 cover: snapmaker-u1

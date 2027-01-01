@@ -1,7 +1,7 @@
 ---
 title: How to 3D scan a person: heads, busts and full bodies with a handheld scanner (2026 guide)
 strapline: People move, blink and breathe, which makes them harder to scan than a vase. Here is how to set up, which scanning mode to use, how to move around someone, and how to turn the scan into a printable bust.
-description: How to 3D scan a person step by step. Choose a scanner that handles skin and hair, set up light and space, pose the subject, scan a head, bust or full body, fix holes and hair, and prepare the model for 3D printing, with tips on consent and common mistakes.
+description: How to 3D scan a person: choose a scanner for skin and hair, set up light, pose the subject, fix holes and prepare the model for 3D printing.
 date: 2026-12-26
 topic: How-to
 cover: einstar-2

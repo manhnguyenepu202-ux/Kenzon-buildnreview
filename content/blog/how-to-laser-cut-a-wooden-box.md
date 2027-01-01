@@ -1,7 +1,7 @@
 ---
 title: How to laser cut a wooden box (finger joints, kerf and glue-up)
 strapline: Generate the box, correct for kerf so the joints fit, cut it in the right order and assemble it square. A first project that teaches most of what laser cutting needs.
-description: How to laser cut a wooden box with finger joints: generate the file, measure kerf, choose plywood, cut settings, assembly and engraving the lid. Lasers priced 24 December 2026.
+description: How to laser cut a wooden box with finger joints: generate the file, measure kerf, choose plywood, set cuts, assemble and engrave the lid.
 date: 2026-12-24
 topic: Laser engravers
 cover: snapmaker-artisan-3-in-1

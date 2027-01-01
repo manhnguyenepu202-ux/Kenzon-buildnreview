@@ -1,7 +1,7 @@
 ---
 title: xTool F2 vs Creality Falcon T1: portable dual laser or modular galvo? (2026)
 strapline: A $1,299 portable diode and IR galvo against an enclosed galvo that swaps fibre, diode, MOPA and UV modules from $1,999. Metal, speed, work area and who each suits.
-description: xTool F2 vs Creality Falcon T1 compared: 15W diode + 5W IR vs swappable fibre, diode, MOPA and UV modules, metal marking, speed, work area, enclosure, price and which galvo laser engraver to buy.
+description: xTool F2 vs Creality Falcon T1: diode plus IR vs swappable laser modules. Compare metal marking, speed, work area, price and which galvo engraver to buy.
 date: 2026-12-29
 topic: Comparison
 cover: creality-falcon-t1

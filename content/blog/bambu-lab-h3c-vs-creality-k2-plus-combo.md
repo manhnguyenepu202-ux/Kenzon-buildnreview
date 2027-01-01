@@ -1,7 +1,7 @@
 ---
 title: Bambu Lab H3C vs Creality K2 Plus Combo: big multicolour printers compared (2026)
 strapline: A nine-tool toolchanger for $2,499 against a 350 mm enclosed CoreXY with CFS for $1,099. Waste, size, materials, reliability and a cheaper toolchanger option.
-description: Bambu Lab H3C vs Creality K2 Plus Combo compared: toolchanger vs CFS, purge waste, build volume, heated chamber, TPU, price and who should buy each large multicolour 3D printer.
+description: Bambu Lab H3C vs Creality K2 Plus Combo: toolchanger vs CFS, purge waste, build volume, heated chamber, TPU, price and who should buy each.
 date: 2026-12-28
 topic: Comparison
 cover: bambu-lab-h3c

@@ -1,7 +1,7 @@
 ---
 title: How to Set Up a Laser Engraver Safely at Home
 strapline: Eye protection, ventilation, fire safety and the materials you must never laser.
-description: A practical checklist for setting up a diode, CO2 or fiber laser at home: where to put it, which goggles to buy, how to vent smoke, fire safety, and materials that release toxic gas.
+description: Set up a laser engraver safely at home: where to put it, which goggles to buy, venting smoke, fire safety and materials that release toxic gas.
 date: 2026-11-10
 topic: Laser engravers
 cover: creality-falcon-a1

@@ -13,7 +13,7 @@ import { markdown, slugify, absUrl, truncate, isoDate } from '../lib/helpers.js'
 import { blackFriday } from '../deals/black-friday.js';
 import { COMPARISON_SEO, GUIDE_SEO } from '../lib/seo-overrides.js';
 import { listPosts, getPost } from '../models/blog.js';
-import { getGuideExtras, getCompareExtras } from '../models/guide-extras.js';
+import { getGuideExtras, getCompareExtras, parseFaq } from '../models/guide-extras.js';
 import { cleanEmail, addSubscriber } from '../models/subscribers.js';
 
 const r = Router();
@@ -129,6 +129,7 @@ r.get('/en/blog/:slug/', wrap(async (req, res, next) => {
   // Share image: front matter "image:", else the 1200x630 card from scripts/make-og.py, else the cover product photo.
   const ownCard = fs.existsSync(path.join(ROOT, 'public', 'og', `${post.slug}.jpg`)) ? `/og/${post.slug}.jpg` : null;
   const image = post.image || ownCard ? absUrl(post.image || ownCard) : withCover.coverProduct?.image_url;
+  const faq = parseFaq(post.body);
   res.render('pages/blog-post', {
     page: { title: post.title, description: post.description, canonical: post.url, ogType: 'article', image },
     post, bodyHtml, toc, related,
@@ -145,6 +146,11 @@ r.get('/en/blog/:slug/', wrap(async (req, res, next) => {
         author: { '@type': 'Organization', name: 'BuildNReview' },
         publisher: { '@type': 'Organization', name: 'BuildNReview' },
       },
+      ...(faq.length ? [{
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }] : []),
     ],
   });
 }));

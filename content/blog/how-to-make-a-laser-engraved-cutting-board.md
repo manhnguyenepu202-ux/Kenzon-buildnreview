@@ -1,7 +1,7 @@
 ---
 title: How to make a laser-engraved cutting board: wood, settings, food safety and finishing (2026)
 strapline: A step-by-step guide to a personalised cutting board that looks crisp and stays food safe, from choosing the board to oiling the finished engraving.
-description: How to make a laser-engraved cutting board step by step: pick a food-safe hardwood, prepare the design, run test squares, engrave the back or a display side, clean up resin and finish with food-safe oil, plus diode laser picks.
+description: Make a laser-engraved cutting board: pick food-safe hardwood, prepare the design, test, engrave, clean and finish with food-safe oil.
 date: 2026-12-24
 topic: How-to
 cover: xtool-m2
