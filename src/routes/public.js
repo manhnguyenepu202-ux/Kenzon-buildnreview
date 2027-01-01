@@ -13,7 +13,7 @@ import { markdown, slugify, absUrl, truncate, isoDate } from '../lib/helpers.js'
 import { blackFriday } from '../deals/black-friday.js';
 import { COMPARISON_SEO, GUIDE_SEO } from '../lib/seo-overrides.js';
 import { listPosts, getPost } from '../models/blog.js';
-import { getGuideExtras } from '../models/guide-extras.js';
+import { getGuideExtras, getCompareExtras } from '../models/guide-extras.js';
 import { cleanEmail, addSubscriber } from '../models/subscribers.js';
 
 const r = Router();
@@ -270,11 +270,20 @@ r.get('/en/compare/:slug/', wrap(async (req, res, next) => {
   const comparison = await getComparison('slug', req.params.slug);
   if (!comparison || comparison.products.length < 2) return next();
   const others = (await listComparisons({ withProducts: true })).filter((c) => c.id !== comparison.id).slice(0, 3);
+  const extras = getCompareExtras(comparison.slug);
   res.render('pages/compare', {
+    extrasHtml: extras ? markdown(extras.body) : '',
     page: { title: comparison.title, description: truncate(comparison.intro), canonical: comparison.url, ogType: 'article', ...COMPARISON_SEO[comparison.slug] },
     comparison, others, scoreKeys: SCORE_KEYS,
     guides: guidesForProducts(comparison.products.map((p) => p.slug), 4),
-    jsonLd: [breadcrumbs([['Home', '/en/'], ['Compare', '/en/compare/'], [comparison.title, comparison.url]])],
+    jsonLd: [
+      breadcrumbs([['Home', '/en/'], ['Compare', '/en/compare/'], [comparison.title, comparison.url]]),
+      ...(extras && extras.faq.length ? [{
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: extras.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }] : []),
+    ],
   });
 }));
 

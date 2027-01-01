@@ -45,6 +45,9 @@
 
     <h2 class="block-title">Full comparison</h2>
     <%- include('../partials/compare-table', { products: comparison.products, scoreKeys }) %>
+    <% if (typeof extrasHtml !== 'undefined' && extrasHtml) { %>
+      <div class="prose post-prose mt-xl"><%- extrasHtml %></div>
+    <% } %>
   </div>
 </section>
 

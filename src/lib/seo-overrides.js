@@ -1,6 +1,18 @@
 // Search title and meta description for comparison pages, keyed by slug.
 // Only <title>, meta/og description and og:title change; the on-page H1 and intro stay as written.
 export const COMPARISON_SEO = {
+  'sculpfun-e1-vs-sculpfun-e1-pro': {
+    title: "Sculpfun E1 vs E1 Pro: Worth $300 More? (Preview)",
+    description: "Sculpfun E1 ($499) vs E1 Pro ($799): same enclosure, camera and 400 × 320 mm bed. Compare power, spot size and cutting claims to see if 21W is worth $300.",
+  },
+  'sculpfun-e1-pro-vs-sculpfun-sf-a9': {
+    title: "Sculpfun E1 Pro vs SF-A9: 21W or 40W? (Preview)",
+    description: "Sculpfun E1 Pro ($799) vs SF-A9 ($799.99): enclosed 21W with a camera or open-frame 40W for thick cuts. Compare safety, bed size and cutting evidence first.",
+  },
+  'sculpfun-e1-vs-xtool-m2': {
+    title: "Sculpfun E1 vs xTool M2: Which to Buy? (Preview)",
+    description: "Sculpfun E1 vs xTool M2, both from $499: 12W with LightBurn support, or 10W with an optional colour print head. Compare bed size, software and running costs.",
+  },
   'bambu-lab-h2d-vs-bambu-lab-h3c': {
     title: 'Bambu H2D vs H3C: Price, Nozzles and Which to Buy',
     description: 'H2D has two nozzles and laser options. H3C swaps nine tools with less color waste. Compare price, specs and build volume to pick the right one.',

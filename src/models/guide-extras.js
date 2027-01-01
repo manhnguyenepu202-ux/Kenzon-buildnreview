@@ -11,10 +11,14 @@ import { ROOT } from '../config.js';
  * "### " headings is also sent to Google as FAQPage data.
  */
 const DIR = path.join(ROOT, 'content', 'guides');
+// Same format for head-to-head pages: content/compare/<slug>.md
+const COMPARE_DIR = path.join(ROOT, 'content', 'compare');
 
-export function getGuideExtras(slug) {
+export const getCompareExtras = (slug) => getGuideExtras(slug, COMPARE_DIR);
+
+export function getGuideExtras(slug, dir = DIR) {
   if (!/^[a-z0-9-]+$/.test(slug)) return null;
-  const file = path.join(DIR, `${slug}.md`);
+  const file = path.join(dir, `${slug}.md`);
   if (!fs.existsSync(file)) return null;
   const raw = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
