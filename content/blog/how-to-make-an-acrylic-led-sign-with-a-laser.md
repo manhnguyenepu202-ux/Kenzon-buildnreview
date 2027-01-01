@@ -5,7 +5,7 @@ description: How to make an edge-lit acrylic LED sign with a laser: pick cast ac
 date: 2027-01-01
 topic: How-to
 cover: xtool-p2s
-related: xtool-p2s, omtech-k40-plus, omtech-polar-lite-55w, xtool-s1, snapmaker-40w-laser-module
+related: xtool-p2s, omtech-k40-plus, omtech-polar-lite-55w, xtool-m2, snapmaker-40w-laser-module
 ---
 
 *Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested these lasers hands-on. Specs and prices come from the brands' official US stores as listed in our product pages on 1 January 2027.*
@@ -94,9 +94,9 @@ The Polar Lite 55W has autofocus, a camera and built-in cooling, with more power
 
 The xTool P2S is a 55W CO2 laser with a consumer-friendly enclosure and software, a good fit if you plan to make signs to sell.
 
-{{product: xtool-s1}}
+{{product: xtool-m2}}
 
-The xTool S1 is an enclosed diode laser. It won't engrave clear acrylic panels, but it makes good wooden bases and dark acrylic cut-outs.
+The xTool M2 is an enclosed diode laser that can also print in colour. It won't engrave clear acrylic panels, but it makes good wooden bases, and it can print a design on the base and cut around it.
 
 ## Safety
 
