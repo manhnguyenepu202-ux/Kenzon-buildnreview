@@ -1,6 +1,6 @@
 ---
 title: xTool F2 vs LaserPecker LP5: which portable laser engraver? (2026)
-strapline: A $1,299 diode and infrared galvo against a $2,699 fibre and diode engraver. Metal marking, speed, work area, software and who should pay double.
+strapline: A $1,299 diode and infrared galvo against a $2,499 fibre and diode engraver. Metal marking, speed, work area, software and who should pay double.
 description: xTool F2 vs LaserPecker LP5: 15W diode + 5W IR vs 20W fibre + 20W diode, metal engraving, work area, price and the best portable laser for craft fairs.
 date: 2026-12-28
 topic: Comparison
@@ -8,11 +8,11 @@ cover: xtool-f2
 related: xtool-f2, laserpecker-lp5, xtool-f1-ultra, laserpecker-lp4
 ---
 
-*Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested these engravers hands-on. Specs and prices come from xTool's and LaserPecker's official US stores and the published reviews linked on our product pages, checked on 28 December 2026.*
+*Affiliate note: BuildNReview may earn a commission if you buy through links on this page, at no extra cost to you. We haven't tested these engravers hands-on. Specs and prices come from xTool's and LaserPecker's official US stores and the published reviews linked on our product pages, checked on 28 December 2026 (LP5 price updated 2 January 2027).*
 
 The xTool F2 and the LaserPecker LP5 are both compact galvo engravers you can carry to a craft fair, and they come up together whenever someone searches for a portable laser engraver. The short answer: **buy the F2 for fast, affordable personalisation of wood, leather and light metal marking; buy the LP5 if metal is your main business and you need a real fibre laser.**
 
-The **xTool F2** costs **$1,299** and pairs a **15W blue diode** with a **5W infrared** laser. The **LaserPecker LP5** costs **$2,699** for the Standard bundle on 28 December 2026 and pairs a **20W fibre** laser with a **20W diode**.
+The **xTool F2** costs **$1,299** and pairs a **15W blue diode** with a **5W infrared** laser. The **LaserPecker LP5** costs **$2,499** for the Standard bundle on 2 January 2027 and pairs a **20W fibre** laser with a **20W diode**.
 
 > **Key takeaways**
 > - **The F2 costs less than half as much** and Make: called it the new king of portable lasers.
@@ -26,7 +26,7 @@ The **xTool F2** costs **$1,299** and pairs a **15W blue diode** with a **5W inf
 
 | | xTool F2 | LaserPecker LP5 |
 |---|---|---|
-| Price (US store, 28 Dec 2026) | $1,299 ($1,449 with Air Purifier Go) | $2,699 Standard bundle |
+| Price (US store, 28 Dec 2026) | $1,299 ($1,449 with Air Purifier Go) | $2,499 Standard bundle (2 Jan 2027) |
 | Lasers | 15W blue diode + 5W 1064 nm IR | 20W 1064 nm fibre + 20W 450 nm diode |
 | Type | Galvo, portable, enclosed cover | Galvo, portable |
 | Max speed (brand) | 6,000 mm/s | 10,000 mm/s |
@@ -68,11 +68,11 @@ Both need ventilation. The F2's Air Purifier Go bundle costs $1,449. With the LP
 
 | | xTool F2 | LaserPecker LP5 |
 |---|---|---|
-| Machine, 28 Dec 2026 | $1,299 | $2,699 (Standard) |
+| Machine, 28 Dec 2026 | $1,299 | $2,499 (Standard, 2 Jan 2027) |
 | Fume handling | $1,449 bundle with Air Purifier Go | Separate purifier; optional enclosure |
 | Best at | Fast personalisation, light metal marking | Fast steel and brass marking, thin metal cuts |
 
-**Our math:** the LP5 costs $1,400 more. At craft-fair prices, that is a few hundred engraved metal pendants. If metal is most of what you sell, that adds up quickly. If you mostly engrave wood and leather gifts, the F2 keeps that money in your pocket.
+**Our math:** the LP5 costs $1,200 more. At craft-fair prices, that is a few hundred engraved metal pendants. If metal is most of what you sell, that adds up quickly. If you mostly engrave wood and leather gifts, the F2 keeps that money in your pocket.
 
 ## Who should buy which
 
@@ -94,7 +94,7 @@ Both need ventilation. The F2's Air Purifier Go bundle costs $1,449. With the LP
 
 **Want fibre with a bigger field?** Compare [xTool F1 Ultra vs LaserPecker LP5](/en/compare/xtool-f1-ultra-vs-laserpecker-lp5/) and [xTool F2 vs xTool F1 Ultra](/en/compare/xtool-f2-vs-xtool-f1-ultra/). **Cheaper LaserPecker:** [LaserPecker LP5 vs LP4](/en/compare/laserpecker-lp5-vs-laserpecker-lp4/). More picks: [best portable laser engravers](/en/best/best-portable-laser-engravers/) and [xTool vs LaserPecker vs Longer](/en/blog/xtool-vs-laserpecker-vs-longer/).
 
-**Related reading:** [xTool F2 vs Creality Falcon T1](/en/blog/xtool-f2-vs-creality-falcon-t1/).
+**Related reading:** [xTool F2 vs Creality Falcon T1](/en/blog/xtool-f2-vs-creality-falcon-t1/) and [are portable laser engravers worth it?](/en/blog/are-portable-laser-engravers-worth-it/)
 
 ## FAQ
 

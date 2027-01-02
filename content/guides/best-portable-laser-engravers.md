@@ -1,6 +1,6 @@
 ---
-updated: 2026-12-29
-posts: xtool-f2-vs-creality-falcon-t1, xtool-f2-vs-laserpecker-lp5, xtool-vs-laserpecker-vs-longer, laser-engraver-business-ideas
+updated: 2027-01-02
+posts: are-portable-laser-engravers-worth-it, xtool-f2-vs-creality-falcon-t1, xtool-f2-vs-laserpecker-lp5, xtool-vs-laserpecker-vs-longer, laser-engraver-business-ideas
 ---
 ## The best portable laser engraver
 
@@ -12,18 +12,18 @@ We haven't tested these engravers hands-on. Our picks come from published test r
 
 ## Quick comparison
 
-| Engraver | Price (Dec 29) | Lasers | Best for |
+| Engraver | Price (Dec 29; LP4 and LP5 Jan 2) | Lasers | Best for |
 |---|---|---|---|
 | [LaserPecker LP2 Plus](/en/review/laserpecker-lp2-plus/) | $859 | 10 W diode | Engraving plus light cutting |
 | [xTool F2](/en/review/xtool-f2/) | $1,299 | 15 W diode + 5 W IR | Selling at markets and events |
-| [LaserPecker LP4](/en/review/laserpecker-lp4/) | $1,199 | 10 W diode + 2 W IR | Working offline from a touchscreen |
-| [LaserPecker LP5](/en/review/laserpecker-lp5/) | $2,699 | 20 W fibre + 20 W diode | Metal jewellery, tags and tumblers |
+| [LaserPecker LP4](/en/review/laserpecker-lp4/) | $1,149 | 10 W diode + 2 W IR | Working offline from a touchscreen |
+| [LaserPecker LP5](/en/review/laserpecker-lp5/) | $2,499 | 20 W fibre + 20 W diode | Metal jewellery, tags and tumblers |
 | [LaserPecker LP2](/en/review/laserpecker-lp2/) | $599 | 5 W diode | Engraving gifts on a budget |
 | [LaserPecker LP1 Plus](/en/review/laserpecker-lp1-plus/) | $199 | About 0.6 W | Beginners and families |
 
 ## What makes a laser engraver portable?
 
-Portable engravers are galvo lasers: mirrors steer the beam instead of a moving gantry, so the whole machine is small enough to carry and set up on a table in minutes. The trade-off is a small work area, usually about 100 × 100 mm to 220 × 220 mm, and limited cutting power. A portable engraver is ideal for names on wood, leather wallets, tumblers, phone cases and dog tags. For cutting large sheets of plywood, a desktop gantry laser is the better tool. Our guide to [what a diode laser can cut and engrave](/en/blog/what-can-a-diode-laser-cut-and-engrave/) explains the limits.
+Portable engravers are galvo lasers: mirrors steer the beam instead of a moving gantry, so the whole machine is small enough to carry and set up on a table in minutes. The trade-off is a small work area, usually about 100 × 100 mm to 220 × 220 mm, and limited cutting power. A portable engraver is ideal for names on wood, leather wallets, tumblers, phone cases and dog tags. For cutting large sheets of plywood, a desktop gantry laser is the better tool. Our guide to [what a diode laser can cut and engrave](/en/blog/what-can-a-diode-laser-cut-and-engrave/) explains the limits, and [are portable laser engravers worth it?](/en/blog/are-portable-laser-engravers-worth-it/) helps you decide between a portable and a desktop laser.
 
 ![LaserPecker LP2 Plus focusing with dual red dots](https://cdn.shopify.com/s/files/1/0906/9422/2121/files/LaserPecker-LP2-Plus-Focus-in-Seconds.webp)
 
@@ -39,7 +39,7 @@ Portable engravers are galvo lasers: mirrors steer the beam instead of a moving 
 
 ## Best portable laser engraver for metal
 
-The **LaserPecker LP5 ($2,699)** has a 20 W fibre laser that testers used to mark a stainless pendant in about 41 seconds, plus a 20 W diode for wood and leather. The **xTool F2 ($1,299)** marks metal with its 5 W infrared laser at a much lower price, but it is slower on bare steel. Our [xTool F2 vs LaserPecker LP5 comparison](/en/blog/xtool-f2-vs-laserpecker-lp5/) goes through the trade-offs, and [xTool vs LaserPecker vs Longer](/en/blog/xtool-vs-laserpecker-vs-longer/) compares the brands.
+The **LaserPecker LP5 ($2,499 on 2 January 2027)** has a 20 W fibre laser that testers used to mark a stainless pendant in about 41 seconds, plus a 20 W diode for wood and leather. The **xTool F2 ($1,299)** marks metal with its 5 W infrared laser at a much lower price, but it is slower on bare steel. Our [xTool F2 vs LaserPecker LP5 comparison](/en/blog/xtool-f2-vs-laserpecker-lp5/) goes through the trade-offs, and [xTool vs LaserPecker vs Longer](/en/blog/xtool-vs-laserpecker-vs-longer/) compares the brands.
 
 ## Best cheap portable laser engraver
 

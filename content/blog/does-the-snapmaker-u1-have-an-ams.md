@@ -62,7 +62,7 @@ Choose the **U1** if you print two to four colours often and hate the purge pile
 
 {{product: creality-k2-pro-combo}}
 
-**Comparing printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+**Comparing printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/). Want a bigger enclosed printer with a filament changer instead? Read [Snapmaker U1 vs Creality K2 Plus Combo](/en/blog/snapmaker-u1-vs-creality-k2-plus-combo/).
 
 ## FAQ
 
