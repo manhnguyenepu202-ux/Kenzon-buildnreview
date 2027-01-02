@@ -3,7 +3,8 @@
 // Test results: the independent reviews listed in each article's Sources section.
 // Skipped for now: S40 Max and A9 Ultra (no independent hands-on tests found).
 const awin = (mid, url) => `https://www.awin1.com/cread.php?awinmid=${mid}&awinaffid=2782134&ued=${encodeURIComponent(url)}`;
-const sculpfun = (handle) => awin(48841, `https://www.sculpfun.com/products/${handle}`);
+// Awin 48841 closed on 2 Jan 2027 (links show "inactive"); plain store links until a new programme.
+const sculpfun = (handle) => `https://www.sculpfun.com/products/${handle}`;
 const cdn = (file) => `https://cdn.shopify.com/s/files/1/0628/0695/0066/${file}`;
 const DATE = '2026-10-31 22:00:00';
 const LABEL = 'Check price at Sculpfun';
