@@ -9,6 +9,7 @@ const KEY = '16f10ac38a13b879b0044a9219978ffd';
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 const EVERY = 6 * 60 * 60 * 1000;
 let busy = false;
+export const AGENT = 'BuildNReview-IndexNow';
 
 const sha = (s) => crypto.createHash('sha1').update(s).digest('hex');
 
@@ -22,7 +23,8 @@ export function signature(html) {
 }
 
 const local = async (path) => {
-  const res = await fetch(`http://127.0.0.1:${config.port}${path}`, { redirect: 'manual', signal: AbortSignal.timeout(20000) });
+  // Read through the public address: the host does not expose the app on a local port.
+  const res = await fetch(`${config.siteUrl}${path}`, { redirect: 'manual', headers: { 'User-Agent': AGENT }, signal: AbortSignal.timeout(20000) });
   return res.status === 200 ? res.text() : null;
 };
 
@@ -81,7 +83,10 @@ export function startIndexNow() {
   if (!config.siteUrl.startsWith('https://')) return; // never submit from a local copy
   const job = () => submitChanged()
     .then((r) => r && console.log('[indexnow]', r))
-    .catch((err) => console.error('[indexnow] failed:', err.message));
+    .catch((err) => {
+      console.error('[indexnow] failed:', err.message);
+      return saveStatus({ error: `${err.message} ${err.cause?.code || ''}`.trim() }).catch(() => {});
+    });
   setTimeout(job, 30000).unref();
   setInterval(job, EVERY).unref();
 }

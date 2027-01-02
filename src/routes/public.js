@@ -1,5 +1,5 @@
 import { ROOT } from '../config.js';
-import { lastStatus } from '../lib/indexnow.js';
+import { lastStatus, AGENT } from '../lib/indexnow.js';
 import path from 'node:path';
 import fs from 'node:fs';
 import { Router } from 'express';
@@ -223,7 +223,7 @@ r.get('/en/category/:slug/', wrap(async (req, res, next) => {
 r.get('/en/review/:slug/', wrap(async (req, res, next) => {
   const product = await getProduct('slug', req.params.slug);
   if (!product) return next();
-  addView(product.id).catch(() => {});
+  (req.get('user-agent') === AGENT ? null : addView(product.id)).catch(() => {});
 
   const [related, comparisons, sponsor] = await Promise.all([
     listProducts({ categoryId: product.category_id, excludeId: product.id, sort: 'score', limit: 4 }),
