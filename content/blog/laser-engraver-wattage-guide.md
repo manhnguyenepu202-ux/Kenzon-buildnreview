@@ -88,7 +88,7 @@ An enclosed 10W diode laser with an AI camera, $339 at Creality Falcon's store (
 
 {{product: sculpfun-s30-pro-max}}
 
-An open-frame 20W laser with automatic air assist, $589.99 for the US-shipped version at Sculpfun's store. It's the all-rounder class: fast engraving and one-pass cuts in 3 mm plywood.
+An open-frame 20W laser with automatic air assist, $589.99 for the US-shipped version at Sculpfun's store. It's the all-rounder class: fast engraving and one-pass cuts in 3 mm plywood. Choosing between Sculpfun models? Our [Sculpfun buying guide](/en/blog/which-sculpfun-laser-to-buy/) compares six of them.
 
 ### 40W: Creality Falcon2 40W
 

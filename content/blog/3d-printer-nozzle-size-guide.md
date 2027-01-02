@@ -107,7 +107,7 @@ An enclosed CoreXY printer bundled with Creality's multi-colour filament system,
 
 A tool-changing printer with four independent toolheads, so each toolhead keeps its own nozzle and filament. That opens up setups such as a fine nozzle for detail beside a larger one, depending on the nozzles Snapmaker supports for it. Snapmaker listed it at $749 on 1 January 2027. Our [Snapmaker U1 first-week setup guide](/en/blog/snapmaker-u1-first-week-setup-guide/) covers maintenance basics.
 
-**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/).
+**Comparing multicolor printers?** See [Snapmaker U1 vs Bambu Lab P1S](/en/compare/snapmaker-u1-vs-bambu-lab-p1s/) and [Bambu Lab H3C vs Snapmaker U1](/en/compare/bambu-lab-h3c-vs-snapmaker-u1/). Still deciding? Read [is the Snapmaker U1 worth it](/en/blog/is-the-snapmaker-u1-worth-it/).
 
 ## FAQ
 
