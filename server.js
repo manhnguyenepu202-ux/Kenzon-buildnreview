@@ -7,6 +7,7 @@ import { hidePhotoless } from './scripts/hide-photoless.js';
 import { applyPriceUpdate } from './scripts/apply-price-update.js';
 import { applyAffiliateUpdate, applySnapmakerDeepLinks } from './scripts/apply-affiliate-update.js';
 import { createApp } from './src/app.js';
+import { startIndexNow } from './src/lib/indexnow.js';
 
 async function start() {
   await connect();
@@ -23,6 +24,7 @@ async function start() {
   await applySnapmakerDeepLinks().catch((err) => console.error('[affiliate] deep links failed:', err));
   createApp().listen(config.port, () => {
     console.log(`BuildNReview running on http://localhost:${config.port} (database: ${dialect})`);
+    startIndexNow();
   });
 }
 

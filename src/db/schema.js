@@ -106,6 +106,10 @@ function tables(t) {
       skey ${t.str(80)} NOT NULL PRIMARY KEY,
       svalue ${t.text}
     )${t.tail}`,
+    `CREATE TABLE IF NOT EXISTS indexnow (
+      url_hash ${t.str(40)} NOT NULL PRIMARY KEY,
+      sig ${t.str(40)} NOT NULL
+    )${t.tail}`,
     `CREATE TABLE IF NOT EXISTS subscribers (
       id ${t.id},
       email ${t.str(190)} NOT NULL UNIQUE,

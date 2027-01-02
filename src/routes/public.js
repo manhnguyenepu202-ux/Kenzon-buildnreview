@@ -1,4 +1,5 @@
 import { ROOT } from '../config.js';
+import { lastStatus } from '../lib/indexnow.js';
 import path from 'node:path';
 import fs from 'node:fs';
 import { Router } from 'express';
@@ -440,6 +441,8 @@ r.get('/media/:id', wrap(async (req, res, next) => {
 }));
 
 /* ---------- SEO files ---------- */
+r.get('/indexnow-status.json', wrap(async (req, res) => res.json(await lastStatus())));
+
 r.get('/robots.txt', (req, res) => {
   res.type('text/plain').send(`User-agent: *\nDisallow: /admin\nDisallow: /go/\nDisallow: /api/\nDisallow: /en/search/\n\nSitemap: ${absUrl('/sitemap.xml')}\n`);
 });
