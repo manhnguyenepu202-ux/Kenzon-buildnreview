@@ -22,8 +22,8 @@ export const COMPARISON_SEO = {
     description: 'H3C ($2,499) or U1 ($749)? Compare tool count, purge waste, build size, heated chamber and soft TPU support to see which toolchanger fits you.',
   },
   'snapmaker-u1-vs-bambu-lab-p1s': {
-    title: 'Snapmaker U1 vs Bambu P1S: Which Wastes Less Filament?',
-    description: 'The U1 swaps four toolheads; the P1S feeds spools into one nozzle. Compare purge waste, price, build size and enclosure to see who should buy each.',
+    title: 'Snapmaker U1 vs Bambu P1S (2027): 4 Toolheads or 1 Nozzle?',
+    description: 'Snapmaker U1 or Bambu P1S for multicolor? Four swapping toolheads vs one nozzle: compare purge waste, price, build size and enclosure before you buy.',
   },
   'creality-falcon-a1-vs-creality-falcon-a1c': {
     title: 'Creality Falcon A1 vs A1C: $439 or $339 Enclosed Laser?',
@@ -50,8 +50,8 @@ export const COMPARISON_SEO = {
 // Search title and meta description for best-of guide pages, keyed by slug (H1 and intro unchanged).
 export const GUIDE_SEO = {
   'best-bambu-lab-3d-printers': {
-    title: 'Best Bambu Lab 3D Printers 2026: P2S, X2D, A1 and H2D Ranked',
-    description: 'All 9 Bambu Lab printers ranked, from the $199 A1 mini to the $2,499 H3C. P2S is $449 and X2D $599 in Bambu\u2019s holiday sale to Jan 5. Prices checked Dec 29.',
+    title: 'Best Bambu Lab 3D Printers 2027: P2S, X2D, A1 and H2D Ranked',
+    description: 'All 9 Bambu Lab printers ranked, from the A1 mini to the H3C. Compare build size, multicolor options and enclosures to find the one that fits you.',
   },
   'best-3d-scanners': {
     title: 'Best 3D Scanners 2026: 10 Picks From $419 (POP 4, EINSTAR 2)',
