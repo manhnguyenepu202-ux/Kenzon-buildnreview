@@ -223,7 +223,7 @@ r.get('/en/category/:slug/', wrap(async (req, res, next) => {
 r.get('/en/review/:slug/', wrap(async (req, res, next) => {
   const product = await getProduct('slug', req.params.slug);
   if (!product) return next();
-  (req.get('user-agent') === AGENT ? null : addView(product.id)).catch(() => {});
+  if (req.get('user-agent') !== AGENT) addView(product.id).catch(() => {});
 
   const [related, comparisons, sponsor] = await Promise.all([
     listProducts({ categoryId: product.category_id, excludeId: product.id, sort: 'score', limit: 4 }),
